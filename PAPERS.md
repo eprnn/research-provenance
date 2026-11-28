@@ -12,6 +12,12 @@ PDF SHA-256: `c27934c6e59b0c00080f34c4a165db507c05ef8babcfba01f9c16c26f2904d59`
 
 The research-office key signed the release commit and annotated tag. The [published verification key](https://github.com/eprnn/research-provenance/blob/fe746149d6872b2924b517d8d083583fa85fc2f4/allowed_signers) verifies both signatures.
 
+Version 2 extends the DESY5 window to redshift four, gives the signed-speed and potential conditions for a stable rolling crossing, and adds a table of certified exclusion brackets.
+
+[Version 2 on alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv2) · [Signed v2.0.0 release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0) · [Pinned version 2 PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/34cae487e967f76aefc5065074f1405b1fb5d035/paper.pdf) · [Office signing key](https://github.com/eprnn/research-provenance/blob/fe746149d6872b2924b517d8d083583fa85fc2f4/allowed_signers)
+
+Version 2 PDF SHA-256 is 65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1a8a2a6c08. The original version also has a [Bitcoin-confirmed existence proof](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v1.0.0/paper.pdf.bitcoin.ots).
+
 ## Can a single quasar proper-motion map measure gravitational-wave handedness?
 
 Preprint published 27 November 2026.
