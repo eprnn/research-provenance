@@ -21,6 +21,13 @@
       "state": "held",
       "commitment": "2c3a450241cab33e511c489cc273f87b0e9cb3eec6c083678e831bfe7f31c71a",
       "review_by": "2026-12-01"
+    },
+    {
+      "id": "000004",
+      "kind": "prediction",
+      "state": "held",
+      "commitment": "60fae51a24d53289c928f70452d9d9169a3a5848050a70f66a6b4cd29fc8f101",
+      "review_by": "2026-12-01"
     }
   ]
 }
