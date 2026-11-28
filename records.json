@@ -56,6 +56,20 @@
       "state": "held",
       "commitment": "c82e85b1d7380caf63a2e00ceb47e848c15db5739cc2677d1434b8a27e8ee0d5",
       "review_by": "2026-12-01"
+    },
+    {
+      "id": "000009",
+      "kind": "finding",
+      "state": "held",
+      "commitment": "46a69edd1243e429e5cf78a054e5684f726db2e44652c4c7c34edc17fa55c272",
+      "review_by": "2026-12-01"
+    },
+    {
+      "id": "000010",
+      "kind": "prediction",
+      "state": "held",
+      "commitment": "5332047b8ff047ebbd51dfe64def0010195c4ac2ee376ceadff2ba0a1e0c2921",
+      "review_by": "2026-12-01"
     }
   ]
 }
