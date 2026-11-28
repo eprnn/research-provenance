@@ -2,6 +2,16 @@
 
 These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The dates are from alphaXiv, and the checksums identify the PDFs at the pinned GitHub commits.
 
+## How much kinetic braiding does phantom dark energy require?
+
+Preprint published 28 November 2026. Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories.
+
+[alphaXiv record](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-bounds) · [Versioned GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/1cdd3183eec2bcd03119cc7625aa1f8bb1f7dead/paper.pdf) · [Claim-to-certificate index](https://github.com/eprnn/dark-energy-braiding-bounds/blob/1cdd3183eec2bcd03119cc7625aa1f8bb1f7dead/CLAIM-CERTIFICATES.md)
+
+PDF SHA-256: `c27934c6e59b0c00080f34c4a165db507c05ef8babcfba01f9c16c26f2904d59`
+
+The research-office key signed the release commit and annotated tag. The [published verification key](https://github.com/eprnn/research-provenance/blob/fe746149d6872b2924b517d8d083583fa85fc2f4/allowed_signers) verifies both signatures.
+
 ## Can a single quasar proper-motion map measure gravitational-wave handedness?
 
 Preprint published 27 November 2026.
