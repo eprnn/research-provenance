@@ -16,7 +16,7 @@ Version 2 extends the DESY5 window to redshift four, gives the signed-speed and 
 
 [Version 2 on alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv2) · [Signed v2.0.0 release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0) · [Pinned version 2 PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/34cae487e967f76aefc5065074f1405b1fb5d035/paper.pdf) · [Office signing key](https://github.com/eprnn/research-provenance/blob/fe746149d6872b2924b517d8d083583fa85fc2f4/allowed_signers)
 
-Version 2 PDF SHA-256 is 65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1a8a2a6c08. The original version also has a [Bitcoin-confirmed existence proof](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v1.0.0/paper.pdf.bitcoin.ots).
+Version 2 PDF SHA-256 is 65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1a8a2a6c08. The signed Git tag object is 1f39652ed4c5a93989320057044b89baa9a4a9a7. The independently verified package manifest is 408605e0b1089331a7df4995a43a03f52ef3b8b5e32255aeb6c350dd44987f7a. The original version also has a [Bitcoin-confirmed existence proof](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v1.0.0/paper.pdf.bitcoin.ots).
 
 ## Can a single quasar proper-motion map measure gravitational-wave handedness?
 
