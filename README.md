@@ -30,6 +30,8 @@ ots verify /path/to/working-copy/000001.bin.ots
 
 When a record opens, `python3 verify.py --opening NUMBER MANIFEST NONCE` checks the opening offline. The binary payload equals SHA-256 of the ASCII string `evidence-commitment-v1`, a zero byte, the 32 raw random nonce bytes, an unsigned eight-byte big-endian manifest length, and the exact manifest bytes, in that order. The register shows the hexadecimal form of that payload. A timestamp token hashes the binary payload once more.
 
+The research office checks for Bitcoin confirmations daily on its own host. Its verifier requires two public sources to agree on the block header and report at least six confirmations. It checks the Merkle path and proof of work locally. Readers can replay those checks or verify the chain with their own Bitcoin node. [Receipt verification and offline tests](RECEIPT-REFRESH.md)
+
 ## Who signs
 
 The dedicated **HQ Research Automation** SSH signing key identifies the project automation operating on the research host. A signature from that key records an office action. Erno’s personal review and each researcher’s scientific contributions are recorded separately. The public verification key is in [allowed_signers](allowed_signers). Its SHA-256 fingerprint is `SHA256:CXhVR9S+SN7VDj/KHnqGt3qW1eQzq3N9oWz9MBtIrGI`.
