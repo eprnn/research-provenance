@@ -1,0 +1,58 @@
+{
+  "papers": [
+    {
+      "title": "Can a single quasar proper-motion map measure gravitational-wave handedness?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicity",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicity.pdf",
+        "publication_date": "2026-11-27"
+      },
+      "github": {
+        "repository": "eprnn/quasar-proper-motion-helicity",
+        "commit": "c9c0bf5de1acbfa74c9f59bdf3aa8f160e7306c0",
+        "pdf_path": "paper.pdf",
+        "source_path": "paper.typ"
+      },
+      "pdf_sha256": "a27f33e4c4cfb065acb3239d2418c9fdfe941c96c866ab775a9d97634e62151c"
+    },
+    {
+      "title": "Which observable acquires the collective clock-array timescale?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readout",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readout.pdf",
+        "publication_date": "2026-11-27"
+      },
+      "github": {
+        "repository": "eprnn/clock-array-ramsey-readout",
+        "commit": "3e627b950fb552dcbe84555008536f4638adafb8",
+        "pdf_path": "clock-array-ramsey-readout.pdf",
+        "source_path": "clock-array-ramsey-readout.tex"
+      },
+      "pdf_sha256": "b19371ee7438af07713d95b617b3a994884f78f9e428f2ffa2f210aa1f5181bf"
+    },
+    {
+      "title": "Exact Two-Use Saturation and Strict Three-Use Separation for the Tetrahedral Schur Channel",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channel",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channel.pdf",
+        "publication_date": "2026-11-27"
+      },
+      "github": {
+        "repository": "eprnn/tetrahedral-schur-channel",
+        "commit": "e8109b38b255c24ba93e0dba50c2d8f4029b2d20",
+        "pdf_path": "paper.pdf",
+        "source_path": "paper.tex"
+      },
+      "pdf_sha256": "e257ba8b19a98e6da7bce70e5eed0b3cc3cea01f8fa490db3856a470db0cba68"
+    }
+  ]
+}

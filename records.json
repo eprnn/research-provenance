@@ -1,0 +1,26 @@
+{
+  "schema": "evidence-register-v1",
+  "records": [
+    {
+      "id": "000001",
+      "kind": "finding",
+      "state": "held",
+      "commitment": "b241f9249c36d58a80b2c3cee25c869830b9934f00edb16366ff7c882901c6d3",
+      "review_by": "2026-12-01"
+    },
+    {
+      "id": "000002",
+      "kind": "finding",
+      "state": "held",
+      "commitment": "536fb349ea3911b73a51094e1f8392dc1382f994b075eb9cfe0ffc201b4962c6",
+      "review_by": "2026-12-01"
+    },
+    {
+      "id": "000003",
+      "kind": "checkpoint",
+      "state": "held",
+      "commitment": "2c3a450241cab33e511c489cc273f87b0e9cb3eec6c083678e831bfe7f31c71a",
+      "review_by": "2026-12-01"
+    }
+  ]
+}
