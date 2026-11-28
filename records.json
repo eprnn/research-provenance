@@ -28,6 +28,13 @@
       "state": "held",
       "commitment": "60fae51a24d53289c928f70452d9d9169a3a5848050a70f66a6b4cd29fc8f101",
       "review_by": "2026-12-01"
+    },
+    {
+      "id": "000005",
+      "kind": "finding",
+      "state": "held",
+      "commitment": "18dcb5e0c3ccf59902dd234735a7ae4eae733adde7b09dd9adbb09b81d0bdba7",
+      "review_by": "2026-12-01"
     }
   ]
 }
