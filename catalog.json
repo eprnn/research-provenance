@@ -53,6 +53,27 @@
         "source_path": "paper.tex"
       },
       "pdf_sha256": "e257ba8b19a98e6da7bce70e5eed0b3cc3cea01f8fa490db3856a470db0cba68"
+    },
+    {
+      "title": "What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "doi": "10.5281/zenodo.24690446",
+      "website": "https://ernopirinen.com/research/quantum-switch-record-survival/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival.pdf",
+        "publication_date": "2026-11-30"
+      },
+      "github": {
+        "repository": "eprnn/quantum-switch-record-survival",
+        "commit": "809cc1b6c899ccc966edd488267291ab2e459845",
+        "pdf_path": "quantum-switch-v0.8.5-reproduction/paper/quantum-switch-record-survival-v0.8.5.pdf",
+        "source_path": "quantum-switch-v0.8.5-reproduction/paper/tex/main.tex",
+        "release": "https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5"
+      },
+      "pdf_sha256": "3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e"
     }
   ]
 }

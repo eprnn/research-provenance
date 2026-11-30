@@ -2,6 +2,14 @@
 
 These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The dates are from alphaXiv, and the checksums identify the PDFs at the pinned GitHub commits.
 
+## What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting
+
+Published 30 November 2026. Version 0.8.5 gives sharp terminal-readout bounds and compares two reporting policies on the same switch design. Its apparatus assumptions and human and AI roles are stated in the paper.
+
+[Zenodo DOI](https://doi.org/10.5281/zenodo.24690446) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/) · [Signed GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5)
+
+PDF SHA-256: `3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e`
+
 ## How much kinetic braiding does phantom dark energy require?
 
 Preprint published 28 November 2026. Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories.
