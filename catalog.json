@@ -95,6 +95,7 @@
         "source_path": "editions/v2.0.0/clock-array-ramsey-readout.tex",
         "release": "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.0"
       },
+      "doi": "10.5281/zenodo.24692956",
       "pdf_sha256": "99cb2aab154632d6f69c4aa90586cedb7be86d1ae8f58008cf46480d88358e3f",
       "release_assets": [
         {
@@ -129,6 +130,7 @@
         "source_path": "editions/v2.0.0/quasar-proper-motion-helicity.tex",
         "release": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0"
       },
+      "doi": "10.5281/zenodo.24692964",
       "pdf_sha256": "02e78b21a616573ead7366ad2706b096a60815def1f0a9244d47c96ccbb0fcfd",
       "release_assets": [
         {
@@ -163,6 +165,7 @@
         "source_path": "editions/v2.0.0/paper.tex",
         "release": "https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.0"
       },
+      "doi": "10.5281/zenodo.24692966",
       "pdf_sha256": "f7578bb934e399f1b207374a8d49795cc4abb519552faeb697ad8b9fc33b28b6",
       "release_assets": [
         {
@@ -197,6 +200,7 @@
         "source_path": "editions/v3.0.0/paper.tex",
         "release": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0"
       },
+      "doi": "10.5281/zenodo.24692970",
       "pdf_sha256": "0c16ea041187a94ddf4833d3d0fc1771adb40d97611ca0f0e59ebf7deef7dcb8",
       "release_assets": [
         {
@@ -231,6 +235,7 @@
         "source_path": "four-spin-memory-source.zip",
         "release": "https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.0"
       },
+      "doi": "10.5281/zenodo.24692972",
       "pdf_sha256": "9207c2a2d92b8085a15bdf85180b39ceb4a6d534bf7c979b260ad790bf343fe3",
       "release_assets": [
         {
@@ -270,6 +275,7 @@
         "source_path": "finite-mass-lenses-source.zip",
         "release": "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0"
       },
+      "doi": "10.5281/zenodo.24692974",
       "pdf_sha256": "600a09ad490933354765730399fd1ceff2cdbd6cc6288968d193a0c3d8f33e75",
       "release_assets": [
         {

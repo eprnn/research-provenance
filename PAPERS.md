@@ -30,7 +30,7 @@ Version 2 PDF SHA-256 is 65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1
 
 The revised manuscript presents conditional local bounds and finite-window certificates for released DESI DR2 histories.
 
-[alphaXiv v3](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv3) · [GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0) · [Pinned PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/4f86234b84ee670ba0989d83851491016bf1af2a/editions/v3.0.0/paper.pdf) · [Pinned source](https://github.com/eprnn/dark-energy-braiding-bounds/blob/4f86234b84ee670ba0989d83851491016bf1af2a/editions/v3.0.0/paper.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692970) · [alphaXiv v3](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv3) · [GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0) · [Pinned PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/4f86234b84ee670ba0989d83851491016bf1af2a/editions/v3.0.0/paper.pdf) · [Pinned source](https://github.com/eprnn/dark-energy-braiding-bounds/blob/4f86234b84ee670ba0989d83851491016bf1af2a/editions/v3.0.0/paper.tex)
 
 PDF SHA-256: `0c16ea041187a94ddf4833d3d0fc1771adb40d97611ca0f0e59ebf7deef7dcb8`
 
@@ -48,7 +48,7 @@ PDF SHA-256 `a27f33e4c4cfb065acb3239d2418c9fdfe941c96c866ab775a9d97634e62151c`
 
 Technical Comment on the equal-time helicity null and the signed response of correctly timed quasar proper-motion maps.
 
-[alphaXiv v2](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv2) · [GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/quasar-proper-motion-helicity/blob/1959327a6de63ab0b36936f50eba78e1b5706379/editions/v2.0.0/quasar-proper-motion-helicity.pdf) · [Pinned source](https://github.com/eprnn/quasar-proper-motion-helicity/blob/1959327a6de63ab0b36936f50eba78e1b5706379/editions/v2.0.0/quasar-proper-motion-helicity.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692964) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv2) · [GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/quasar-proper-motion-helicity/blob/1959327a6de63ab0b36936f50eba78e1b5706379/editions/v2.0.0/quasar-proper-motion-helicity.pdf) · [Pinned source](https://github.com/eprnn/quasar-proper-motion-helicity/blob/1959327a6de63ab0b36936f50eba78e1b5706379/editions/v2.0.0/quasar-proper-motion-helicity.tex)
 
 PDF SHA-256: `02e78b21a616573ead7366ad2706b096a60815def1f0a9244d47c96ccbb0fcfd`
 
@@ -66,7 +66,7 @@ PDF SHA-256 `b19371ee7438af07713d95b617b3a994884f78f9e428f2ffa2f210aa1f5181bf`
 
 Technical Comment on tagged-clock contrast, source-port conditioning and calibrated full-array parity.
 
-[alphaXiv v2](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv2) · [GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/clock-array-ramsey-readout/blob/1fb693896bfbb0ade6d05475c43bb29d07789e3b/editions/v2.0.0/clock-array-ramsey-readout.pdf) · [Pinned source](https://github.com/eprnn/clock-array-ramsey-readout/blob/1fb693896bfbb0ade6d05475c43bb29d07789e3b/editions/v2.0.0/clock-array-ramsey-readout.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692956) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv2) · [GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/clock-array-ramsey-readout/blob/1fb693896bfbb0ade6d05475c43bb29d07789e3b/editions/v2.0.0/clock-array-ramsey-readout.pdf) · [Pinned source](https://github.com/eprnn/clock-array-ramsey-readout/blob/1fb693896bfbb0ade6d05475c43bb29d07789e3b/editions/v2.0.0/clock-array-ramsey-readout.tex)
 
 PDF SHA-256: `99cb2aab154632d6f69c4aa90586cedb7be86d1ae8f58008cf46480d88358e3f`
 
@@ -84,7 +84,7 @@ PDF SHA-256 `e257ba8b19a98e6da7bce70e5eed0b3cc3cea01f8fa490db3856a470db0cba68`
 
 The revised manuscript gives an auditable finite census, a proof map and the documented attribution.
 
-[alphaXiv v2](https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv2) · [GitHub release](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/tetrahedral-schur-channel/blob/3c709977c112f397f7c0fe8aeac9a16533112d07/editions/v2.0.0/paper.pdf) · [Pinned source](https://github.com/eprnn/tetrahedral-schur-channel/blob/3c709977c112f397f7c0fe8aeac9a16533112d07/editions/v2.0.0/paper.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692966) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv2) · [GitHub release](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/tetrahedral-schur-channel/blob/3c709977c112f397f7c0fe8aeac9a16533112d07/editions/v2.0.0/paper.pdf) · [Pinned source](https://github.com/eprnn/tetrahedral-schur-channel/blob/3c709977c112f397f7c0fe8aeac9a16533112d07/editions/v2.0.0/paper.tex)
 
 PDF SHA-256: `f7578bb934e399f1b207374a8d49795cc4abb519552faeb697ad8b9fc33b28b6`
 
@@ -96,7 +96,7 @@ PDF SHA-256: `f7578bb934e399f1b207374a8d49795cc4abb519552faeb697ad8b9fc33b28b6`
 
 Sharp classical limits for ideal star and triangle pair readouts in a four-spin memory benchmark.
 
-[alphaXiv v1](https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv1) · [GitHub release](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.0) · [Pinned PDF](https://github.com/eprnn/four-spin-memory-benchmark/blob/5a2f25d381da33a83375e8e5d2e9bd6a26daa843/four-spin-memory-benchmark.pdf) · [Pinned source](https://github.com/eprnn/four-spin-memory-benchmark/blob/5a2f25d381da33a83375e8e5d2e9bd6a26daa843/four-spin-memory-source.zip)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692972) · [alphaXiv v1](https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv1) · [GitHub release](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.0) · [Pinned PDF](https://github.com/eprnn/four-spin-memory-benchmark/blob/5a2f25d381da33a83375e8e5d2e9bd6a26daa843/four-spin-memory-benchmark.pdf) · [Pinned source](https://github.com/eprnn/four-spin-memory-benchmark/blob/5a2f25d381da33a83375e8e5d2e9bd6a26daa843/four-spin-memory-source.zip)
 
 PDF SHA-256: `9207c2a2d92b8085a15bdf85180b39ceb4a6d534bf7c979b260ad790bf343fe3`
 
@@ -109,7 +109,7 @@ PDF SHA-256: `9207c2a2d92b8085a15bdf85180b39ceb4a6d534bf7c979b260ad790bf343fe3`
 
 Finite-mass wave-optical approximations and the uniform discrepancy under a common finite mass budget and amplitude calibration.
 
-[alphaXiv v1](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv1) · [GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/finite-mass-lenses/blob/3a722d4ae7f8747586f42a0db552bec350b6f512/finite-mass-lenses.pdf) · [Pinned source](https://github.com/eprnn/finite-mass-lenses/blob/3a722d4ae7f8747586f42a0db552bec350b6f512/finite-mass-lenses-source.zip)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24692974) · [alphaXiv v1](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv1) · [GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/finite-mass-lenses/blob/3a722d4ae7f8747586f42a0db552bec350b6f512/finite-mass-lenses.pdf) · [Pinned source](https://github.com/eprnn/finite-mass-lenses/blob/3a722d4ae7f8747586f42a0db552bec350b6f512/finite-mass-lenses-source.zip)
 
 PDF SHA-256: `600a09ad490933354765730399fd1ceff2cdbd6cc6288968d193a0c3d8f33e75`
 
