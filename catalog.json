@@ -289,6 +289,221 @@
           "sha256": "600a09ad490933354765730399fd1ceff2cdbd6cc6288968d193a0c3d8f33e75"
         }
       ]
+    },
+    {
+      "title": "Which observable acquires the collective clock-array timescale? Comment on arXiv:2611.08313v1",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2.0.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3.pdf",
+        "publication_date": "2026-11-30",
+        "version": 3
+      },
+      "github": {
+        "repository": "eprnn/clock-array-ramsey-readout",
+        "commit": "63afcabd0ad3b79740297d125278b68b3d951551",
+        "pdf_path": "editions/v2.0.1/clock-array-ramsey-readout.pdf",
+        "source_path": "editions/v2.0.1/clock-array-ramsey-readout.tex",
+        "release": "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1"
+      },
+      "pdf_sha256": "9f71e01207a74fc76aba0843731455818c6bdfdfde60eb4bedbb5ba2c1b5f78b",
+      "release_assets": [
+        {
+          "filename": "clock-array-ramsey-readout.pdf",
+          "sha256": "9f71e01207a74fc76aba0843731455818c6bdfdfde60eb4bedbb5ba2c1b5f78b",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.1/clock-array-ramsey-readout.pdf"
+        },
+        {
+          "filename": "clock-array-ramsey-readout-v2.0.1-source-reproduction.tar.gz",
+          "sha256": "6076f52f0e9f12e2db2b4bb0c348204e582ee38f9cf1af0482e47c83e53efb21",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.1/clock-array-ramsey-readout-v2.0.1-source-reproduction.tar.gz"
+        }
+      ],
+      "doi": "10.5281/zenodo.24695930"
+    },
+    {
+      "title": "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v3.0.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4.pdf",
+        "publication_date": "2026-11-30",
+        "version": 4
+      },
+      "github": {
+        "repository": "eprnn/dark-energy-braiding-bounds",
+        "commit": "09ca03035470d0b18aabf95e4a8c4e089da71f4a",
+        "pdf_path": "editions/v3.0.1/paper.pdf",
+        "source_path": "editions/v3.0.1/paper.tex",
+        "release": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1"
+      },
+      "pdf_sha256": "0a857bf894fb8943535c9eb6d395a5b9667cf36e422eb56a7aa48dfbcb8d166a",
+      "release_assets": [
+        {
+          "filename": "dark-energy-braiding-bounds.pdf",
+          "sha256": "0a857bf894fb8943535c9eb6d395a5b9667cf36e422eb56a7aa48dfbcb8d166a",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.1/dark-energy-braiding-bounds.pdf"
+        },
+        {
+          "filename": "dark-energy-braiding-bounds-v3.0.1-source-reproduction.tar.gz",
+          "sha256": "4ce3748729017af70a94d946165ebc70cd1fe06340ce510e1d54651c0891df11",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.1/dark-energy-braiding-bounds-v3.0.1-source-reproduction.tar.gz"
+        }
+      ],
+      "doi": "10.5281/zenodo.24695981"
+    },
+    {
+      "title": "Finite mass sheets and distance rescaling in wave-optical gravitational lensing",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2.pdf",
+        "publication_date": "2026-11-30",
+        "version": 2
+      },
+      "github": {
+        "repository": "eprnn/finite-mass-lenses",
+        "commit": "2463c3a6edca738374e51ddccceefeaab365b8e5",
+        "pdf_path": "finite-mass-lenses.pdf",
+        "source_path": "finite-mass-lenses-source.zip",
+        "release": "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1"
+      },
+      "pdf_sha256": "845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2",
+      "release_assets": [
+        {
+          "filename": "finite-mass-lenses-source.zip",
+          "sha256": "91d976606c6bc260674361ce2305fa7e70f29c64c7faf34d55957d6b766bdb6d",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.1/finite-mass-lenses-source.zip"
+        },
+        {
+          "filename": "finite-mass-lenses.pdf",
+          "sha256": "845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.1/finite-mass-lenses.pdf"
+        }
+      ],
+      "doi": "10.5281/zenodo.24696019"
+    },
+    {
+      "title": "Star and Triangle Pairing Readouts for a Four-Spin Decoherence-Free Memory Benchmark",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.2.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2.pdf",
+        "publication_date": "2026-11-30",
+        "version": 2
+      },
+      "github": {
+        "repository": "eprnn/four-spin-memory-benchmark",
+        "commit": "218b551bc8374e882c9a64d5a90c845dab207545",
+        "pdf_path": "four-spin-memory-benchmark.pdf",
+        "source_path": "four-spin-memory-source.zip",
+        "release": "https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1"
+      },
+      "pdf_sha256": "ddf3092d5303cfb225f51f7b244ed01f58d1edd7806ecfe36c61ab987e55385a",
+      "release_assets": [
+        {
+          "filename": "four-spin-memory-benchmark.pdf",
+          "sha256": "ddf3092d5303cfb225f51f7b244ed01f58d1edd7806ecfe36c61ab987e55385a",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.1/four-spin-memory-benchmark.pdf"
+        },
+        {
+          "filename": "four-spin-memory-reproduction.zip",
+          "sha256": "d31037096aeeda06ea6dee07ec9925c88c19ef2e041bc8f8b7a4376f91657fbe",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.1/four-spin-memory-reproduction.zip"
+        },
+        {
+          "filename": "four-spin-memory-source.zip",
+          "sha256": "c0e71c8377da1831172a4b1e1d6c421e1c0e77376345b960e95a1dd9a7ffcfe7",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.1/four-spin-memory-source.zip"
+        }
+      ],
+      "doi": "10.5281/zenodo.24696005"
+    },
+    {
+      "title": "Can a single quasar proper-motion map measure gravitational-wave handedness?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2.0.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3.pdf",
+        "publication_date": "2026-11-30",
+        "version": 3
+      },
+      "github": {
+        "repository": "eprnn/quasar-proper-motion-helicity",
+        "commit": "5bf4558ae6e7e44a95401aa843a9f5f7bae6619b",
+        "pdf_path": "editions/v2.0.1/quasar-proper-motion-helicity.pdf",
+        "source_path": "editions/v2.0.1/quasar-proper-motion-helicity.tex",
+        "release": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1"
+      },
+      "pdf_sha256": "d837da7e97e40d3b9a2c10369bfdcea19f7ddb7bc67e448a67fafe014b03acd8",
+      "release_assets": [
+        {
+          "filename": "quasar-proper-motion-helicity.pdf",
+          "sha256": "d837da7e97e40d3b9a2c10369bfdcea19f7ddb7bc67e448a67fafe014b03acd8",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.1/quasar-proper-motion-helicity.pdf"
+        },
+        {
+          "filename": "quasar-proper-motion-helicity-v2.0.1-source-reproduction.tar.gz",
+          "sha256": "e0a48b403d63d16893e24dcfe18a434711f1c2814f69a20f64ef5899b6d4296c",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.1/quasar-proper-motion-helicity-v2.0.1-source-reproduction.tar.gz"
+        }
+      ],
+      "doi": "10.5281/zenodo.24695974"
+    },
+    {
+      "title": "Exact Two-Use Saturation and Strict Three-Use Separation for the Tetrahedral Schur Channel",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2.0.1",
+      "release_date": "2026-11-30",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3.pdf",
+        "publication_date": "2026-11-30",
+        "version": 3
+      },
+      "github": {
+        "repository": "eprnn/tetrahedral-schur-channel",
+        "commit": "91e01afadd963453c845f90e4ea33341afad645c",
+        "pdf_path": "editions/v2.0.1/paper.pdf",
+        "source_path": "editions/v2.0.1/paper.tex",
+        "release": "https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1"
+      },
+      "pdf_sha256": "fa21204a0fbede9f76f538cc5fa38dc1933f3665b93fd5d12b81e1a5657f1663",
+      "release_assets": [
+        {
+          "filename": "tetrahedral-schur-channel.pdf",
+          "sha256": "fa21204a0fbede9f76f538cc5fa38dc1933f3665b93fd5d12b81e1a5657f1663",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.1/tetrahedral-schur-channel.pdf"
+        },
+        {
+          "filename": "tetrahedral-schur-channel-v2.0.1-source-reproduction.tar.gz",
+          "sha256": "ac9d5471d2e489558ea94521cafe440b5ff4b5ab6f894c2f8913dcff73d04975",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.1/tetrahedral-schur-channel-v2.0.1-source-reproduction.tar.gz"
+        }
+      ],
+      "doi": "10.5281/zenodo.24695977"
     }
   ]
 }

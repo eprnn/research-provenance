@@ -36,6 +36,16 @@ PDF SHA-256: `0c16ea041187a94ddf4833d3d0fc1771adb40d97611ca0f0e59ebf7deef7dcb8`
 
 [dark-energy-braiding-bounds-v3.0.0-source-reproduction.tar.gz](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.0/dark-energy-braiding-bounds-v3.0.0-source-reproduction.tar.gz) · SHA-256 `c7f623dcf829f7a4b622a7693711ca50eec60f5be7e65fbfd231063d76ea8e9a`
 
+### v3.0.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24695981) · [alphaXiv v4](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4) · [GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) · [Pinned PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/09ca03035470d0b18aabf95e4a8c4e089da71f4a/editions/v3.0.1/paper.pdf) · [Pinned source](https://github.com/eprnn/dark-energy-braiding-bounds/blob/09ca03035470d0b18aabf95e4a8c4e089da71f4a/editions/v3.0.1/paper.tex)
+
+PDF SHA-256: `0a857bf894fb8943535c9eb6d395a5b9667cf36e422eb56a7aa48dfbcb8d166a`
+
+[dark-energy-braiding-bounds-v3.0.1-source-reproduction.tar.gz](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.1/dark-energy-braiding-bounds-v3.0.1-source-reproduction.tar.gz) · SHA-256 `4ce3748729017af70a94d946165ebc70cd1fe06340ce510e1d54651c0891df11`
+
 ## Can a single quasar proper-motion map measure gravitational-wave handedness?
 
 Preprint published 27 November 2026.
@@ -53,6 +63,16 @@ Technical Comment on the equal-time helicity null and the signed response of cor
 PDF SHA-256: `02e78b21a616573ead7366ad2706b096a60815def1f0a9244d47c96ccbb0fcfd`
 
 [quasar-proper-motion-helicity-v2.0.0-source-reproduction.tar.gz](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.0/quasar-proper-motion-helicity-v2.0.0-source-reproduction.tar.gz) · SHA-256 `c154534805a638aecd946587f0e075a4b0b0133e5d82b68991678e82b9f71721`
+
+### v2.0.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24695974) · [alphaXiv v3](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [Pinned PDF](https://github.com/eprnn/quasar-proper-motion-helicity/blob/5bf4558ae6e7e44a95401aa843a9f5f7bae6619b/editions/v2.0.1/quasar-proper-motion-helicity.pdf) · [Pinned source](https://github.com/eprnn/quasar-proper-motion-helicity/blob/5bf4558ae6e7e44a95401aa843a9f5f7bae6619b/editions/v2.0.1/quasar-proper-motion-helicity.tex)
+
+PDF SHA-256: `d837da7e97e40d3b9a2c10369bfdcea19f7ddb7bc67e448a67fafe014b03acd8`
+
+[quasar-proper-motion-helicity-v2.0.1-source-reproduction.tar.gz](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.1/quasar-proper-motion-helicity-v2.0.1-source-reproduction.tar.gz) · SHA-256 `e0a48b403d63d16893e24dcfe18a434711f1c2814f69a20f64ef5899b6d4296c`
 
 ## Which observable acquires the collective clock-array timescale?
 
@@ -72,6 +92,16 @@ PDF SHA-256: `99cb2aab154632d6f69c4aa90586cedb7be86d1ae8f58008cf46480d88358e3f`
 
 [clock-array-ramsey-readout-v2.0.0-source-reproduction.tar.gz](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.0/clock-array-ramsey-readout-v2.0.0-source-reproduction.tar.gz) · SHA-256 `cb33c045ae0599e043bc2036acd8907ce1d3fed0b88967e2e7318fa9f60ad6af`
 
+### v2.0.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24695930) · [alphaXiv v3](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3) · [GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) · [Pinned PDF](https://github.com/eprnn/clock-array-ramsey-readout/blob/63afcabd0ad3b79740297d125278b68b3d951551/editions/v2.0.1/clock-array-ramsey-readout.pdf) · [Pinned source](https://github.com/eprnn/clock-array-ramsey-readout/blob/63afcabd0ad3b79740297d125278b68b3d951551/editions/v2.0.1/clock-array-ramsey-readout.tex)
+
+PDF SHA-256: `9f71e01207a74fc76aba0843731455818c6bdfdfde60eb4bedbb5ba2c1b5f78b`
+
+[clock-array-ramsey-readout-v2.0.1-source-reproduction.tar.gz](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.1/clock-array-ramsey-readout-v2.0.1-source-reproduction.tar.gz) · SHA-256 `6076f52f0e9f12e2db2b4bb0c348204e582ee38f9cf1af0482e47c83e53efb21`
+
 ## Exact Two-Use Saturation and Strict Three-Use Separation for the Tetrahedral Schur Channel
 
 Preprint published 27 November 2026.
@@ -90,6 +120,16 @@ PDF SHA-256: `f7578bb934e399f1b207374a8d49795cc4abb519552faeb697ad8b9fc33b28b6`
 
 [tetrahedral-schur-channel-v2.0.0-source-reproduction.tar.gz](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.0/tetrahedral-schur-channel-v2.0.0-source-reproduction.tar.gz) · SHA-256 `ec11c142e89a5efaef546cf9776e59aeab4b5f23bd81bdcc1e432d6a0d7e8d4c`
 
+### v2.0.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24695977) · [alphaXiv v3](https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3) · [GitHub release](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1) · [Pinned PDF](https://github.com/eprnn/tetrahedral-schur-channel/blob/91e01afadd963453c845f90e4ea33341afad645c/editions/v2.0.1/paper.pdf) · [Pinned source](https://github.com/eprnn/tetrahedral-schur-channel/blob/91e01afadd963453c845f90e4ea33341afad645c/editions/v2.0.1/paper.tex)
+
+PDF SHA-256: `fa21204a0fbede9f76f538cc5fa38dc1933f3665b93fd5d12b81e1a5657f1663`
+
+[tetrahedral-schur-channel-v2.0.1-source-reproduction.tar.gz](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.1/tetrahedral-schur-channel-v2.0.1-source-reproduction.tar.gz) · SHA-256 `ac9d5471d2e489558ea94521cafe440b5ff4b5ab6f894c2f8913dcff73d04975`
+
 ## Star and Triangle Pairing Readouts for a Four-Spin Decoherence-Free Memory Benchmark
 
 ### v1.2.0 · 30 November 2026
@@ -103,6 +143,17 @@ PDF SHA-256: `9207c2a2d92b8085a15bdf85180b39ceb4a6d534bf7c979b260ad790bf343fe3`
 [four-spin-memory-reproduction.zip](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.0/four-spin-memory-reproduction.zip) · SHA-256 `68695ef29d31edc66ea2fe5d1d19c2c065030a5a09c99fe8600ea80c3db7614c`
 [four-spin-memory-source.zip](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.0/four-spin-memory-source.zip) · SHA-256 `145fcb7db58144ce1f6ae3066f6873ac3fe13d14432c6118875bebc337791779`
 
+### v1.2.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24696005) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2) · [GitHub release](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1) · [Pinned PDF](https://github.com/eprnn/four-spin-memory-benchmark/blob/218b551bc8374e882c9a64d5a90c845dab207545/four-spin-memory-benchmark.pdf) · [Pinned source](https://github.com/eprnn/four-spin-memory-benchmark/blob/218b551bc8374e882c9a64d5a90c845dab207545/four-spin-memory-source.zip)
+
+PDF SHA-256: `ddf3092d5303cfb225f51f7b244ed01f58d1edd7806ecfe36c61ab987e55385a`
+
+[four-spin-memory-reproduction.zip](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.1/four-spin-memory-reproduction.zip) · SHA-256 `d31037096aeeda06ea6dee07ec9925c88c19ef2e041bc8f8b7a4376f91657fbe`
+[four-spin-memory-source.zip](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.1/four-spin-memory-source.zip) · SHA-256 `c0e71c8377da1831172a4b1e1d6c421e1c0e77376345b960e95a1dd9a7ffcfe7`
+
 ## Finite mass sheets and distance rescaling in wave-optical gravitational lensing
 
 ### v1.0.0 · 30 November 2026
@@ -114,3 +165,13 @@ Finite-mass wave-optical approximations and the uniform discrepancy under a comm
 PDF SHA-256: `600a09ad490933354765730399fd1ceff2cdbd6cc6288968d193a0c3d8f33e75`
 
 [finite-mass-lenses-source.zip](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.0/finite-mass-lenses-source.zip) · SHA-256 `232f920c37064f6c4073ff3908db3dec1d256a235437ec4c2d308c4a701ffa70`
+
+### v1.0.1 · 2026-11-30
+
+This edition aligns the first-page AI disclosure with the abstract.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24696019) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2) · [GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) · [Pinned PDF](https://github.com/eprnn/finite-mass-lenses/blob/2463c3a6edca738374e51ddccceefeaab365b8e5/finite-mass-lenses.pdf) · [Pinned source](https://github.com/eprnn/finite-mass-lenses/blob/2463c3a6edca738374e51ddccceefeaab365b8e5/finite-mass-lenses-source.zip)
+
+PDF SHA-256: `845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2`
+
+[finite-mass-lenses-source.zip](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.1/finite-mass-lenses-source.zip) · SHA-256 `91d976606c6bc260674361ce2305fa7e70f29c64c7faf34d55957d6b766bdb6d`
