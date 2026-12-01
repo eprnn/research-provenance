@@ -504,6 +504,114 @@
         }
       ],
       "doi": "10.5281/zenodo.24695977"
+    },
+    {
+      "title": "Square-root thermal loss in parallel phase sensing with fully exposed probes",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2.0.0",
+      "release_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24730259",
+      "website": "https://ernopirinen.com/research/warm-phase-sensing/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv3.pdf",
+        "publication_date": "2026-12-01",
+        "version": 3
+      },
+      "github": {
+        "repository": "eprnn/warm-phase-sensing",
+        "commit": "29789b1b8167a5b73909629270ef61b31db6a454",
+        "pdf_path": "warm-phase-sensing.pdf",
+        "source_path": "source/warm-phase-sensing.tex",
+        "release": "https://github.com/eprnn/warm-phase-sensing/releases/tag/v2.0.0"
+      },
+      "pdf_sha256": "d1698a177bb9bde83f731e8944aa3e48b93b7511554c422c923e769160064a4a",
+      "release_assets": [
+        {
+          "filename": "warm-phase-sensing-source-and-checks.zip",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v2.0.0/warm-phase-sensing-source-and-checks.zip",
+          "sha256": "746ad62965c19c76a152f474c2362a1d874496626ac073fe750a4c78cd55b406"
+        },
+        {
+          "filename": "warm-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v2.0.0/warm-phase-sensing.pdf",
+          "sha256": "d1698a177bb9bde83f731e8944aa3e48b93b7511554c422c923e769160064a4a"
+        }
+      ]
+    },
+    {
+      "title": "When Does Requiring One More Success Change Earlier Records?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24730805",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.record-selection",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.record-selectionv1.pdf",
+        "publication_date": "2026-12-01",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/record-selection",
+        "commit": "715acb3d0b605053f55138ead015e191dd8a6daf",
+        "pdf_path": "record-selection.pdf",
+        "source_path": "record-selection.tex",
+        "release": "https://github.com/eprnn/record-selection/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67",
+      "release_assets": [
+        {
+          "filename": "record-selection-proofs-and-replay.zip",
+          "url": "https://github.com/eprnn/record-selection/releases/download/v1.0.0/record-selection-proofs-and-replay.zip",
+          "sha256": "282af09669e9df11f347c14684a657e3cd00b6d554b5ff9304c0ec8c3592ff32"
+        },
+        {
+          "filename": "record-selection.pdf",
+          "url": "https://github.com/eprnn/record-selection/releases/download/v1.0.0/record-selection.pdf",
+          "sha256": "7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/record-selection/"
+    },
+    {
+      "title": "Seven Successes Suffice in Five Dimensions",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24730807",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizon",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1.pdf",
+        "publication_date": "2026-12-01",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/record-selection",
+        "commit": "715acb3d0b605053f55138ead015e191dd8a6daf",
+        "pdf_path": "five-dimensional-horizon.pdf",
+        "source_path": "five-dimensional-horizon.tex",
+        "release": "https://github.com/eprnn/record-selection/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466",
+      "release_assets": [
+        {
+          "filename": "record-selection-proofs-and-replay.zip",
+          "url": "https://github.com/eprnn/record-selection/releases/download/v1.0.0/record-selection-proofs-and-replay.zip",
+          "sha256": "282af09669e9df11f347c14684a657e3cd00b6d554b5ff9304c0ec8c3592ff32"
+        },
+        {
+          "filename": "five-dimensional-horizon.pdf",
+          "url": "https://github.com/eprnn/record-selection/releases/download/v1.0.0/five-dimensional-horizon.pdf",
+          "sha256": "378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/five-dimensional-horizon/"
     }
   ]
 }

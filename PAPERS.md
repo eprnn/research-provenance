@@ -2,6 +2,36 @@
 
 These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The dates are from alphaXiv, and the checksums identify the PDFs at the pinned GitHub commits.
 
+## When Does Requiring One More Success Change Earlier Records?
+
+Version 1.0.0 · 1 December 2026. The classification identifies when a label share is independent of total success for real and complex spherical quadratic forms. The paper proves sharp horizons of 3, 4 and 6 in dimensions two, three and four and a growing lower bound across dimensions.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730805) · [alphaXiv](https://www.alphaxiv.org/abs/2612.record-selection) · [Author’s site](https://ernopirinen.com/research/record-selection/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.tex)
+
+PDF SHA-256: 7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67
+
+[record-selection-proofs-and-replay.zip](https://github.com/eprnn/record-selection/releases/download/v1.0.0/record-selection-proofs-and-replay.zip) · SHA-256 282af09669e9df11f347c14684a657e3cd00b6d554b5ff9304c0ec8c3592ff32
+
+## Seven Successes Suffice in Five Dimensions
+
+Version 1.0.0 · 1 December 2026. The companion proves the sharp horizon of seven successes for real and complex spherical record selection in dimension five. The proof combines spectral reductions with exact algebraic certificates.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730807) · [alphaXiv](https://www.alphaxiv.org/abs/2612.five-dimensional-horizon) · [Author’s site](https://ernopirinen.com/research/five-dimensional-horizon/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.tex)
+
+PDF SHA-256: 378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466
+
+[record-selection-proofs-and-replay.zip](https://github.com/eprnn/record-selection/releases/download/v1.0.0/record-selection-proofs-and-replay.zip) · SHA-256 282af09669e9df11f347c14684a657e3cd00b6d554b5ff9304c0ec8c3592ff32
+
+## Square-root thermal loss in parallel phase sensing with fully exposed probes
+
+Version 2.0.0 · 1 December 2026. For fixed relaxation probability below one half, the relative loss in optimal local Fisher information is of order the square root of the bath excited population. The large-wire limit comes first and the resource count includes every exposed wire.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730259) · [alphaXiv v3](https://www.alphaxiv.org/abs/2612.warm-phase-sensingv3) · [Author’s site](https://ernopirinen.com/research/warm-phase-sensing/) · [GitHub release](https://github.com/eprnn/warm-phase-sensing/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/warm-phase-sensing/blob/29789b1b8167a5b73909629270ef61b31db6a454/warm-phase-sensing.pdf) · [Pinned source](https://github.com/eprnn/warm-phase-sensing/blob/29789b1b8167a5b73909629270ef61b31db6a454/source/warm-phase-sensing.tex)
+
+PDF SHA-256: d1698a177bb9bde83f731e8944aa3e48b93b7511554c422c923e769160064a4a
+
+[warm-phase-sensing-source-and-checks.zip](https://github.com/eprnn/warm-phase-sensing/releases/download/v2.0.0/warm-phase-sensing-source-and-checks.zip) · SHA-256 746ad62965c19c76a152f474c2362a1d874496626ac073fe750a4c78cd55b406
+
 ## What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting
 
 Published 30 November 2026. Version 0.8.5 gives sharp terminal-readout bounds and compares two reporting policies on the same switch design. Its apparatus assumptions and human and AI roles are stated in the paper.
