@@ -612,6 +612,42 @@
         }
       ],
       "website": "https://ernopirinen.com/research/five-dimensional-horizon/"
+    },
+    {
+      "title": "Exact one-bit simulation of local projective measurements on known pure two-qubit states",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1",
+      "release_date": "2026-12-03",
+      "doi": "10.5281/zenodo.24778353",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulation",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv1.pdf",
+        "publication_date": "2026-12-03",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "640a90349f657bcac77ab8eaa1fb282ef35ebf37",
+        "pdf_path": "editions/pc283-preprint-v1/PC-283-preprint-r2.pdf",
+        "source_path": "editions/pc283-preprint-v1/MANUSCRIPT.md",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v1"
+      },
+      "pdf_sha256": "30b0d97290164bcb37a245ba95cad9a486929b86960c2332238c26f0d574c0dd",
+      "release_assets": [
+        {
+          "filename": "pc283-structural-iid-supplement-r2.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v1/pc283-structural-iid-supplement-r2.tar.gz",
+          "sha256": "bc2cf8e918ccc1bea8f878ab4c52f129a36be7065b6dd1e83ab1a4cb20d444bb"
+        },
+        {
+          "filename": "PC-283-preprint-r2.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v1/PC-283-preprint-r2.pdf",
+          "sha256": "30b0d97290164bcb37a245ba95cad9a486929b86960c2332238c26f0d574c0dd"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/one-bit-qubit-simulation/"
     }
   ]
 }

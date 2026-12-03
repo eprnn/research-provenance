@@ -2,6 +2,16 @@
 
 These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The dates are from alphaXiv, and the checksums identify the PDFs at the pinned GitHub commits.
 
+## Exact one-bit simulation of local projective measurements on known pure two-qubit states
+
+Version 1 · 3 December 2026. A computer-assisted proof gives an exact classical simulation of local projective measurements on known pure two-qubit states with larger squared Schmidt coefficient from 0.630 to 1, using settings-independent shared randomness and at most one bit from Alice to Bob. The paper states the scope of its interval checks and Lean formalization.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24778353) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv1) · [Author’s site](https://ernopirinen.com/research/one-bit-qubit-simulation/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/640a90349f657bcac77ab8eaa1fb282ef35ebf37/editions/pc283-preprint-v1/PC-283-preprint-r2.pdf) · [Pinned source](https://github.com/eprnn/one-bit-qubit-simulation/blob/640a90349f657bcac77ab8eaa1fb282ef35ebf37/editions/pc283-preprint-v1/MANUSCRIPT.md)
+
+PDF SHA-256: 30b0d97290164bcb37a245ba95cad9a486929b86960c2332238c26f0d574c0dd
+
+[pc283-structural-iid-supplement-r2.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v1/pc283-structural-iid-supplement-r2.tar.gz) · SHA-256 bc2cf8e918ccc1bea8f878ab4c52f129a36be7065b6dd1e83ab1a4cb20d444bb
+
 ## When Does Requiring One More Success Change Earlier Records?
 
 Version 1.0.0 · 1 December 2026. The classification identifies when a label share is independent of total success for real and complex spherical quadratic forms. The paper proves sharp horizons of 3, 4 and 6 in dimensions two, three and four and a growing lower bound across dimensions.
