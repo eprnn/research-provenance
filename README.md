@@ -2,6 +2,14 @@
 
 This register links Erno Pirinen’s public preprints to the exact PDFs that readers can check. It also records when the research office committed to a particular finding, proof, prediction, or archive checkpoint while its contents were private. The [paper catalog](PAPERS.md) gives the public claims, versions, and sources. The [numbered register](records.json) tracks commitments starting on 28 November 2026.
 
+## Research collaboration
+
+A note from Erno Pirinen
+
+If a result here strikes you as worth pursuing, I’d welcome an independent check, a reference I should know about, or a collaboration to develop it for a peer-reviewed journal. Please tell me which paper you read and what caught your attention.
+
+[Contact Erno](https://ernopirinen.com/contact/)
+
 ## Reading the register
 
 A numbered entry binds the office to exact bytes. Each entry has a kind and a status. A held entry keeps the subject and its evidence private. An opened entry links the public disclosure and supplies the manifest and random opening value so readers can verify the match. A retired entry retains its number and gives a reason. Earlier versions remain in Git. The register includes unfavorable outcomes and corrections on the same basis as favorable ones. It covers entries from its start date, without claiming to list every idea anyone ever considered.
