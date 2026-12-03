@@ -185,6 +185,64 @@
       "author": "Erno Pirinen",
       "type": "preprint",
       "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-11-28",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv1.pdf",
+        "publication_date": "2026-11-28",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/dark-energy-braiding-bounds",
+        "commit": "1cdd3183eec2bcd03119cc7625aa1f8bb1f7dead",
+        "pdf_path": "paper.pdf",
+        "source_path": "paper.tex",
+        "release": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "c27934c6e59b0c00080f34c4a165db507c05ef8babcfba01f9c16c26f2904d59",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v1.0.0/paper.pdf",
+          "sha256": "c27934c6e59b0c00080f34c4a165db507c05ef8babcfba01f9c16c26f2904d59"
+        }
+      ]
+    },
+    {
+      "title": "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2.0.0",
+      "release_date": "2026-11-28",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv2.pdf",
+        "publication_date": "2026-11-28",
+        "version": 2
+      },
+      "github": {
+        "repository": "eprnn/dark-energy-braiding-bounds",
+        "commit": "34cae487e967f76aefc5065074f1405b1fb5d035",
+        "pdf_path": "paper.pdf",
+        "source_path": "paper.tex",
+        "release": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0"
+      },
+      "pdf_sha256": "65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1a8a2a6c08",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v2.0.0/paper.pdf",
+          "sha256": "65feeb4ff9a9399e3fa61ae9cdedbf9678b75760a6f44f15c033cf1a8a2a6c08"
+        }
+      ]
+    },
+    {
+      "title": "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
       "version": "v3.0.0",
       "release_date": "2026-11-30",
       "alphaxiv": {
@@ -504,6 +562,42 @@
         }
       ],
       "doi": "10.5281/zenodo.24695977"
+    },
+    {
+      "title": "The cold-limit exponent for parallel phase sensing in a thermal bath",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24726867",
+      "website": "https://ernopirinen.com/research/warm-phase-sensing/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv2.pdf",
+        "publication_date": "2026-12-01",
+        "version": 2
+      },
+      "github": {
+        "repository": "eprnn/warm-phase-sensing",
+        "commit": "2278c32c7176f4fe6c20c43bcfe78f2e69fc2a51",
+        "pdf_path": "warm-phase-sensing.pdf",
+        "source_path": "source/warm-phase-sensing.tex",
+        "release": "https://github.com/eprnn/warm-phase-sensing/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "c69784eb9a5ba52b3c4712ac5d698c10a46a12b78de8217dec80f4aa7572b449",
+      "release_assets": [
+        {
+          "filename": "warm-phase-sensing-source-and-checks.zip",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v1.0.0/warm-phase-sensing-source-and-checks.zip",
+          "sha256": "890342432d7d02fef68ce095f662d7adea8be0dc4019358399654752a8c1b600"
+        },
+        {
+          "filename": "warm-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v1.0.0/warm-phase-sensing.pdf",
+          "sha256": "c69784eb9a5ba52b3c4712ac5d698c10a46a12b78de8217dec80f4aa7572b449"
+        }
+      ]
     },
     {
       "title": "Square-root thermal loss in parallel phase sensing with fully exposed probes",

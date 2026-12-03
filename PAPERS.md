@@ -50,6 +50,18 @@ PDF SHA-256: 378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466
 
 ## Square-root thermal loss in parallel phase sensing with fully exposed probes
 
+### v1.0.0 · 1 December 2026
+
+**The cold-limit exponent for parallel phase sensing in a thermal bath**
+
+For fixed relaxation below one half, the bounds establish logarithmic slope one half for the loss in phase sensitivity as the bath population tends to zero. The first edition leaves a logarithmic gap between the two bounds and takes the large-probe limit first.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24726867) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.warm-phase-sensingv2) · [GitHub release](https://github.com/eprnn/warm-phase-sensing/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/warm-phase-sensing/blob/2278c32c7176f4fe6c20c43bcfe78f2e69fc2a51/warm-phase-sensing.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/warm-phase-sensing/blob/2278c32c7176f4fe6c20c43bcfe78f2e69fc2a51/source/warm-phase-sensing.tex)
+
+PDF SHA-256: `c69784eb9a5ba52b3c4712ac5d698c10a46a12b78de8217dec80f4aa7572b449`
+
+[warm-phase-sensing-source-and-checks.zip](https://github.com/eprnn/warm-phase-sensing/releases/download/v1.0.0/warm-phase-sensing-source-and-checks.zip) · SHA-256 `890342432d7d02fef68ce095f662d7adea8be0dc4019358399654752a8c1b600`
+
 Version 2.0.0 · 1 December 2026. For fixed relaxation probability below one half, the relative loss in optimal local Fisher information is of order the square root of the bath excited population. The large-wire limit comes first and the resource count includes every exposed wire.
 
 [Zenodo version DOI](https://doi.org/10.5281/zenodo.24730259) · [alphaXiv v3](https://www.alphaxiv.org/abs/2612.warm-phase-sensingv3) · [Author’s site](https://ernopirinen.com/research/warm-phase-sensing/) · [GitHub release](https://github.com/eprnn/warm-phase-sensing/releases/tag/v2.0.0) · [Pinned PDF](https://github.com/eprnn/warm-phase-sensing/blob/29789b1b8167a5b73909629270ef61b31db6a454/warm-phase-sensing.pdf) · [Pinned source](https://github.com/eprnn/warm-phase-sensing/blob/29789b1b8167a5b73909629270ef61b31db6a454/source/warm-phase-sensing.tex)
