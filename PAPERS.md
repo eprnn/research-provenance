@@ -12,6 +12,22 @@ PDF SHA-256: 30b0d97290164bcb37a245ba95cad9a486929b86960c2332238c26f0d574c0dd
 
 [pc283-structural-iid-supplement-r2.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v1/pc283-structural-iid-supplement-r2.tar.gz) · SHA-256 bc2cf8e918ccc1bea8f878ab4c52f129a36be7065b6dd1e83ab1a4cb20d444bb
 
+### v2 · 3 December 2026
+
+Version 2 revises the abstract and introduction, clarifies how the correlated proposals and the two Hall certificates work, and explains how to replay the checks. It includes the native LaTeX source. This preprint has not been peer reviewed.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24780708) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv2) · [Author’s site](https://ernopirinen.com/research/one-bit-qubit-simulation/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/2ccafac424e8328f3d245eb108dbb67ed68ea6cd/editions/pc283-preprint-v2/PC-283-LaTeX-v2.pdf) · [Pinned LaTeX source ZIP](https://github.com/eprnn/one-bit-qubit-simulation/blob/2ccafac424e8328f3d245eb108dbb67ed68ea6cd/editions/pc283-preprint-v2/pc283-latex-v2-source.zip)
+
+PDF SHA-256: `9206bb23b2bcd4106fa3c777a5baa6601a43c208d1aeb5568dcdf1397fc5689d`
+
+[pc283-latex-v2-source.zip](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2/pc283-latex-v2-source.zip) · SHA-256 `3a513bd8a4660622fee6e24e26bfc6b473d4204fba63c221918e48bf07ca95e2`
+
+[REVIEWER-COMPANION.md](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2/REVIEWER-COMPANION.md) · SHA-256 `f90d269c187181510f3cc96d54a8f26b81b6a4471f96b4d983ad4c573aef02be`
+
+[pc283-structural-iid-supplement-r2.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2/pc283-structural-iid-supplement-r2.tar.gz) · SHA-256 `bc2cf8e918ccc1bea8f878ab4c52f129a36be7065b6dd1e83ab1a4cb20d444bb`
+
+[SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2/SHA256SUMS) · SHA-256 `d0b8f29e3f48c6497bfdb72ea752330bda9d22c88e62cda1113060d592b97590`
+
 ## When Does Requiring One More Success Change Earlier Records?
 
 Version 1.0.0 · 1 December 2026. The classification identifies when a label share is independent of total success for real and complex spherical quadratic forms. The paper proves sharp horizons of 3, 4 and 6 in dimensions two, three and four and a growing lower bound across dimensions.
