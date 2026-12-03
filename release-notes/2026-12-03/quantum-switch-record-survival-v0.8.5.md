@@ -1,0 +1,1 @@
+The published preprint, LaTeX source, and exact reproduction package match the files on [Zenodo](https://doi.org/10.5281/zenodo.24690446). See the repository README to run the offline verifier. Section 6.2 of the paper describes the human and AI roles.

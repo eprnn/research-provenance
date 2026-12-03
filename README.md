@@ -10,6 +10,8 @@ If a result here strikes you as worth pursuing, I’d welcome an independent che
 
 [Contact Erno](https://ernopirinen.com/contact/)
 
+The [release-note archive](release-notes/2026-12-03/README.md) preserves the original descriptions of the paper releases selected for the 3 December 2026 invitation.
+
 ## Reading the register
 
 A numbered entry binds the office to exact bytes. Each entry has a kind and a status. A held entry keeps the subject and its evidence private. An opened entry links the public disclosure and supplies the manifest and random opening value so readers can verify the match. A retired entry retains its number and gives a reason. Earlier versions remain in Git. The register includes unfavorable outcomes and corrections on the same basis as favorable ones. It covers entries from its start date, without claiming to list every idea anyone ever considered.
