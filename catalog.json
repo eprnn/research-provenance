@@ -542,6 +542,47 @@
       ]
     },
     {
+      "title": "Attaining the passive-reference limit in thermal phase sensing with fully exposed probes",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v3.0.0",
+      "release_date": "2026-12-02",
+      "doi": "10.5281/zenodo.24739901",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4.pdf",
+        "publication_date": "2026-12-02",
+        "version": 4
+      },
+      "github": {
+        "repository": "eprnn/warm-phase-sensing",
+        "commit": "f44340cdd73e8e2c662b4fafc23bc3bc9c3595c0",
+        "pdf_path": "warm-phase-sensing.pdf",
+        "source_path": "source/warm-phase-sensing.tex",
+        "release": "https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0"
+      },
+      "pdf_sha256": "3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488",
+      "release_assets": [
+        {
+          "filename": "RELEASE-SHA256.txt",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.0/RELEASE-SHA256.txt",
+          "sha256": "6e05db41ef29cc0e2ee58a91f7a1532bd78d1bec30de2f224acf9809118786b2"
+        },
+        {
+          "filename": "warm-phase-sensing-source-and-checks.zip",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.0/warm-phase-sensing-source-and-checks.zip",
+          "sha256": "b2e697474bb01d70325c5af2f5efd5f346fcae88bf60978afee93b8b35a7c981"
+        },
+        {
+          "filename": "warm-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.0/warm-phase-sensing.pdf",
+          "sha256": "3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/warm-phase-sensing/"
+    },
+    {
       "title": "When Does Requiring One More Success Change Earlier Records?",
       "author": "Erno Pirinen",
       "type": "preprint",
@@ -699,6 +740,83 @@
         }
       ],
       "website": "https://ernopirinen.com/research/one-bit-qubit-simulation/"
+    },
+    {
+      "title": "Positive one-use private information at zero one-use coherent information in a thermal qubit channel",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-12-02",
+      "doi": "10.5281/zenodo.24739903",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv1.pdf",
+        "publication_date": "2026-12-02",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/thermal-private-information",
+        "commit": "2948f8623e572ff28a66742640eab0d1791c673c",
+        "pdf_path": "thermal-private-information.pdf",
+        "source_path": "source/thermal-private-information.tex",
+        "release": "https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "5a008eebe32bf09c40219fd2105c141e444ad5fc9059191083d26b1fdcb32620",
+      "release_assets": [
+        {
+          "filename": "RELEASE-SHA256.txt",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.0/RELEASE-SHA256.txt",
+          "sha256": "8d31ae9d0ffb646129584019e6b1a93ccb0802428351edc85f9e504ce2b8721a"
+        },
+        {
+          "filename": "thermal-private-information-source-and-checks.zip",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.0/thermal-private-information-source-and-checks.zip",
+          "sha256": "16b54eb0d9a81dc51fcb0f421502c57fa86ddb1eb498bf4b1d1c11774e4664a1"
+        },
+        {
+          "filename": "thermal-private-information.pdf",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.0/thermal-private-information.pdf",
+          "sha256": "5a008eebe32bf09c40219fd2105c141e444ad5fc9059191083d26b1fdcb32620"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/thermal-private-information/"
+    },
+    {
+      "title": "Parallel phase sensing without noiseless ancillas under amplitude damping",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1.0.0",
+      "release_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24712729",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1.pdf",
+        "publication_date": "2026-12-01",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/parallel-phase-sensing",
+        "commit": "7827aff5ba610c5c453a1816b22fc3c05ca42599",
+        "pdf_path": "parallel-phase-sensing.pdf",
+        "source_path": "source/parallel-phase-sensing.tex",
+        "release": "https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0"
+      },
+      "pdf_sha256": "b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb",
+      "release_assets": [
+        {
+          "filename": "parallel-phase-sensing-source-and-checks.zip",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.0/parallel-phase-sensing-source-and-checks.zip",
+          "sha256": "c4aeb5d51cf1ef869c1b01f7fd8bb710fbc196492f56ddc2d94a8bb7726216d0"
+        },
+        {
+          "filename": "parallel-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.0/parallel-phase-sensing.pdf",
+          "sha256": "b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/parallel-phase-sensing/"
     }
   ]
 }

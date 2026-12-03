@@ -58,6 +58,21 @@ PDF SHA-256: d1698a177bb9bde83f731e8944aa3e48b93b7511554c422c923e769160064a4a
 
 [warm-phase-sensing-source-and-checks.zip](https://github.com/eprnn/warm-phase-sensing/releases/download/v2.0.0/warm-phase-sensing-source-and-checks.zip) · SHA-256 746ad62965c19c76a152f474c2362a1d874496626ac073fe750a4c78cd55b406
 
+### v3.0.0 · 2026-12-02
+
+**Attaining the passive-reference limit in thermal phase sensing with fully exposed probes**
+
+This edition derives the exact passive-reference rate at prescribed ground populations where the receiver's information exceeds the purified bath's. It reaches the optimized passive-reference limit for each fixed relaxation probability below one half and sufficiently small positive bath occupation, and at a separate five-percent bath point. The numerical and Lean checks cover named finite inequalities and identities; the coding and asymptotic passage use the written proofs.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24739901) · [alphaXiv v4](https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4) · [Author’s site](https://ernopirinen.com/research/warm-phase-sensing/) · [GitHub release](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0) · [Pinned PDF](https://github.com/eprnn/warm-phase-sensing/blob/f44340cdd73e8e2c662b4fafc23bc3bc9c3595c0/warm-phase-sensing.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/warm-phase-sensing/blob/f44340cdd73e8e2c662b4fafc23bc3bc9c3595c0/source/warm-phase-sensing.tex)
+
+PDF SHA-256: `3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488`
+
+[RELEASE-SHA256.txt](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.0/RELEASE-SHA256.txt) · SHA-256 `6e05db41ef29cc0e2ee58a91f7a1532bd78d1bec30de2f224acf9809118786b2`
+[warm-phase-sensing-source-and-checks.zip](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.0/warm-phase-sensing-source-and-checks.zip) · SHA-256 `b2e697474bb01d70325c5af2f5efd5f346fcae88bf60978afee93b8b35a7c981`
+
+[All Zenodo versions](https://doi.org/10.5281/zenodo.24726866) · [Previous edition, v2.0.0](https://doi.org/10.5281/zenodo.24730259) · [Separate earlier cold-bath paper](https://doi.org/10.5281/zenodo.24712729)
+
 ## What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting
 
 Published 30 November 2026. Version 0.8.5 gives sharp terminal-readout bounds and compares two reporting policies on the same switch design. Its apparatus assumptions and human and AI roles are stated in the paper.
@@ -231,3 +246,32 @@ This edition aligns the first-page AI disclosure with the abstract.
 PDF SHA-256: `845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2`
 
 [finite-mass-lenses-source.zip](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.1/finite-mass-lenses-source.zip) · SHA-256 `91d976606c6bc260674361ce2305fa7e70f29c64c7faf34d55957d6b766bdb6d`
+
+## Positive one-use private information at zero one-use coherent information in a thermal qubit channel
+
+v1.0.0 · 2026-12-02
+
+For the specified thermal qubit channel, the paper certifies a positive one-use private-information witness and bounds the one-use coherent information of every input by zero. The Lean witness is unconditional; the Lean all-input bound uses scalar premises checked by the separate interval replay. The paper does not settle the regularized quantum capacity.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24739903) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.thermal-private-informationv1) · [Author’s site](https://ernopirinen.com/research/thermal-private-information/) · [GitHub release](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/thermal-private-information/blob/2948f8623e572ff28a66742640eab0d1791c673c/thermal-private-information.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/thermal-private-information/blob/2948f8623e572ff28a66742640eab0d1791c673c/source/thermal-private-information.tex)
+
+PDF SHA-256: `5a008eebe32bf09c40219fd2105c141e444ad5fc9059191083d26b1fdcb32620`
+
+[RELEASE-SHA256.txt](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.0/RELEASE-SHA256.txt) · SHA-256 `8d31ae9d0ffb646129584019e6b1a93ccb0802428351edc85f9e504ce2b8721a`
+[thermal-private-information-source-and-checks.zip](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.0/thermal-private-information-source-and-checks.zip) · SHA-256 `16b54eb0d9a81dc51fcb0f421502c57fa86ddb1eb498bf4b1d1c11774e4664a1`
+
+[Lean and interval-check scope](https://github.com/eprnn/thermal-private-information/blob/2948f8623e572ff28a66742640eab0d1791c673c/FORMAL-COVERAGE.md)
+
+## Parallel phase sensing without noiseless ancillas under amplitude damping
+
+v1.0.0 · 2026-12-01
+
+For a fixed amplitude-damping probability strictly below one half, the written argument attains the passive-reference asymptotic quantum Fisher information per fully exposed qubit. The release includes numerical checks of specified finite examples. A later Lean supplement checks selected finite identities, threshold statements and arithmetic, separately from the archived v1.0.0 files.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24712729) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1) · [Author’s site](https://ernopirinen.com/research/parallel-phase-sensing/) · [GitHub release](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/parallel-phase-sensing/blob/7827aff5ba610c5c453a1816b22fc3c05ca42599/parallel-phase-sensing.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/parallel-phase-sensing/blob/7827aff5ba610c5c453a1816b22fc3c05ca42599/source/parallel-phase-sensing.tex)
+
+PDF SHA-256: `b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb`
+
+[parallel-phase-sensing-source-and-checks.zip](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.0/parallel-phase-sensing-source-and-checks.zip) · SHA-256 `c4aeb5d51cf1ef869c1b01f7fd8bb710fbc196492f56ddc2d94a8bb7726216d0`
+
+[Later Lean supplement and its coverage](https://github.com/eprnn/parallel-phase-sensing/blob/6e767291b47026d92c2152a4667808390a8d1d0a/lean/README.md)
