@@ -1,5 +1,7 @@
 # Research provenance
 
+Browse the [public research results and releases](RESULTS.md) for the repositories, release history and Physics Commons contributions.
+
 This register links Erno Pirinen’s public preprints to the exact PDFs that readers can check. It also records when the research office committed to a particular finding, proof, prediction, or archive checkpoint while its contents were private. The [paper catalog](PAPERS.md) gives the public claims, versions, and sources. The [numbered register](records.json) tracks commitments starting on 28 November 2026.
 
 ## Research collaboration

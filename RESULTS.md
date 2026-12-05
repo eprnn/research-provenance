@@ -1,0 +1,98 @@
+# Research results and releases
+
+Snapshot read: 2026-12-05 20:34:40 UTC
+
+The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
+
+| Repository | Description | Latest release | Venue |
+| --- | --- | --- | --- |
+| [one-bit-qubit-simulation](https://github.com/eprnn/one-bit-qubit-simulation) | One-bit simulation of entangled qubit pairs: exact protocol for p ≥ 0.63, limits of hemisphere and affine responses, local models for the lossy singlet. Papers, interval certificates and Lean supplements. | [pc283-p0630-second-verifier-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-second-verifier-v1) (2026-12-05) | [PC-283 six-axis protocols](https://github.com/OpenRSI-Foundation/physics-commons/issues/206) · [hemisphere obstruction](https://github.com/OpenRSI-Foundation/physics-commons/issues/207) · [affine obstruction](https://github.com/OpenRSI-Foundation/physics-commons/issues/230) · [bound at 0.630](https://github.com/OpenRSI-Foundation/physics-commons/issues/242) · [earlier 0.66 filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/35) · [PC-852 problem proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/235) |
+| [thermal-qubit-capacity-witness](https://github.com/eprnn/thermal-qubit-capacity-witness) | Reproducible finite-block quantum capacity lower bounds for the qubit thermal attenuator at 51% survival and 1% bath excitation. | no release yet | [PC-249 qubit filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/23) |
+| [bosonic-thermal-capacity-witness](https://github.com/eprnn/bosonic-thermal-capacity-witness) | Certified positive quantum capacity of a bosonic thermal attenuator at unit bath occupancy | no release yet | [PC-249 filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/27) · [venue checker at 0.7815](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7345835878) · [local checker at 0.7806 and independent positive-capacity certificate at 0.7800](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7346674787) |
+| [thermal-private-information](https://github.com/eprnn/thermal-private-information) | Positive one-use private information at zero one-use coherent information in a thermal qubit channel. Manuscript, formal supplement and reproducible checks. | [v1.0.0](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0) (2026-12-02) |  |
+| [warm-phase-sensing](https://github.com/eprnn/warm-phase-sensing) | Preprint, LaTeX source and reproducibility checks for parallel phase sensing in a thermal bath. | [v3.0.0](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0) (2026-12-02) |  |
+| [parallel-phase-sensing](https://github.com/eprnn/parallel-phase-sensing) | Parallel phase sensing without noiseless ancillas under amplitude damping. Preprint, source and reproducible checks. | [v1.0.0](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0) (2026-12-01) |  |
+| [four-spin-memory-benchmark](https://github.com/eprnn/four-spin-memory-benchmark) | Reproducible calculations for star and triangle pair measurements in a four-spin quantum memory benchmark. | [v1.2.1](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1) (2026-11-30) |  |
+| [tetrahedral-schur-channel](https://github.com/eprnn/tetrahedral-schur-channel) | Paper and verified Lean proofs for the two-use plateau and strict three-use separation of the tetrahedral Schur channel. | [v2.0.1](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1) (2026-11-30) |  |
+| [quantum-switch-record-survival](https://github.com/eprnn/quantum-switch-record-survival) | What Can a Missed Quantum-Switch Trial Tell Us? Preprint, proofs, and offline reproduction. DOI 10.5281/zenodo.24690446 | [v0.8.5](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5) (2026-11-30) |  |
+| [clock-array-ramsey-readout](https://github.com/eprnn/clock-array-ramsey-readout) | Tagged Ramsey and collective clock-array observables in a nuclear-clock interferometer. Comment, derivations and numerical checks. | [v2.0.1](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) (2026-11-30) |  |
+| [record-selection](https://github.com/eprnn/record-selection) | Two linked preprints on spherical record selection and sharp finite horizons, with exact checks and Lean certificates. | [v1.0.0](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) (2026-12-01) |  |
+| [rotor-bond-covariance](https://github.com/eprnn/rotor-bond-covariance) | Proof and formal supplement for bond-power covariance across a two-edge cut in a ferromagnetic O(n) model. | no release yet |  |
+| [willmore-torus-localization](https://github.com/eprnn/willmore-torus-localization) | Certified converging bounds on ground-state localization over curvature-constrained Willmore-minimizing tori. | no release yet | [PC-836 problem thread](https://github.com/OpenRSI-Foundation/physics-commons/issues/2) · [lab contribution in comments](https://github.com/OpenRSI-Foundation/physics-commons/issues/2#issuecomment-7344785386) |
+| [finite-mass-lenses](https://github.com/eprnn/finite-mass-lenses) | Finite mass sheets and distance ambiguity in gravitational-wave lensing: preprint, source and reproduction tools. | [v1.0.1](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) (2026-11-30) |  |
+| [quasar-proper-motion-helicity](https://github.com/eprnn/quasar-proper-motion-helicity) | When a quasar proper-motion map can measure gravitational-wave handedness. Paper, covariance proof, and synthetic checks. | [v2.0.1](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) (2026-11-30) |  |
+| [dark-energy-braiding-bounds](https://github.com/eprnn/dark-energy-braiding-bounds) | Preprint, proofs and reproduction files for local and finite-window bounds on kinetic braiding in phantom dark energy | [v3.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) (2026-11-30) |  |
+| [research-provenance](https://github.com/eprnn/research-provenance) | Preprints, signed research records, and independently verifiable timestamps | no release yet |  |
+
+## All releases
+
+### one-bit-qubit-simulation
+
+- [pc283-p0630-second-verifier-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-second-verifier-v1) (2026-12-05)
+- [pc283-affine-paper-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1) (2026-12-05)
+- [pc283-affine-responses-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-responses-v1) (2026-12-05)
+- [pc283-hemisphere-responses-v2](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2) (2026-12-04)
+- [singlet-detection-paper-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1) (2026-12-04)
+- [pc283-hemisphere-responses-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v1) (2026-12-04)
+- [pc283-finite-settings-v2](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-finite-settings-v2) (2026-12-04)
+- [singlet-one-sided-detection-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-one-sided-detection-v1) (2026-12-04)
+- [pc283-centered-hemispheres-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-centered-hemispheres-v1) (2026-12-04)
+- [pc283-finite-settings-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-finite-settings-v1) (2026-12-04)
+- [pc283-preprint-v2](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2) (2026-12-03)
+- [pc283-preprint-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v1) (2026-12-03)
+- [pc283-p0630-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) (2026-12-03)
+
+### thermal-private-information
+
+- [v1.0.0](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0) (2026-12-02)
+
+### warm-phase-sensing
+
+- [v3.0.0](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0) (2026-12-02)
+- [v2.0.0](https://github.com/eprnn/warm-phase-sensing/releases/tag/v2.0.0) (2026-12-01)
+- [v1.0.0](https://github.com/eprnn/warm-phase-sensing/releases/tag/v1.0.0) (2026-12-01)
+
+### parallel-phase-sensing
+
+- [v1.0.0](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0) (2026-12-01)
+
+### four-spin-memory-benchmark
+
+- [v1.2.1](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1) (2026-11-30)
+- [v1.2.0](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.0) (2026-11-30)
+
+### tetrahedral-schur-channel
+
+- [v2.0.1](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1) (2026-11-30)
+- [v2.0.0](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.0) (2026-11-30)
+
+### quantum-switch-record-survival
+
+- [v0.8.5](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5) (2026-11-30)
+
+### clock-array-ramsey-readout
+
+- [v2.0.1](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) (2026-11-30)
+- [v2.0.0](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.0) (2026-11-30)
+
+### record-selection
+
+- [v1.0.0](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) (2026-12-01)
+
+### finite-mass-lenses
+
+- [v1.0.1](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) (2026-11-30)
+- [v1.0.0](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.0) (2026-11-30)
+
+### quasar-proper-motion-helicity
+
+- [v2.0.1](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) (2026-11-30)
+- [v2.0.0](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0) (2026-11-30)
+
+### dark-energy-braiding-bounds
+
+- [v3.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) (2026-11-30)
+- [v3.0.0](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0) (2026-11-30)
+- [v2.0.0](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0) (2026-11-28)
+- [v1.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.1) (2026-11-28)
+- [v1.0.0](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.0) (2026-11-28)
