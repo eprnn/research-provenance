@@ -1,0 +1,115 @@
+{
+  "result_releases": [
+    {
+      "title": "Limits of one-bit protocols using centered hemisphere responses",
+      "type": "signed_result_release",
+      "external_peer_review": "unverified",
+      "published_at": "2026-12-04T17:54:41Z",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "tag": "pc283-centered-hemispheres-v1",
+        "tag_object": "f4c62866b520f5eb0ddb04057d5eaa2342310850",
+        "commit": "d6d5ee4663f31b130437a88959a6c89b62ee91f4",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-centered-hemispheres-v1",
+        "notes_path": "editions/pc283-centered-hemispheres-v1/RELEASE-NOTES.md"
+      },
+      "scope": "For 0 < c = 2p−1 ≤ 99/1000, no one-bit protocol using two centered hemisphere responses for Bob reproduces every local projective Born probability. This is a restricted response-class exclusion, not an exclusion at Bell or of unrestricted one-bit protocols.",
+      "release_assets": [
+        {
+          "filename": "certified-margin.png",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-centered-hemispheres-v1/certified-margin.png",
+          "sha256": "98de01630cbf8a82c79771fe1ad6bd8d93d172f5c09f1f97d0ed387465357f20"
+        },
+        {
+          "filename": "ISSUE.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-centered-hemispheres-v1/ISSUE.md",
+          "sha256": "dfeab2853235a57d81e25000fabbaca26813e462853d4121beebe0220e3351a8"
+        },
+        {
+          "filename": "pc283-centered-hemispheres-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-centered-hemispheres-v1/pc283-centered-hemispheres-v1.tar.gz",
+          "sha256": "20e3a6b096626db6630bfbf6bcb76db332dc735fd7ba4c07b8e3d8dafaface89"
+        },
+        {
+          "filename": "RELEASE-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-centered-hemispheres-v1/RELEASE-NOTES.md",
+          "sha256": "659c8af6c883d0691b0ad89ccd282a7795370b443e5733e51c14e4019cf7edc5"
+        },
+        {
+          "filename": "TITLE.txt",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-centered-hemispheres-v1/TITLE.txt",
+          "sha256": "0b16b37a2fa622dc86b309411f67bb3af6b9e3e3d786a9a919d217731e79c207"
+        }
+      ],
+      "related_paper_releases": [
+        "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v1",
+        "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2"
+      ]
+    },
+    {
+      "title": "A local singlet model with one perfect detector",
+      "type": "signed_result_release",
+      "external_peer_review": "unverified",
+      "published_at": "2026-12-04T18:30:11Z",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "tag": "singlet-one-sided-detection-v1",
+        "tag_object": "edded9ff2acd322f48754faca73b1f42c55f83dd",
+        "commit": "ae6aa7eb788c590521cd05e3a4a3d22f3a5ed98d",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-one-sided-detection-v1",
+        "notes_path": "editions/singlet-one-sided-detection-v1/RELEASE-NOTES.md"
+      },
+      "scope": "For all projective axes on a two-qubit singlet, a zero-communication local model with Bob perfect reproduces all six outcome cells at Alice efficiency 5000/9057, including no-click events. This is an achievable efficiency, not an optimum.",
+      "release_assets": [
+        {
+          "filename": "efficiency.png",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-one-sided-detection-v1/efficiency.png",
+          "sha256": "b7034270dd2df0b9cd53cb561e7fabce5053ba6e3df9aaabad02ec68fec6ee3c"
+        },
+        {
+          "filename": "RELEASE-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-one-sided-detection-v1/RELEASE-NOTES.md",
+          "sha256": "6cbec4f559716cd73eddaefc3bb2f69cee107be6f496dbc667c4fff2c2ca456c"
+        },
+        {
+          "filename": "singlet-one-sided-detection-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-one-sided-detection-v1/singlet-one-sided-detection-v1.tar.gz",
+          "sha256": "f00549fce0175e43ac2ec445f171c48a5228688bda3b6b9dc8d51d40ff40210f"
+        }
+      ],
+      "related_paper_releases": [
+        "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1"
+      ]
+    },
+    {
+      "title": "Two affine sign responses fail near maximal entanglement",
+      "type": "signed_result_release",
+      "external_peer_review": "unverified",
+      "published_at": "2026-12-05T01:49:50Z",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "tag": "pc283-affine-responses-v1",
+        "tag_object": "55e7a9abed596279adaf3b48b29208e862454820",
+        "commit": "93588f01abf56890ea6b24ed611ad88f82b1c3c6",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-responses-v1",
+        "notes_path": "editions/pc283-affine-responses-v1/RELEASE-NOTES.md"
+      },
+      "scope": "For some positive c₁, no exact one-bit simulation with two affine sign responses for Bob reproduces all binary projective Born probabilities for 0 < c = 2p−1 ≤ c₁. The original result establishes existence of an interval, not the later explicit endpoint.",
+      "release_assets": [
+        {
+          "filename": "ASSET-SHA256SUMS",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-responses-v1/ASSET-SHA256SUMS",
+          "sha256": "8209a8bf0923bd928edd895e9d5e29ad0570eb9fa0ded84bdf11a5c114781dd5"
+        },
+        {
+          "filename": "pc283-affine-responses-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-responses-v1/pc283-affine-responses-v1.tar.gz",
+          "sha256": "2e211eb240de41ca4e8d53bea45a498c7b5a9d64fc75212b768fada0964d890a"
+        }
+      ],
+      "related_paper_releases": [
+        "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1"
+      ]
+    }
+  ]
+}

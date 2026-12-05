@@ -119,6 +119,294 @@
       "state": "held",
       "commitment": "e375e7cf256264959c29360cb3552895642ec838cb702c1573286099910a5715",
       "review_by": "2026-12-01"
+    },
+    {
+      "id": "000018",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "983c1d22d11e4005e5802e53eaf6a691140e5cdcae130212a203432af21330db"
+    },
+    {
+      "id": "000019",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "d7bed3f90b233a2f5ec7a0dcb0b88b3bcf40d8566a740761807f7e7fd338d59c"
+    },
+    {
+      "id": "000020",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "e70354146a335dd79ba1572a54869f370867e0b6bf9ed82be8d573d278b41302"
+    },
+    {
+      "id": "000021",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "3a86124c1ac9cdd26e49e4a10db8e817f5c5cdb5faf20bbb2f918274d4587bfe"
+    },
+    {
+      "id": "000022",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "499bb1959677edeb9db8c8b547f5b8532db2d05e3b6c303679c10c87267fbcdc"
+    },
+    {
+      "id": "000023",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "735fc6563a8e789bc59995abbdeb10e5114f168e5f54ed2a9dd9c97069d83c6d"
+    },
+    {
+      "id": "000024",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "89d31e9590715a91e136eb4f2e8df84a0bb38c297934ac941f13f1fb297733e6"
+    },
+    {
+      "id": "000025",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "d9e0044f01861f1bf054393ad955a9ad2002cd01a905261f206cc1f0ced910ae"
+    },
+    {
+      "id": "000026",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "4cbb4176e600663e57fbc6e95a587ed9e7b644a1d69d7b5a4a22a9f46a979721"
+    },
+    {
+      "id": "000027",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "2ab36df8a360218b5a57e98c6b3674e3aecfea397ae9c65fc6a27beeab41990b"
+    },
+    {
+      "id": "000028",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "f928dce75ddae569f4c7d0a654420f985b3d96322de66734f2da0100e618a44f"
+    },
+    {
+      "id": "000029",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "87f66f58f4cf350718c60976dd356387ebbcdbb2471e52ea25bb3cda6375ca06"
+    },
+    {
+      "id": "000030",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "88cf9ee59ac325bb4c275cdea000ff5074e31da4668b5fe125ede9d40bb7354d"
+    },
+    {
+      "id": "000031",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "c3fd5b1d3ed72405f54a28a52cb52f8777c94360d1d89aaf096a0d06e080c577"
+    },
+    {
+      "id": "000032",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "7c9463171d2033d7428f9cbca25639c9f47ca840c5370b051c53945a0c556149"
+    },
+    {
+      "id": "000033",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "1c46f5e2ec6297a8a23c8c84fcb99153a71b684d81869e2f11638e77dbc439a8"
+    },
+    {
+      "id": "000034",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "29b31d8769fda0ff208b849dbd87fe8cd3770cb1191853488070025fccc98074"
+    },
+    {
+      "id": "000035",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "7679306e6d6b3e7ad94543993cb7d26868daa6248118542cd0bdc52cf6f5c3be"
+    },
+    {
+      "id": "000036",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "3b4387823fd183976e56aa9524debf216ada2624e93f6dd82dd3537177765f50"
+    },
+    {
+      "id": "000037",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "29ce8a60fff12011224d1ad89d1b9a61e05ea3583fffd79035cfed8bfed86456"
+    },
+    {
+      "id": "000038",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "281ff6dbba4fbac7ada0f0291335a711f1b3dd28d1ad81ff22169275058652d3"
+    },
+    {
+      "id": "000039",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "e918518c418b117c710a60513534fc1d6a5580ffc1c8f85f5761baf1283559a4"
+    },
+    {
+      "id": "000040",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "b136a379a3b6fbcf2b22a6c73d5dba9891c44ac72034280c2ed215760a18a789"
+    },
+    {
+      "id": "000041",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "fb0cd277b52349bf714167ae54779c0860868e1a8473f2688ddc4694f41b1a10"
+    },
+    {
+      "id": "000042",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "6e08fc89e40a573e7150c2658aadbc1cd21ca826f2b2741185b74d3486943387"
+    },
+    {
+      "id": "000043",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "563f3a848c68695f8cd5f69a960900262e27c2d88585668e840679db8ccbfe58"
+    },
+    {
+      "id": "000044",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "f2505aa4d4a56c09df4989516ac1c8adf68de731141deca2342bcb7dca782409"
+    },
+    {
+      "id": "000045",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "eb9888934e8f5f635ebc3b3bc5057849729c404880e1ecc290c6e22e5e622336"
+    },
+    {
+      "id": "000046",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "ab1b77032bf7d40394139101e13ae1daa353f6bc2b70299ca16a42bb649391ea"
+    },
+    {
+      "id": "000047",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "5944fcc83a8a91942ff98d124994b713cf167c8eb099dcb0f2c9df08a270df62"
+    },
+    {
+      "id": "000048",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "80c82faded4e22ee977121c43d9d1057b96e31d4ba88c56b5430981c955e016a"
+    },
+    {
+      "id": "000049",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "053269a0dbb2e20984e59cf043595408bf7f8c5d4f98b42b9aa26622af633f83"
+    },
+    {
+      "id": "000050",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "91d31deaa77955ade586223e229544fe1bda9ea294abf44fa89dc02533251ec7"
+    },
+    {
+      "id": "000051",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "d601095659f7825f1500f35fdc0d83c3dda5ffe92c692b0d83a5ecdcedcbee7a"
+    },
+    {
+      "id": "000052",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "2a9df21ad9f614ad878414eb348310bda6088450cb0b44ed51d780a82b5324e0"
+    },
+    {
+      "id": "000053",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "8f39133a2b5473ebcec3d6560fc610bd3bae4b4e755afdcd205af0d16d8aa7d7"
+    },
+    {
+      "id": "000054",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "2a3878854ed2df8f0a8b2df3119a2e64ac398c6db33820d025e992fba5dcdfa0"
+    },
+    {
+      "id": "000055",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "0f5ce7cd647e91b226273ea980dcd497f2b8a7dd93ce02e0f52791f99d1c5e55"
+    },
+    {
+      "id": "000056",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "41ea7af50309ecad1da436500331a411543f6f918c9c3495fa1d5b5b6eada8fc"
+    },
+    {
+      "id": "000057",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "8b22d5f5a2812ff0de144e88ebaa25fa460231b5a83d36acc60d918aae7d8523"
+    },
+    {
+      "id": "000058",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "5738e5c468b24860db2ebfe7e37b8be4c32a2b6846e8d66e712284f7603c7dc0"
+    },
+    {
+      "id": "000059",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "245419674e91e7130c3f6ae9cab4ef09bd60fec2cc169fa29cae7a8186c51aab"
+    },
+    {
+      "id": "000060",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "1fea794aba22f4ad618a349b210f528a110d9bbfeaff000529e5d657ed1b74fc"
+    },
+    {
+      "id": "000061",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "9fd162470b269dc5a62746adb7b5821c1b8c23b11cb127ece6e8bcc703b9f865"
+    },
+    {
+      "id": "000062",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "ef9a36022bae3eb87cda1867105c2410059a5bb7a6ae12360f7123ec3c7570d8"
+    },
+    {
+      "id": "000063",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "02dd304c02d1be0729d338552b053e636c863029b45329bf6978fdc32a68f606"
+    },
+    {
+      "id": "000064",
+      "kind": "prediction",
+      "state": "documented",
+      "commitment": "73e2d83e700beb00c9af38f69d12488f47d753f641e60f2b707ecf9d9ad285ab"
+    },
+    {
+      "id": "000065",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "4d14ece62621d04060e8a605b169bb9dca41d31d26f39be71fa695022359165c"
     }
   ]
 }

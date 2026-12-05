@@ -22,8 +22,10 @@ def check_records(ca_file, opening):
         data = payload.read_bytes()
         if len(data) != 32 or data.hex() != entry["commitment"]:
             raise ValueError(f"{number} commitment mismatch")
-        if entry["state"] not in {"held", "opened", "retired"}:
+        if entry["state"] not in {"held", "opened", "retired", "documented"}:
             raise ValueError(f"{number} invalid record state")
+        if entry["state"] == "documented" and set(entry) != {"id", "kind", "state", "commitment"}:
+            raise ValueError(f"{number} documented records may not have review or disposition fields")
         if entry["state"] == "opened" and not entry.get("public_url"):
             raise ValueError(f"{number} missing public disclosure URL")
         if entry["state"] == "retired" and not entry.get("reason"):

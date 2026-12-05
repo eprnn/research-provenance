@@ -1,6 +1,68 @@
 # Public papers
 
-These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The dates are from alphaXiv, and the checksums identify the PDFs at the pinned GitHub commits.
+These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier entries use the alphaXiv dates. The checksums identify the PDFs at the pinned GitHub commits.
+
+[Associated PC-283 signed result releases](release-notes/2026-12-05/pc283-result-releases.md) · [Machine-readable result-release records](release-notes/2026-12-05/pc283-result-releases.json)
+
+## An explicit near-Bell obstruction for one-bit protocols with affine responses
+
+### v1 · 5 December 2026
+
+For a pure two-qubit state with larger squared Schmidt coefficient 1/2 < p ≤ 1/2 + 2⁻¹⁹³, no exact one-bit protocol using two affine sign responses for Bob reproduces all local binary projective probabilities. The explicit interval strengthens the separate qualitative affine result. The sharpness supplement concerns one conditional row; existence of a general unrestricted common source remains open. This preprint has not been peer reviewed.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24854489) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1) · [Author’s site](https://ernopirinen.com/research/pc283-affine-responses/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/cd7f946d0699e05ef2251f09c277b21e4b122b33/editions/pc283-affine-paper-v1/pc283-affine-responses-v1.pdf) · [Pinned editable source archive](https://github.com/eprnn/one-bit-qubit-simulation/blob/cd7f946d0699e05ef2251f09c277b21e4b122b33/editions/pc283-affine-paper-v1/pc283-affine-paper-v1.tar.gz)
+
+PDF SHA-256: `0a2cc37367b83e1c4f9be5140cfb71f1a766d3ad73a2641ada76599147baf355`
+
+[pc283-affine-paper-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-paper-v1.tar.gz) · SHA-256 `e0f70ddbf89243edcd6a6760e08c521d151fcc1948c7726da9f4d5b3a712ef10`
+
+[pc283-affine-responses-supplement-v1.pdf](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-responses-supplement-v1.pdf) · SHA-256 `8680a8a5bbd6510ff99bf5bdfcc567fc170f548957bff4ca7683f69eea59019e`
+
+[pc283-affine-supplements-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-supplements-v1.tar.gz) · SHA-256 `8d120a9a2dbd5f2be9286fad4cd2de3be33533c2e018b07fec636372cbf9370d`
+
+## Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057
+
+### v1 · 4 December 2026
+
+An exact zero-communication model for the maximally entangled two-qubit singlet attains one-sided detection efficiency 5000/9057 with the other detector perfect and equal independent efficiencies 10000/14057 on both sides. The complete outcome laws include no-click events. The optimal efficiency remains open. This preprint has not been peer reviewed.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24848061) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.singlet-detectionv1) · [Author’s site](https://ernopirinen.com/research/singlet-detection/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/3a1983f90e40210805cd86c7b46aba96783f06a1/editions/singlet-detection-paper-v1/singlet-detection.pdf) · [Pinned editable source archive](https://github.com/eprnn/one-bit-qubit-simulation/blob/3a1983f90e40210805cd86c7b46aba96783f06a1/editions/singlet-detection-paper-v1/singlet-detection-paper-v1.tar.gz)
+
+PDF SHA-256: `c90ee109bfda7366972164327278ed5da01e3918037f05038f37de25d141762f`
+
+[singlet-detection-paper-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1/singlet-detection-paper-v1.tar.gz) · SHA-256 `f4f082f585b60217647eca8dad39cba452e6b1a4a7abfe0fb053dfe0aecb949f`
+
+[singlet-detection-supplement-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1/singlet-detection-supplement-v1.tar.gz) · SHA-256 `66495cffe0078cb7764f86c1b1afce6f1f28f2dc7eda5f7270eb22c3ced5fd1c`
+
+## Limits of hemisphere responses in one-bit simulation of entangled qubit pairs
+
+### v1 · 4 December 2026
+
+For a known pure two-qubit state with larger squared Schmidt coefficient 1/2 < p ≤ 1099/2000, two centered hemisphere responses selected by one bit cannot reproduce all binary projective measurements on both qubits. Arbitrarily correlated or singular shared offers and randomized Alice routing are included. The paper separately gives an exact finite seven-Alice, fifteen-Bob control at p = 121/221. The general one-bit question is not settled. This preprint has not been peer reviewed.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24847056) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv1) · [Author’s site](https://ernopirinen.com/research/pc283-hemisphere-responses/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/03e5479e711935c3c0823618a4565ec3be41b415/editions/pc283-hemisphere-responses-v1/paper.pdf) · [Pinned editable source archive](https://github.com/eprnn/one-bit-qubit-simulation/blob/03e5479e711935c3c0823618a4565ec3be41b415/editions/pc283-hemisphere-responses-v1/pc283-hemisphere-responses-v1.tar.gz)
+
+PDF SHA-256: `da3c77bc302ece5d8d6a637193b30a12390816e5adfa78d61e2503a93160696c`
+
+[pc283-hemisphere-7x15-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-7x15-v1.tar.gz) · SHA-256 `3b2d7cbe2c8b5d5afee61e1085f0556dd3843466b7a45b06124589f697f4d504`
+
+[pc283-hemisphere-lean-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-lean-v1.tar.gz) · SHA-256 `fb6c3d4ea21fb6ff583c9507cac59e54a4b02d3756468b0aab1ce16e62e551bc`
+
+[pc283-hemisphere-responses-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-responses-v1.tar.gz) · SHA-256 `36414f448dda24fe0ee6573b0a3fa851d354323c64f3df9d596994a7836165b3`
+
+### v2 · 5 December 2026
+
+Version 2 changes the title-page byline and date/status line, leaving the mathematical results unchanged. The two reproduction companions are byte-identical to those of version 1. This preprint has not been peer reviewed.
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24848171) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2) · [Author’s site](https://ernopirinen.com/research/pc283-hemisphere-responses/) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/5d1832d071b86704c947151cb208c3820a8a638b/editions/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.pdf) · [Pinned editable source archive](https://github.com/eprnn/one-bit-qubit-simulation/blob/5d1832d071b86704c947151cb208c3820a8a638b/editions/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.tar.gz)
+
+PDF SHA-256: `56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05`
+
+[pc283-hemisphere-7x15-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-7x15-v1.tar.gz) · SHA-256 `3b2d7cbe2c8b5d5afee61e1085f0556dd3843466b7a45b06124589f697f4d504`
+
+[pc283-hemisphere-lean-v1.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-lean-v1.tar.gz) · SHA-256 `fb6c3d4ea21fb6ff583c9507cac59e54a4b02d3756468b0aab1ce16e62e551bc`
+
+[pc283-hemisphere-responses-v2.tar.gz](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.tar.gz) · SHA-256 `bdac92759933d21547385c082be528facc731fa1e42631f35a34e7cc9c614248`
 
 ## Exact one-bit simulation of local projective measurements on known pure two-qubit states
 

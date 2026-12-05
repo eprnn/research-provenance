@@ -911,6 +911,191 @@
         }
       ],
       "website": "https://ernopirinen.com/research/parallel-phase-sensing/"
+    },
+    {
+      "title": "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1",
+      "edition_date": "2026-12-04",
+      "release_date": "2026-12-04",
+      "doi": "10.5281/zenodo.24847056",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv1.pdf",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "03e5479e711935c3c0823618a4565ec3be41b415",
+        "pdf_path": "editions/pc283-hemisphere-responses-v1/paper.pdf",
+        "source_path": "editions/pc283-hemisphere-responses-v1/pc283-hemisphere-responses-v1.tar.gz",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v1",
+        "published_at": "2026-12-04T21:47:35Z"
+      },
+      "pdf_sha256": "da3c77bc302ece5d8d6a637193b30a12390816e5adfa78d61e2503a93160696c",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/paper.pdf",
+          "sha256": "da3c77bc302ece5d8d6a637193b30a12390816e5adfa78d61e2503a93160696c"
+        },
+        {
+          "filename": "pc283-hemisphere-7x15-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-7x15-v1.tar.gz",
+          "sha256": "3b2d7cbe2c8b5d5afee61e1085f0556dd3843466b7a45b06124589f697f4d504"
+        },
+        {
+          "filename": "pc283-hemisphere-lean-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-lean-v1.tar.gz",
+          "sha256": "fb6c3d4ea21fb6ff583c9507cac59e54a4b02d3756468b0aab1ce16e62e551bc"
+        },
+        {
+          "filename": "pc283-hemisphere-responses-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v1/pc283-hemisphere-responses-v1.tar.gz",
+          "sha256": "36414f448dda24fe0ee6573b0a3fa851d354323c64f3df9d596994a7836165b3"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/pc283-hemisphere-responses/"
+    },
+    {
+      "title": "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v2",
+      "edition_date": "2026-12-05",
+      "release_date": "2026-12-04",
+      "doi": "10.5281/zenodo.24848171",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2.pdf",
+        "publication_date": "2026-12-04",
+        "version": 2
+      },
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "5d1832d071b86704c947151cb208c3820a8a638b",
+        "pdf_path": "editions/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.pdf",
+        "source_path": "editions/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.tar.gz",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2",
+        "published_at": "2026-12-04T22:37:58Z"
+      },
+      "pdf_sha256": "56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05",
+      "release_assets": [
+        {
+          "filename": "pc283-hemisphere-7x15-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-7x15-v1.tar.gz",
+          "sha256": "3b2d7cbe2c8b5d5afee61e1085f0556dd3843466b7a45b06124589f697f4d504"
+        },
+        {
+          "filename": "pc283-hemisphere-lean-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-lean-v1.tar.gz",
+          "sha256": "fb6c3d4ea21fb6ff583c9507cac59e54a4b02d3756468b0aab1ce16e62e551bc"
+        },
+        {
+          "filename": "pc283-hemisphere-responses-v2.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.pdf",
+          "sha256": "56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05"
+        },
+        {
+          "filename": "pc283-hemisphere-responses-v2.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2/pc283-hemisphere-responses-v2.tar.gz",
+          "sha256": "bdac92759933d21547385c082be528facc731fa1e42631f35a34e7cc9c614248"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/pc283-hemisphere-responses/"
+    },
+    {
+      "title": "Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1",
+      "edition_date": "2026-12-04",
+      "release_date": "2026-12-04",
+      "doi": "10.5281/zenodo.24848061",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv1.pdf",
+        "publication_date": "2026-12-04",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "3a1983f90e40210805cd86c7b46aba96783f06a1",
+        "pdf_path": "editions/singlet-detection-paper-v1/singlet-detection.pdf",
+        "source_path": "editions/singlet-detection-paper-v1/singlet-detection-paper-v1.tar.gz",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1",
+        "published_at": "2026-12-04T22:28:54Z"
+      },
+      "pdf_sha256": "c90ee109bfda7366972164327278ed5da01e3918037f05038f37de25d141762f",
+      "release_assets": [
+        {
+          "filename": "singlet-detection-paper-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1/singlet-detection-paper-v1.tar.gz",
+          "sha256": "f4f082f585b60217647eca8dad39cba452e6b1a4a7abfe0fb053dfe0aecb949f"
+        },
+        {
+          "filename": "singlet-detection-supplement-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1/singlet-detection-supplement-v1.tar.gz",
+          "sha256": "66495cffe0078cb7764f86c1b1afce6f1f28f2dc7eda5f7270eb22c3ced5fd1c"
+        },
+        {
+          "filename": "singlet-detection.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1/singlet-detection.pdf",
+          "sha256": "c90ee109bfda7366972164327278ed5da01e3918037f05038f37de25d141762f"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/singlet-detection/"
+    },
+    {
+      "title": "An explicit near-Bell obstruction for one-bit protocols with affine responses",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "unverified",
+      "version": "v1",
+      "edition_date": "2026-12-05",
+      "release_date": "2026-12-05",
+      "doi": "10.5281/zenodo.24854489",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1.pdf",
+        "version": 1
+      },
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "cd7f946d0699e05ef2251f09c277b21e4b122b33",
+        "pdf_path": "editions/pc283-affine-paper-v1/pc283-affine-responses-v1.pdf",
+        "source_path": "editions/pc283-affine-paper-v1/pc283-affine-paper-v1.tar.gz",
+        "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1",
+        "published_at": "2026-12-05T06:14:48Z"
+      },
+      "pdf_sha256": "0a2cc37367b83e1c4f9be5140cfb71f1a766d3ad73a2641ada76599147baf355",
+      "release_assets": [
+        {
+          "filename": "pc283-affine-paper-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-paper-v1.tar.gz",
+          "sha256": "e0f70ddbf89243edcd6a6760e08c521d151fcc1948c7726da9f4d5b3a712ef10"
+        },
+        {
+          "filename": "pc283-affine-responses-supplement-v1.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-responses-supplement-v1.pdf",
+          "sha256": "8680a8a5bbd6510ff99bf5bdfcc567fc170f548957bff4ca7683f69eea59019e"
+        },
+        {
+          "filename": "pc283-affine-responses-v1.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-responses-v1.pdf",
+          "sha256": "0a2cc37367b83e1c4f9be5140cfb71f1a766d3ad73a2641ada76599147baf355"
+        },
+        {
+          "filename": "pc283-affine-supplements-v1.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1/pc283-affine-supplements-v1.tar.gz",
+          "sha256": "8d120a9a2dbd5f2be9286fad4cd2de3be33533c2e018b07fec636372cbf9370d"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/pc283-affine-responses/"
     }
   ]
 }
