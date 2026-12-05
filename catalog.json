@@ -833,7 +833,18 @@
           "sha256": "d0b8f29e3f48c6497bfdb72ea752330bda9d22c88e62cda1113060d592b97590"
         }
       ],
-      "website": "https://ernopirinen.com/research/one-bit-qubit-simulation/"
+      "website": "https://ernopirinen.com/research/one-bit-qubit-simulation/",
+      "related_supplements": [
+        {
+          "type": "verification supplement",
+          "date": "2026-12-05",
+          "scope": "Second arithmetic implementation for both flow graphs on all 6,396 rectangles in the closed band 0.630 ≤ p ≤ 0.640. Both implementations share the reduction, law, partition hints and Arb library.",
+          "release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-second-verifier-v1",
+          "filename": "pc283-q630-second-verifier-v2.tar.gz",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-p0630-second-verifier-v1/pc283-q630-second-verifier-v2.tar.gz",
+          "sha256": "a4d159e8dd6644c060a8741e22506abdd5052be0ffe1ed92415a6f83edfef955"
+        }
+      ]
     },
     {
       "title": "Positive one-use private information at zero one-use coherent information in a thermal qubit channel",

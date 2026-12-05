@@ -90,6 +90,8 @@ PDF SHA-256: `9206bb23b2bcd4106fa3c777a5baa6601a43c208d1aeb5568dcdf1397fc5689d`
 
 [SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2/SHA256SUMS) · SHA-256 `d0b8f29e3f48c6497bfdb72ea752330bda9d22c88e62cda1113060d592b97590`
 
+**Verification supplement · 5 December 2026.** A second arithmetic implementation checked both flow graphs on all 6,396 rectangles in the closed band 0.630 ≤ p ≤ 0.640. Both implementations share the reduction, law, partition hints and Arb library. [Release and verification instructions](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-second-verifier-v1) · [Archive](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-p0630-second-verifier-v1/pc283-q630-second-verifier-v2.tar.gz) · SHA-256 `a4d159e8dd6644c060a8741e22506abdd5052be0ffe1ed92415a6f83edfef955`
+
 ## When Does Requiring One More Success Change Earlier Records?
 
 Version 1.0.0 · 1 December 2026. The classification identifies when a label share is independent of total success for real and complex spherical quadratic forms. The paper proves sharp horizons of 3, 4 and 6 in dimensions two, three and four and a growing lower bound across dimensions.
