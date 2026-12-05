@@ -1,6 +1,6 @@
 # Research results and releases
 
-Snapshot read: 2026-12-05 20:47:10 UTC
+Snapshot read: 2026-12-05 21:22:17 UTC
 
 The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
@@ -8,7 +8,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 | --- | --- | --- | --- |
 | [one-bit-qubit-simulation](https://github.com/eprnn/one-bit-qubit-simulation) | One-bit simulation of entangled qubit pairs: exact protocol for p ≥ 0.63, limits of hemisphere and affine responses, local models for the lossy singlet. Papers, interval certificates and Lean supplements. | [pc283-p0630-second-verifier-v1](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-second-verifier-v1) (2026-12-05) | [PC-283 six-axis protocols](https://github.com/OpenRSI-Foundation/physics-commons/issues/206) · [hemisphere obstruction](https://github.com/OpenRSI-Foundation/physics-commons/issues/207) · [affine obstruction](https://github.com/OpenRSI-Foundation/physics-commons/issues/230) · [bound at 0.630](https://github.com/OpenRSI-Foundation/physics-commons/issues/242) · [earlier 0.66 filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/35) · [PC-852 problem proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/235) |
 | [thermal-qubit-capacity-witness](https://github.com/eprnn/thermal-qubit-capacity-witness) | Reproducible finite-block quantum capacity lower bounds for the qubit thermal attenuator at 51% survival and 1% bath excitation. | [pc249-qubit-29use-v1](https://github.com/eprnn/thermal-qubit-capacity-witness/releases/tag/pc249-qubit-29use-v1) (2026-12-05) | [PC-249 qubit filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/23) |
-| [bosonic-thermal-capacity-witness](https://github.com/eprnn/bosonic-thermal-capacity-witness) | Certified positive quantum capacity of a bosonic thermal attenuator at unit bath occupancy | no release yet | [PC-249 filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/27) · [venue checker at 0.7815](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7345835878) · [local checker at 0.7806 and independent positive-capacity certificate at 0.7800](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7346674787) |
+| [bosonic-thermal-capacity-witness](https://github.com/eprnn/bosonic-thermal-capacity-witness) | Certified positive quantum capacity of a bosonic thermal attenuator at unit bath occupancy | [pc249-bosonic-l3-v1](https://github.com/eprnn/bosonic-thermal-capacity-witness/releases/tag/pc249-bosonic-l3-v1) (2026-12-05) | [PC-249 filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/27) · [venue checker at 0.7815](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7345835878) · [local checker at 0.7806 and independent positive-capacity certificate at 0.7800](https://github.com/OpenRSI-Foundation/physics-commons/issues/27#issuecomment-7346674787) |
 | [thermal-private-information](https://github.com/eprnn/thermal-private-information) | Positive one-use private information at zero one-use coherent information in a thermal qubit channel. Manuscript, formal supplement and reproducible checks. | [v1.0.0](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0) (2026-12-02) |  |
 | [warm-phase-sensing](https://github.com/eprnn/warm-phase-sensing) | Preprint, LaTeX source and reproducibility checks for parallel phase sensing in a thermal bath. | [v3.0.0](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0) (2026-12-02) |  |
 | [parallel-phase-sensing](https://github.com/eprnn/parallel-phase-sensing) | Parallel phase sensing without noiseless ancillas under amplitude damping. Preprint, source and reproducible checks. | [v1.0.0](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0) (2026-12-01) |  |
@@ -45,6 +45,10 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 ### thermal-qubit-capacity-witness
 
 - [pc249-qubit-29use-v1](https://github.com/eprnn/thermal-qubit-capacity-witness/releases/tag/pc249-qubit-29use-v1) (2026-12-05)
+
+### bosonic-thermal-capacity-witness
+
+- [pc249-bosonic-l3-v1](https://github.com/eprnn/bosonic-thermal-capacity-witness/releases/tag/pc249-bosonic-l3-v1) (2026-12-05)
 
 ### thermal-private-information
 
