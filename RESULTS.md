@@ -1,6 +1,6 @@
 # Research results and releases
 
-Snapshot read: 2026-12-05 21:58:44 UTC
+Snapshot read: 2026-12-06 00:18:46 UTC
 
 The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
@@ -17,7 +17,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 | [quantum-switch-record-survival](https://github.com/eprnn/quantum-switch-record-survival) | What Can a Missed Quantum-Switch Trial Tell Us? Preprint, proofs, and offline reproduction. DOI 10.5281/zenodo.24690446 | [v0.8.5](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5) (2026-11-30) |  |
 | [clock-array-ramsey-readout](https://github.com/eprnn/clock-array-ramsey-readout) | Tagged Ramsey and collective clock-array observables in a nuclear-clock interferometer. Comment, derivations and numerical checks. | [v2.0.1](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) (2026-11-30) |  |
 | [record-selection](https://github.com/eprnn/record-selection) | Two linked preprints on spherical record selection and sharp finite horizons, with exact checks and Lean certificates. | [v1.0.0](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) (2026-12-01) |  |
-| [rotor-bond-covariance](https://github.com/eprnn/rotor-bond-covariance) | Proof and formal supplement for bond-power covariance across a two-edge cut in a ferromagnetic O(n) model. | no release yet |  |
+| [rotor-bond-covariance](https://github.com/eprnn/rotor-bond-covariance) | Proof and formal supplement for bond-power covariance across a two-edge cut in a ferromagnetic O(n) model. | no release yet | [PC-621 partial result filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/259) |
 | [willmore-torus-localization](https://github.com/eprnn/willmore-torus-localization) | A certificate submitted for expert review bounds the maximum quarter-area ground-state probability on curvature-constrained Willmore-minimizing tori in [0.910579527, 0.910619112] and identifies the unique maximizing shape up to Euclidean isometry. | [pc836-willmore-cap-v1](https://github.com/eprnn/willmore-torus-localization/releases/tag/pc836-willmore-cap-v1) (2026-12-05) | [PC-836 solution filing](https://github.com/OpenRSI-Foundation/physics-commons/issues/255) · [PC-836 problem thread](https://github.com/OpenRSI-Foundation/physics-commons/issues/2) · [lab contribution in comments](https://github.com/OpenRSI-Foundation/physics-commons/issues/2#issuecomment-7344785386) |
 | [finite-mass-lenses](https://github.com/eprnn/finite-mass-lenses) | Finite mass sheets and distance ambiguity in gravitational-wave lensing: preprint, source and reproduction tools. | [v1.0.1](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) (2026-11-30) |  |
 | [quasar-proper-motion-helicity](https://github.com/eprnn/quasar-proper-motion-helicity) | When a quasar proper-motion map can measure gravitational-wave handedness. Paper, covariance proof, and synthetic checks. | [v2.0.1](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) (2026-11-30) |  |
