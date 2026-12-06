@@ -1,6 +1,6 @@
 # Research results and releases
 
-Snapshot read: 2026-12-06 00:29:55 UTC
+Snapshot read: 2026-12-06 01:44:17 UTC
 
 The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
@@ -22,6 +22,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 | [finite-mass-lenses](https://github.com/eprnn/finite-mass-lenses) | Finite mass sheets and distance ambiguity in gravitational-wave lensing: preprint, source and reproduction tools. | [v1.0.1](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) (2026-11-30) |  |
 | [quasar-proper-motion-helicity](https://github.com/eprnn/quasar-proper-motion-helicity) | When a quasar proper-motion map can measure gravitational-wave handedness. Paper, covariance proof, and synthetic checks. | [v2.0.1](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) (2026-11-30) |  |
 | [dark-energy-braiding-bounds](https://github.com/eprnn/dark-energy-braiding-bounds) | Preprint, proofs and reproduction files for local and finite-window bounds on kinetic braiding in phantom dark energy | [v3.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) (2026-11-30) |  |
+| [singlet-detection-efficiency](https://github.com/eprnn/singlet-detection-efficiency) | For the spin singlet with one perfect detector, an exact A44 certificate bounds the critical efficiency of the other detector below 0.6522. | [pc852-a44-v1](https://github.com/eprnn/singlet-detection-efficiency/releases/tag/pc852-a44-v1) (2026-12-06) | [PC-852 accepted problem](https://github.com/OpenRSI-Foundation/physics-commons/issues/235) |
 | [research-provenance](https://github.com/eprnn/research-provenance) | Preprints, signed research records, and independently verifiable timestamps | no release yet |  |
 
 ## All releases
@@ -112,3 +113,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 - [v2.0.0](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0) (2026-11-28)
 - [v1.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.1) (2026-11-28)
 - [v1.0.0](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v1.0.0) (2026-11-28)
+
+### singlet-detection-efficiency
+
+- [pc852-a44-v1](https://github.com/eprnn/singlet-detection-efficiency/releases/tag/pc852-a44-v1) (2026-12-06)
