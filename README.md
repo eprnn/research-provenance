@@ -28,8 +28,11 @@ For an offline check of the register and the timestamp authority's signatures, u
 
 ```sh
 python3 verify.py --ca-file /etc/ssl/certs/ca-certificates.crt
+git -c gpg.ssh.allowedSignersFile="$PWD/allowed_signers" verify-tag registry-v2
 git -c gpg.ssh.allowedSignersFile="$PWD/allowed_signers" verify-tag registry-v1
 ```
+
+`registry-v2` is the current milestone tag. `registry-v1` is the first one, signed with the retired key; checking it needs Git 2.35 or later, which compares a key's dates with the date of the signature.
 
 To verify an individual authority token against its exact file, or upgrade a copy of a calendar receipt, use the following commands. The OpenTimestamps client's Bitcoin verification uses a local validating node.
 
@@ -46,6 +49,6 @@ The research office checks for Bitcoin confirmations daily on its own host. Its 
 
 ## Who signs
 
-The office signed its original register and `registry-v1` tag with the HQ Research Automation key. From 5 December 2026 it signs manual catalogue and register updates with its RSA-4096 research key. The receipt publisher uses the same key for automated receipt-only commits and verifies the signature on each commit it creates. The signatures identify an office action. Personal approval and scientific review are recorded separately. Both public keys and their dated fingerprints are available for offline verification. [Verification keys](allowed_signers) · [Signing history](ACCOUNT-ATTESTATION.md)
+The office signed its original register and `registry-v1` tag with the HQ Research Automation Ed25519 key, which it retired after 3 December 2026. Since 5 December 2026 it signs manual catalogue and register updates, and its milestone tags from `registry-v2` on, with its RSA-4096 research key. The receipt publisher uses the same key for automated receipt-only commits and verifies the signature on each commit it creates. The signatures identify an office action. Personal approval and scientific review are recorded separately. Both public keys, their fingerprints and their dates of use are available for offline verification; the retired key verifies only signatures dated before 5 December 2026. [Verification keys](allowed_signers) · [Signing history](ACCOUNT-ATTESTATION.md)
 
 For key rotation, the office publishes the replacement public key, fingerprint and effective date and signs the transition with both keys when possible. On loss or compromise, the repository owner publishes a dated revocation and replacement through the GitHub account. Earlier timestamped versions and revocations remain accessible. The private key stays on the research host.
