@@ -1,0 +1,9 @@
+# Collatz certificates v1.1.0, finding 000068
+
+This opening identifies release v1.1.0 at commit `d1c6821562aff9dc76fe068f0a929f18eecba555`. [Release v1.1.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.1.0) · [Pinned source](https://github.com/eprnn/collatz-certificates/tree/d1c6821562aff9dc76fe068f0a929f18eecba555) · [Proof and verification instructions](https://github.com/eprnn/collatz-certificates/blob/d1c6821562aff9dc76fe068f0a929f18eecba555/wqo-lr/README.md)
+
+In the standard composition convention of Yolcu, Aaronson and Heule (§2.2), the theorem concerns the reversed system T^rev. Take any nonempty well-quasi-order and symbol maps preserving its weak comparison and a strict comparison that excludes the opposite weak comparison. If all eleven rules are weak at every argument, no individual rule can be strict at every argument. This rules out a direct relative rule-removal proof under these hypotheses. The corresponding unrestricted well-quasi-order question for the ordinary system T remains open in this edition, as does universal Collatz convergence.
+
+- Repository checksum manifest SHA-256 `b2de87c37d97b1488a7a67947cba4c822017bcea8da5ed3932467c7871d87f55`. [Repository SHA256SUMS](https://github.com/eprnn/collatz-certificates/blob/d1c6821562aff9dc76fe068f0a929f18eecba555/SHA256SUMS)
+- WQO package checksum manifest SHA-256 `8d5aa0f470d6adc657bd134b33bc34087186f2a7f69cf369f31f00d180b8eb04`. [Package SHA256SUMS](https://github.com/eprnn/collatz-certificates/blob/d1c6821562aff9dc76fe068f0a929f18eecba555/wqo-lr/SHA256SUMS)
+- Fifteen Lean modules, SHA-256 `5df518467a8a2880c09a69b7e4e9a1fc8be4be138bfb7c08157dfcb9e588b0d9` over the package manifest’s Lean rows in filename order, each terminated by a newline. [Lean module checksums](https://github.com/eprnn/collatz-certificates/blob/d1c6821562aff9dc76fe068f0a929f18eecba555/wqo-lr/SHA256SUMS)
