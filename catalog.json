@@ -1149,6 +1149,43 @@
           "source_archive_sha256": "5dd68a5d17f5034bf317a09613a4f87a472edad2888be09e36fc89521d52254f"
         }
       ]
+    },
+    {
+      "title": "A Complexity Dichotomy for Collatz Left-Boundary Mark Languages",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "0ac5a92fc777f875522b45b147888275a08d0df7",
+        "pdf_path": "mark-language/paper.pdf",
+        "source_path": "mark-language/main.tex",
+        "release_tag": "v1.14.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.0",
+        "release_date": "2026-12-08",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip"
+      },
+      "pdf_sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b",
+      "tex_sha256": "ae2a188024602660a4b6479c37ba21828c615c9216b7aab1075803bdaf4a5ebd",
+      "manuscript_sha256": "cf92ca576fd70343d6a3f9bff604a1943fab0155492b608d6e27d45df7f74bcc",
+      "source_archive_sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper.pdf",
+          "sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip",
+          "sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc"
+        },
+        {
+          "filename": "reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/reproduction.zip",
+          "sha256": "c2d921fa3826e9bbf71f90df266f96f8ae6234e3414f33c950713ff6bb654f64"
+        }
+      ]
     }
   ]
 }

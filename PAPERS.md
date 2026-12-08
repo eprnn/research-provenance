@@ -2,6 +2,20 @@
 
 These are preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier alphaXiv entries use those publication dates. The checksums identify the PDFs at the pinned GitHub commits.
 
+## A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
+
+### v1.14.0 · 2026-12-08
+
+Preprint, not peer reviewed.
+
+This paper studies the language of left-boundary marks emitted by odd sweeps of the mixed-base Collatz rewrite system. It proves a dichotomy between linear subshift complexity when every positive orbit reaches 1 and superlinear lower bounds if some positive orbit avoids 1. It also gives upper bounds for the finite stopped-word language. Fixed finite counts alone do not distinguish the two branches.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/reproduction.zip)
+
+[Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/0ac5a92fc777f875522b45b147888275a08d0df7/mark-language/paper.pdf) · [Pinned editable LaTeX](https://github.com/eprnn/collatz-certificates/blob/0ac5a92fc777f875522b45b147888275a08d0df7/mark-language/main.tex) · [Manuscript text and contributions](https://github.com/eprnn/collatz-certificates/blob/0ac5a92fc777f875522b45b147888275a08d0df7/mark-language/manuscript.md) · [Finding 000082](records/openings/000082/manifest.md)
+
+PDF SHA-256 `6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b`.
+
 ## Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems
 
 ### v1.13.1 · 2026-12-08
