@@ -413,6 +413,15 @@
       "kind": "prediction",
       "state": "documented",
       "commitment": "1e8a565898dfb9bc55b39a359cac6477d8adb4186ad6f552a18af1c2df0f3543"
+    },
+    {
+      "id": "000067",
+      "kind": "finding",
+      "state": "opened",
+      "commitment": "b77c5a6c6655a44a99de534273ede0dd5e7dd6e0b2a4aa613a0e0902eadc0c8e",
+      "public_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.0.0",
+      "manifest": "records/openings/000067/manifest.md",
+      "nonce": "records/openings/000067/nonce.bin"
     }
   ]
 }
