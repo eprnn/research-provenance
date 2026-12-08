@@ -1186,6 +1186,42 @@
           "sha256": "c2d921fa3826e9bbf71f90df266f96f8ae6234e3414f33c950713ff6bb654f64"
         }
       ]
+    },
+    {
+      "title": "Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "5de468c7171dcc45dafda16b64b3bc95fbb06ab6",
+        "pdf_path": "gap-order/paper.pdf",
+        "source_path": "gap-order/main.tex",
+        "release_tag": "v1.15.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.15.0",
+        "release_date": "2026-12-08",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper-source.zip"
+      },
+      "pdf_sha256": "253f18c43c8a5e4f4a41706576fdb34b9846459cf9b5b4a8da68ce1b33a72dac",
+      "tex_sha256": "aff31c2dad1102c88d90a20dec006940432c6e0ed690bfff0b302f73fb2747f5",
+      "source_archive_sha256": "428e59879943e772aa3b377018a4d5622120f1246f0915281254aba6182862b5",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper.pdf",
+          "sha256": "253f18c43c8a5e4f4a41706576fdb34b9846459cf9b5b4a8da68ce1b33a72dac"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper-source.zip",
+          "sha256": "428e59879943e772aa3b377018a4d5622120f1246f0915281254aba6182862b5"
+        },
+        {
+          "filename": "reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/reproduction.zip",
+          "sha256": "284b4d07831653b23492ba4069616e774e0c4ffac5826aa96324caae45d58b8b"
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,18 @@
 
 These are preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier alphaXiv entries use those publication dates. The checksums identify the PDFs at the pinned GitHub commits.
 
+## Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph
+
+### v1.15.0 · 2026-12-08
+
+Preprint, not peer reviewed.
+
+This preprint proves a power-saving bound on finite-depth returns above exponent 2 in the augmented Collatz size-gap graph. It gives constructive cofinite components above log₂ 3, exact finite-window recovery limits, and a separate open conjecture about fixed-weight dyadic coverage.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/reproduction.zip)
+
+[Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/5de468c7171dcc45dafda16b64b3bc95fbb06ab6/gap-order/paper.pdf) · [Finding 000083](records/openings/000083/manifest.md)
+
 ## A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
 
 ### v1.14.0 · 2026-12-08
