@@ -467,6 +467,15 @@
       "public_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.5.0",
       "manifest": "records/openings/000072/manifest.md",
       "nonce": "records/openings/000072/nonce.bin"
+    },
+    {
+      "id": "000073",
+      "kind": "finding",
+      "state": "opened",
+      "commitment": "ea10825023a67e42353089427caa02500357ec25e2e9e88df3beff3808db850b",
+      "public_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.6.0",
+      "manifest": "records/openings/000073/manifest.md",
+      "nonce": "records/openings/000073/nonce.bin"
     }
   ]
 }
