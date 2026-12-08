@@ -122,6 +122,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 ### collatz-certificates
 
 - [v1.15.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.15.0) (2026-12-08) · [Opened finding 000083](release-notes/2026-12-08-collatz-v1.15.0.md) · Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph
+- [v1.14.1](https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.1) (2026-12-08) · [Opened finding 000085](release-notes/2026-12-08-collatz-v1.14.1.md) · A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
 - [v1.14.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.0) (2026-12-08) · [Opened finding 000082](release-notes/2026-12-08-collatz-v1.14.0.md) · A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
 - [v1.13.2](https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.2) (2026-12-08) · [Opened finding 000084](release-notes/2026-12-08-collatz-v1.13.2.md) · Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems
 - [v1.13.1](https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.1) (2026-12-08) · [Opened finding 000081](release-notes/2026-12-08-collatz-v1.13.1.md)

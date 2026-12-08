@@ -16,6 +16,16 @@ This preprint proves a power-saving bound on finite-depth returns above exponent
 
 ## A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
 
+### v1.14.1 · 2026-12-08
+
+Preprint by Erno Pirinen. External peer review has not been reported.
+
+This edition updates the authorship and verification statement, clarifies the attribution of editorial review, identifies the separate unpublished notes discussed in Section 7, and corrects the journal reference for mixed-base rewriting. The theorem statements and reproduction archive are unchanged.
+
+[Paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper-source.zip) · [Reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/reproduction.zip)
+
+[Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/98183458447b5a06b7342ba8373c2a3690667342/mark-language/paper.pdf) · [Finding 000085](records/openings/000085/manifest.md)
+
 ### v1.14.0 · 2026-12-08
 
 Preprint, not peer reviewed.

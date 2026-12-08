@@ -1195,33 +1195,73 @@
       "external_peer_review": "not peer reviewed",
       "github": {
         "repository": "eprnn/collatz-certificates",
-        "commit": "0ac5a92fc777f875522b45b147888275a08d0df7",
+        "commit": "98183458447b5a06b7342ba8373c2a3690667342",
         "pdf_path": "mark-language/paper.pdf",
         "source_path": "mark-language/main.tex",
-        "release_tag": "v1.14.0",
-        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.0",
+        "release_tag": "v1.14.1",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.1",
         "release_date": "2026-12-08",
-        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip"
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper-source.zip",
+        "published_at": "2026-12-08T17:38:56Z"
       },
-      "pdf_sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b",
-      "tex_sha256": "ae2a188024602660a4b6479c37ba21828c615c9216b7aab1075803bdaf4a5ebd",
-      "manuscript_sha256": "cf92ca576fd70343d6a3f9bff604a1943fab0155492b608d6e27d45df7f74bcc",
-      "source_archive_sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc",
+      "pdf_sha256": "9136ff43bbcae0f83999e0812a8ac9e7c76cb6cd6d9b16014066b3f720841211",
+      "tex_sha256": "c2d496e51fc4e12a7749f09a30e83deee39f687859bdd5c09766a1e9027e2ce9",
+      "manuscript_sha256": "3174c85a8ae617ae1113c388133009735b29279bf9fd3136ce5f4536131d0b96",
+      "source_archive_sha256": "1db9f73511a63f5af04047918bd76f972c0fb689e3b2fe8b084038dc7a7449e8",
       "release_assets": [
         {
           "filename": "paper.pdf",
-          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper.pdf",
-          "sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b"
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper.pdf",
+          "sha256": "9136ff43bbcae0f83999e0812a8ac9e7c76cb6cd6d9b16014066b3f720841211"
         },
         {
           "filename": "paper-source.zip",
-          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip",
-          "sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc"
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper-source.zip",
+          "sha256": "1db9f73511a63f5af04047918bd76f972c0fb689e3b2fe8b084038dc7a7449e8"
         },
         {
           "filename": "reproduction.zip",
-          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/reproduction.zip",
           "sha256": "c2d921fa3826e9bbf71f90df266f96f8ae6234e3414f33c950713ff6bb654f64"
+        }
+      ],
+      "previous_editions": [
+        {
+          "title": "A Complexity Dichotomy for Collatz Left-Boundary Mark Languages",
+          "author": "Erno Pirinen",
+          "type": "preprint",
+          "external_peer_review": "not peer reviewed",
+          "github": {
+            "repository": "eprnn/collatz-certificates",
+            "commit": "0ac5a92fc777f875522b45b147888275a08d0df7",
+            "pdf_path": "mark-language/paper.pdf",
+            "source_path": "mark-language/main.tex",
+            "release_tag": "v1.14.0",
+            "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.0",
+            "release_date": "2026-12-08",
+            "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip"
+          },
+          "pdf_sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b",
+          "tex_sha256": "ae2a188024602660a4b6479c37ba21828c615c9216b7aab1075803bdaf4a5ebd",
+          "manuscript_sha256": "cf92ca576fd70343d6a3f9bff604a1943fab0155492b608d6e27d45df7f74bcc",
+          "source_archive_sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc",
+          "release_assets": [
+            {
+              "filename": "paper.pdf",
+              "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper.pdf",
+              "sha256": "6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b"
+            },
+            {
+              "filename": "paper-source.zip",
+              "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/paper-source.zip",
+              "sha256": "b223f585a77fbf923e082f164c420ee371f0d80173201d33ec008c1301d732cc"
+            },
+            {
+              "filename": "reproduction.zip",
+              "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.14.0/reproduction.zip",
+              "sha256": "c2d921fa3826e9bbf71f90df266f96f8ae6234e3414f33c950713ff6bb654f64"
+            }
+          ]
         }
       ]
     },
