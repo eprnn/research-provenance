@@ -30,6 +30,16 @@ PDF SHA-256 `6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b`.
 
 ## Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems
 
+### v1.13.2 · 2026-12-08
+
+Preprint by Erno Pirinen. External peer review has not been reported.
+
+This edition corrects the replay commands in Appendix A.3, the rule-removal theorem citation, and the forward-time indexing in the cut-cell argument. The mathematical statements and formal artifacts are unchanged.
+
+[Paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/paper-source.zip) · [Reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/reproduction.zip)
+
+[Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b73b39d0d14018229461df6bb1db372f8cc6b970/paper/paper.pdf) · [Finding 000084](records/openings/000084/manifest.md)
+
 ### v1.13.1 · 2026-12-08
 
 Preprint, not peer reviewed.
