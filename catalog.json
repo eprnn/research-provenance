@@ -1186,7 +1186,13 @@
           "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/reproduction.zip",
           "sha256": "34029676a78037fcd6cd2a3c3cc6f7c62adf811dc7a11e39726fa8d51464b7da"
         }
-      ]
+      ],
+      "website": "https://ernopirinen.com/research/collatz-interpretation-barriers/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1.pdf",
+        "version": 1
+      }
     },
     {
       "title": "A Complexity Dichotomy for Collatz Left-Boundary Mark Languages",
@@ -1263,7 +1269,13 @@
             }
           ]
         }
-      ]
+      ],
+      "website": "https://ernopirinen.com/research/collatz-mark-language/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1.pdf",
+        "version": 1
+      }
     },
     {
       "title": "Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph",
@@ -1299,7 +1311,13 @@
           "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/reproduction.zip",
           "sha256": "284b4d07831653b23492ba4069616e774e0c4ffac5826aa96324caae45d58b8b"
         }
-      ]
+      ],
+      "website": "https://ernopirinen.com/research/collatz-size-gap-graph/",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1.pdf",
+        "version": 1
+      }
     }
   ]
 }
