@@ -1115,18 +1115,40 @@
       "external_peer_review": "not peer reviewed",
       "github": {
         "repository": "eprnn/collatz-certificates",
-        "commit": "7bf8257e181d392fbfcf9f1b3c2e5be2cf80f6b3",
+        "commit": "b55fc6ab3afd06c7504bbef61de557d6e5f1a8be",
         "pdf_path": "paper/paper.pdf",
         "source_path": "paper/paper.tex",
-        "release_tag": "v1.13.0",
-        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.0",
+        "release_tag": "v1.13.1",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.1",
         "release_date": "2026-12-08",
-        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper-source.zip"
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.13.1/paper-source.zip"
       },
-      "pdf_sha256": "82a381de324e597ae942142f0f8911c99b116cf9670ec47f2a4118951b87d610",
-      "tex_sha256": "977f537044e73065cf38f11d458298d648ec6019c5f9d32cd3862829bc242c66",
-      "manuscript_sha256": "b3f849d9e72e6debb11823db1621d6444902891af6e1295d71cc7aaf6d5fe01b",
-      "source_archive_sha256": "5dd68a5d17f5034bf317a09613a4f87a472edad2888be09e36fc89521d52254f"
+      "pdf_sha256": "0032a6c517a628629cd873067e17617cc2837b4b38b6a0c7f7aa1b3953ed0bb0",
+      "tex_sha256": "e2b45f9cd6672752cbed52d498b6674f45d851c2224d37ad3103205e59bd4740",
+      "manuscript_sha256": "a47693703be8a8d3664c438e93b02f75afbcb894da9ea894e1029dc35d54be62",
+      "source_archive_sha256": "16279540a38334f011815ca126a6237056546ca31f329a4deeacd3f8a762d196",
+      "previous_editions": [
+        {
+          "title": "Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems",
+          "author": "Erno Pirinen",
+          "type": "preprint",
+          "external_peer_review": "not peer reviewed",
+          "github": {
+            "repository": "eprnn/collatz-certificates",
+            "commit": "7bf8257e181d392fbfcf9f1b3c2e5be2cf80f6b3",
+            "pdf_path": "paper/paper.pdf",
+            "source_path": "paper/paper.tex",
+            "release_tag": "v1.13.0",
+            "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.0",
+            "release_date": "2026-12-08",
+            "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper-source.zip"
+          },
+          "pdf_sha256": "82a381de324e597ae942142f0f8911c99b116cf9670ec47f2a4118951b87d610",
+          "tex_sha256": "977f537044e73065cf38f11d458298d648ec6019c5f9d32cd3862829bc242c66",
+          "manuscript_sha256": "b3f849d9e72e6debb11823db1621d6444902891af6e1295d71cc7aaf6d5fe01b",
+          "source_archive_sha256": "5dd68a5d17f5034bf317a09613a4f87a472edad2888be09e36fc89521d52254f"
+        }
+      ]
     }
   ]
 }

@@ -4,6 +4,20 @@ These are preprints by Erno Pirinen. External peer review is unverified. The fou
 
 ## Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems
 
+### v1.13.1 · 2026-12-08
+
+Preprint, not peer reviewed.
+
+This layout correction restores a one-line AI disclosure at the abstract and moves the full Authorship, AI Contributions, and Verification Statement immediately before the references. The scientific content is unchanged.
+
+AI systems produced the mathematics, formalizations and manuscript under Erno Pirinen’s direction. The manuscript identifies their individual contributions.
+
+[Read the corrected paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.1/paper.pdf) · [Editable source and build instructions](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.1/paper-source.zip) · [Original edition](https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.0)
+
+[Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b55fc6ab3afd06c7504bbef61de557d6e5f1a8be/paper/paper.pdf) · [Pinned editable LaTeX](https://github.com/eprnn/collatz-certificates/blob/b55fc6ab3afd06c7504bbef61de557d6e5f1a8be/paper/paper.tex) · [Finding 000081](records/openings/000081/manifest.md)
+
+PDF SHA-256 `0032a6c517a628629cd873067e17617cc2837b4b38b6a0c7f7aa1b3953ed0bb0`.
+
 ### v1.13.0 · 2026-12-08
 
 Preprint, not peer reviewed.
