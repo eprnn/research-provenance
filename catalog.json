@@ -1107,6 +1107,26 @@
         }
       ],
       "website": "https://ernopirinen.com/research/pc283-affine-responses/"
+    },
+    {
+      "title": "Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "7bf8257e181d392fbfcf9f1b3c2e5be2cf80f6b3",
+        "pdf_path": "paper/paper.pdf",
+        "source_path": "paper/paper.tex",
+        "release_tag": "v1.13.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.0",
+        "release_date": "2026-12-08",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper-source.zip"
+      },
+      "pdf_sha256": "82a381de324e597ae942142f0f8911c99b116cf9670ec47f2a4118951b87d610",
+      "tex_sha256": "977f537044e73065cf38f11d458298d648ec6019c5f9d32cd3862829bc242c66",
+      "manuscript_sha256": "b3f849d9e72e6debb11823db1621d6444902891af6e1295d71cc7aaf6d5fe01b",
+      "source_archive_sha256": "5dd68a5d17f5034bf317a09613a4f87a472edad2888be09e36fc89521d52254f"
     }
   ]
 }

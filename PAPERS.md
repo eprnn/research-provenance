@@ -1,6 +1,22 @@
 # Public papers
 
-These are alphaXiv preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier entries use the alphaXiv dates. The checksums identify the PDFs at the pinned GitHub commits.
+These are preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier alphaXiv entries use those publication dates. The checksums identify the PDFs at the pinned GitHub commits.
+
+## Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems
+
+### v1.13.0 · 2026-12-08
+
+Preprint, not peer reviewed.
+
+This paper gives a criterion for proving that an interpretation on a well-quasi-order cannot make a chosen rewrite rule strictly decrease at every input. It applies the criterion to unary and hybrid Collatz encodings and proves separate results for the two evaluation orders of the mixed-base system. For right-to-left evaluation on a general well-quasi-order, the question remains open.
+
+AI systems produced the mathematics, formalizations and manuscript under Erno Pirinen’s direction. The manuscript identifies their individual contributions.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper.pdf) · [Editable sources and build instructions](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper-source.zip)
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.0) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/7bf8257e181d392fbfcf9f1b3c2e5be2cf80f6b3/paper/paper.pdf) · [Editable LaTeX](https://github.com/eprnn/collatz-certificates/blob/7bf8257e181d392fbfcf9f1b3c2e5be2cf80f6b3/paper/paper.tex) · [Source ZIP](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.0/paper-source.zip) · [Finding 000080](records/openings/000080/manifest.md)
+
+PDF SHA-256 `82a381de324e597ae942142f0f8911c99b116cf9670ec47f2a4118951b87d610`.
 
 [Associated PC-283 signed result releases](release-notes/2026-12-05/pc283-result-releases.md) · [Machine-readable result-release records](release-notes/2026-12-05/pc283-result-releases.json)
 
