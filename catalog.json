@@ -1187,6 +1187,7 @@
           "sha256": "34029676a78037fcd6cd2a3c3cc6f7c62adf811dc7a11e39726fa8d51464b7da"
         }
       ],
+      "doi": "10.5281/zenodo.24987707",
       "website": "https://ernopirinen.com/research/collatz-interpretation-barriers/",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1",
@@ -1270,6 +1271,7 @@
           ]
         }
       ],
+      "doi": "10.5281/zenodo.24987730",
       "website": "https://ernopirinen.com/research/collatz-mark-language/",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1",
@@ -1312,6 +1314,7 @@
           "sha256": "284b4d07831653b23492ba4069616e774e0c4ffac5826aa96324caae45d58b8b"
         }
       ],
+      "doi": "10.5281/zenodo.24987742",
       "website": "https://ernopirinen.com/research/collatz-size-gap-graph/",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1",

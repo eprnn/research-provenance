@@ -12,7 +12,7 @@ This preprint proves a power-saving bound on finite-depth returns above exponent
 
 [Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.15.0/reproduction.zip)
 
-[alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1) · [Author’s site](https://ernopirinen.com/research/collatz-size-gap-graph/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/5de468c7171dcc45dafda16b64b3bc95fbb06ab6/gap-order/paper.pdf) · [Finding 000083](records/openings/000083/manifest.md)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24987742) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1) · [Author’s site](https://ernopirinen.com/research/collatz-size-gap-graph/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/5de468c7171dcc45dafda16b64b3bc95fbb06ab6/gap-order/paper.pdf) · [Finding 000083](records/openings/000083/manifest.md)
 
 ## A Complexity Dichotomy for Collatz Left-Boundary Mark Languages
 
@@ -24,7 +24,7 @@ This edition updates the authorship and verification statement, clarifies the at
 
 [Paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/paper-source.zip) · [Reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.14.1/reproduction.zip)
 
-[alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1) · [Author’s site](https://ernopirinen.com/research/collatz-mark-language/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/98183458447b5a06b7342ba8373c2a3690667342/mark-language/paper.pdf) · [Finding 000085](records/openings/000085/manifest.md)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24987730) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1) · [Author’s site](https://ernopirinen.com/research/collatz-mark-language/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/98183458447b5a06b7342ba8373c2a3690667342/mark-language/paper.pdf) · [Finding 000085](records/openings/000085/manifest.md)
 
 ### v1.14.0 · 2026-12-08
 
@@ -48,7 +48,7 @@ This edition corrects the replay commands in Appendix A.3, the rule-removal theo
 
 [Paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/paper-source.zip) · [Reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.13.2/reproduction.zip)
 
-[alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1) · [Author’s site](https://ernopirinen.com/research/collatz-interpretation-barriers/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b73b39d0d14018229461df6bb1db372f8cc6b970/paper/paper.pdf) · [Finding 000084](records/openings/000084/manifest.md)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24987707) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1) · [Author’s site](https://ernopirinen.com/research/collatz-interpretation-barriers/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b73b39d0d14018229461df6bb1db372f8cc6b970/paper/paper.pdf) · [Finding 000084](records/openings/000084/manifest.md)
 
 ### v1.13.1 · 2026-12-08
 
