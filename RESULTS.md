@@ -23,7 +23,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 | [quasar-proper-motion-helicity](https://github.com/eprnn/quasar-proper-motion-helicity) | When a quasar proper-motion map can measure gravitational-wave handedness. Paper, covariance proof, and synthetic checks. | [v2.0.1](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) (2026-11-30) |  |
 | [dark-energy-braiding-bounds](https://github.com/eprnn/dark-energy-braiding-bounds) | Preprint, proofs and reproduction files for local and finite-window bounds on kinetic braiding in phantom dark energy | [v3.0.1](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) (2026-11-30) |  |
 | [singlet-detection-efficiency](https://github.com/eprnn/singlet-detection-efficiency) | For the spin singlet with one perfect detector, an exact A44 certificate bounds the critical efficiency of the other detector below 0.6522. | [pc852-a44-v1](https://github.com/eprnn/singlet-detection-efficiency/releases/tag/pc852-a44-v1) (2026-12-06) | [PC-852 accepted problem](https://github.com/OpenRSI-Foundation/physics-commons/issues/235) |
-| [collatz-certificates](https://github.com/eprnn/collatz-certificates) | Lean certificates for Collatz wave primes, affine resets and a well-quasi-order obstruction to direct rule removal. | [v1.1.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.1.0) (2026-12-08) | [Opened finding 000068](release-notes/2026-12-08-collatz-v1.1.0.md) |
+| [collatz-certificates](https://github.com/eprnn/collatz-certificates) | Lean certificates for Collatz arithmetic and direct rule-removal obstructions on the mixed-base rewrite system and its reversal. | [v1.2.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.2.0) (2026-12-08) | [Opened finding 000069](release-notes/2026-12-08-collatz-v1.2.0.md) |
 | [research-provenance](https://github.com/eprnn/research-provenance) | Preprints, signed research records, and independently verifiable timestamps | no release yet |  |
 
 ## All releases
@@ -121,5 +121,6 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
 ### collatz-certificates
 
+- [v1.2.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.2.0) (2026-12-08) · [Opened finding 000069](release-notes/2026-12-08-collatz-v1.2.0.md)
 - [v1.1.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.1.0) (2026-12-08) · [Opened finding 000068](release-notes/2026-12-08-collatz-v1.1.0.md)
 - [v1.0.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.0.0) (2026-12-08) · [Opened finding 000067](release-notes/2026-12-08-collatz.md)
