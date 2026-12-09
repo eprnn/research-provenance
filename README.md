@@ -10,7 +10,7 @@ A note from Erno Pirinen
 
 If a result here strikes you as worth pursuing, I’d welcome an independent check, a reference I should know about, or a collaboration to develop it for a peer-reviewed journal. Please tell me which paper you read and what caught your attention.
 
-[Contact Erno](https://ernopirinen.com/contact/)
+[Contact Erno](https://ernopirinen.com/contact/) · ORCID iD [https://orcid.org/0009-0006-7538-4661](https://orcid.org/0009-0006-7538-4661)
 
 The [release-note archive](release-notes/2026-12-03/README.md) preserves the original descriptions of the paper releases selected for the 3 December 2026 invitation.
 
