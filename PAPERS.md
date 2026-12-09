@@ -449,3 +449,25 @@ Erno Pirinen (2026). *Real Matrix Interpretations Remove No Rule of collatz-T* (
 [paper.pdf](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper.pdf) · SHA-256 `39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18`
 [paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip) · SHA-256 `2316395f8bff100582239c5e2d05aaea2d0aa422f134e982655f66ef3b405dd8`
 [reproduction.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/reproduction.zip) · SHA-256 `7502a420d0ffefbce1cd95ac2c689799f90618bde787417e40cea2c7fffb14f9`
+
+## Nonnegative Real Matrix Interpretations Remove No Rule of collatz-T-5or7mod8 or the Ten Used Rules of R_H
+
+### v1.17.0 · 2026-12-09
+
+Preprint, not peer reviewed.
+
+Under the stated weak-orientation hypotheses, the paper rules out removing any rule of H and any of the ten used rules of R_H with the listed nonnegative real matrix interpretations. Every proper subsystem of H and of its reversal terminates. Theorem A, Lemma 2.1(4), and Corollary 3 have written proofs. Lean derives Corollaries 1 and 2 conditional on the framed-word statement of Theorem A.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/reproduction.zip)
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.25004617) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-h/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b0c52691a9e6dbf1f4dd7d2153ae6bfef5c67a27/real-matrix-h/paper.pdf)
+
+[Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.25004616)
+
+Erno Pirinen (2026). *Nonnegative Real Matrix Interpretations Remove No Rule of collatz-T-5or7mod8 or the Ten Used Rules of R_H* (v1.17.0). [Zenodo version DOI](https://doi.org/10.5281/zenodo.25004617).
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.17.0) · [Pinned LaTeX entry](https://github.com/eprnn/collatz-certificates/blob/b0c52691a9e6dbf1f4dd7d2153ae6bfef5c67a27/real-matrix-h/source/main.tex)
+
+[paper.pdf](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper.pdf) · SHA-256 `dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c`
+[paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper-source.zip) · SHA-256 `37724481b547169408e97a1329794ea623d8769ba7eb1d826ac724bd0e487820`
+[reproduction.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/reproduction.zip) · SHA-256 `b98bd63880b75993db9d153ff43197db5fffe1bce6b89323674af2cf5dd96ad5`

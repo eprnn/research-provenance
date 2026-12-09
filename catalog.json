@@ -1364,6 +1364,49 @@
         "version": 1
       },
       "website": "https://ernopirinen.com/research/collatz-real-matrix-barrier/"
+    },
+    {
+      "title": "Nonnegative Real Matrix Interpretations Remove No Rule of collatz-T-5or7mod8 or the Ten Used Rules of R_H",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "b0c52691a9e6dbf1f4dd7d2153ae6bfef5c67a27",
+        "pdf_path": "real-matrix-h/paper.pdf",
+        "source_path": "real-matrix-h/source/main.tex",
+        "release_tag": "v1.17.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.17.0",
+        "release_date": "2026-12-09",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper-source.zip"
+      },
+      "pdf_sha256": "dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c",
+      "tex_sha256": "5dca2ad304a9be403342b6219c802936e599b8901c2aadbcfc6fc0e0cd97c5ec",
+      "source_archive_sha256": "37724481b547169408e97a1329794ea623d8769ba7eb1d826ac724bd0e487820",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper.pdf",
+          "sha256": "dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper-source.zip",
+          "sha256": "37724481b547169408e97a1329794ea623d8769ba7eb1d826ac724bd0e487820"
+        },
+        {
+          "filename": "reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/reproduction.zip",
+          "sha256": "b98bd63880b75993db9d153ff43197db5fffe1bce6b89323674af2cf5dd96ad5"
+        }
+      ],
+      "doi": "10.5281/zenodo.25004617",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1.pdf",
+        "version": 1
+      },
+      "website": "https://ernopirinen.com/research/collatz-real-matrix-h/"
     }
   ]
 }
