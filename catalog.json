@@ -1321,6 +1321,49 @@
         "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1.pdf",
         "version": 1
       }
+    },
+    {
+      "title": "Real Matrix Interpretations Remove No Rule of collatz-T",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "3e437d53ce5e0f1b806ab067905833a6c2896875",
+        "pdf_path": "real-matrix/paper.pdf",
+        "source_path": "real-matrix/main.tex",
+        "release_tag": "v1.16.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.16.0",
+        "release_date": "2026-12-09",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip"
+      },
+      "pdf_sha256": "39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18",
+      "tex_sha256": "33e62fecbcf95d8a736fc12f53ba30d501307e3ef401e79532281d4c7e8b28dd",
+      "source_archive_sha256": "2316395f8bff100582239c5e2d05aaea2d0aa422f134e982655f66ef3b405dd8",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper.pdf",
+          "sha256": "39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip",
+          "sha256": "2316395f8bff100582239c5e2d05aaea2d0aa422f134e982655f66ef3b405dd8"
+        },
+        {
+          "filename": "reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/reproduction.zip",
+          "sha256": "7502a420d0ffefbce1cd95ac2c689799f90618bde787417e40cea2c7fffb14f9"
+        }
+      ],
+      "doi": "10.5281/zenodo.24990501",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier.pdf",
+        "version": 1
+      },
+      "website": "https://ernopirinen.com/research/collatz-real-matrix-barrier/"
     }
   ]
 }

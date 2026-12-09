@@ -427,3 +427,25 @@ PDF SHA-256: `b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb`
 [parallel-phase-sensing-source-and-checks.zip](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.0/parallel-phase-sensing-source-and-checks.zip) · SHA-256 `c4aeb5d51cf1ef869c1b01f7fd8bb710fbc196492f56ddc2d94a8bb7726216d0`
 
 [Later Lean supplement and its coverage](https://github.com/eprnn/parallel-phase-sensing/blob/6e767291b47026d92c2152a4667808390a8d1d0a/lean/README.md)
+
+## Real Matrix Interpretations Remove No Rule of collatz-T
+
+### v1.16.0 · 2026-12-09
+
+Preprint, not peer reviewed.
+
+The framed blended-mean matrix product stays entrywise bounded under the stated weak-orientation hypotheses. The paper derives rule-removal obstructions for the listed matrix interpretation classes. Lean checks the deduction of Corollary 1 with Theorem A and the strictness reduction as explicit hypotheses.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/reproduction.zip)
+
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24990501) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-barrier/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/3e437d53ce5e0f1b806ab067905833a6c2896875/real-matrix/paper.pdf)
+
+[Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.24990500)
+
+Erno Pirinen (2026). *Real Matrix Interpretations Remove No Rule of collatz-T* (v1.16.0). [Zenodo version DOI](https://doi.org/10.5281/zenodo.24990501).
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.16.0) · [Pinned LaTeX entry](https://github.com/eprnn/collatz-certificates/blob/3e437d53ce5e0f1b806ab067905833a6c2896875/real-matrix/main.tex)
+
+[paper.pdf](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper.pdf) · SHA-256 `39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18`
+[paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip) · SHA-256 `2316395f8bff100582239c5e2d05aaea2d0aa422f134e982655f66ef3b405dd8`
+[reproduction.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/reproduction.zip) · SHA-256 `7502a420d0ffefbce1cd95ac2c689799f90618bde787417e40cea2c7fffb14f9`
