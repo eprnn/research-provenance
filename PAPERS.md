@@ -471,3 +471,23 @@ Erno Pirinen (2026). *Nonnegative Real Matrix Interpretations Remove No Rule of 
 [paper.pdf](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper.pdf) · SHA-256 `dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c`
 [paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/paper-source.zip) · SHA-256 `37724481b547169408e97a1329794ea623d8769ba7eb1d826ac724bd0e487820`
 [reproduction.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.17.0/reproduction.zip) · SHA-256 `b98bd63880b75993db9d153ff43197db5fffe1bce6b89323674af2cf5dd96ad5`
+
+## Structural Barriers and Counter-Models for Signed Real Rational-Series Interpretations of the Rewriting System collatz-T-5or7mod8
+
+### v1.18.0 · 2026-12-09
+
+Preprint, not peer reviewed.
+
+This preprint gives four barriers for finite-dimensional signed real rational-series interpretations of the eleven-rule system H (collatz-T-5or7mod8). They concern irreducibility, exact contextual carries, the binary joint spectral radius, and quotient pointedness with a low-rate closure. Termination of H would imply convergence of the partial map and Conjecture 4.14 of Yolcu, Aaronson, and Heule (arXiv v3 numbering), a consequence of the Collatz conjecture. The unrestricted signed uniform-drop question remains open. Section 7 credits Nashida’s binary value-level framework and gives the stated recurrent-core, bounded-remainder, and nonprimitive strongly connected extensions. Nine models and 27 exact rational certificate families illustrate the limits. Lean checks two finite combinatorial companions.
+
+[Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/reproduction.zip)
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.18.0) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25023483) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/paper.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/source/main.tex)
+
+[Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.25023482)
+
+Erno Pirinen (2026). *Structural Barriers and Counter-Models for Signed Real Rational-Series Interpretations of the Rewriting System collatz-T-5or7mod8* (v1.18.0). [Zenodo version DOI](https://doi.org/10.5281/zenodo.25023483).
+
+[paper.pdf](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper.pdf) · SHA-256 `dc6d76a89daa9f44705ac07f3987f2f3517044e029e02c14e17bef64570b27e6`
+[paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper-source.zip) · SHA-256 `c15c7525fbeb45187fdcd97b0865f7320b81b28aebf9d86e0545a0374eb7e7d3`
+[reproduction.zip](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/reproduction.zip) · SHA-256 `5ad3419934adfc110c09c152f234e53b133575e6af0cfaebb7354986a9edff62`

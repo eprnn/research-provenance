@@ -1407,6 +1407,43 @@
         "version": 1
       },
       "website": "https://ernopirinen.com/research/collatz-real-matrix-h/"
+    },
+    {
+      "title": "Structural Barriers and Counter-Models for Signed Real Rational-Series Interpretations of the Rewriting System collatz-T-5or7mod8",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "pdf_path": "signed-real-h/paper.pdf",
+        "source_path": "signed-real-h/source/main.tex",
+        "release_tag": "v1.18.0",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.18.0",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper-source.zip",
+        "commit": "b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e",
+        "release_date": "2026-12-09"
+      },
+      "pdf_sha256": "dc6d76a89daa9f44705ac07f3987f2f3517044e029e02c14e17bef64570b27e6",
+      "tex_sha256": "4244569ce29376adde3b8e227b2f8528676d8169e2c27585b553451ad1b5694c",
+      "source_archive_sha256": "c15c7525fbeb45187fdcd97b0865f7320b81b28aebf9d86e0545a0374eb7e7d3",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper.pdf",
+          "sha256": "dc6d76a89daa9f44705ac07f3987f2f3517044e029e02c14e17bef64570b27e6"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper-source.zip",
+          "sha256": "c15c7525fbeb45187fdcd97b0865f7320b81b28aebf9d86e0545a0374eb7e7d3"
+        },
+        {
+          "filename": "reproduction.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/reproduction.zip",
+          "sha256": "5ad3419934adfc110c09c152f234e53b133575e6af0cfaebb7354986a9edff62"
+        }
+      ],
+      "doi": "10.5281/zenodo.25023483"
     }
   ]
 }
