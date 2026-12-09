@@ -482,7 +482,7 @@ This preprint gives four barriers for finite-dimensional signed real rational-se
 
 [Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.18.0/reproduction.zip)
 
-[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.18.0) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25023483) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/paper.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/source/main.tex)
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/v1.18.0) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25023483) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-signed-real-hv1) · [Author’s site](https://ernopirinen.com/research/collatz-signed-real-h/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/paper.pdf) · [Pinned LaTeX entry](https://github.com/eprnn/collatz-certificates/blob/b4eb8bc4f23b295aea0a8ff8bb37759e6531e89e/signed-real-h/source/main.tex)
 
 [Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.25023482)
 

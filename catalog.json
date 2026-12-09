@@ -1443,7 +1443,13 @@
           "sha256": "5ad3419934adfc110c09c152f234e53b133575e6af0cfaebb7354986a9edff62"
         }
       ],
-      "doi": "10.5281/zenodo.25023483"
+      "doi": "10.5281/zenodo.25023483",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-signed-real-hv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-signed-real-hv1.pdf",
+        "version": 1
+      },
+      "website": "https://ernopirinen.com/research/collatz-signed-real-h/"
     }
   ]
 }
