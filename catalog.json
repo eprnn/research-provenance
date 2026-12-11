@@ -1492,7 +1492,13 @@
           "sha256": "298a3666d4393c6449036e69a0eefa6533293fec8d06fc37229f8e67f949a43a"
         }
       ],
-      "doi": "10.5281/zenodo.25073774"
+      "doi": "10.5281/zenodo.25073774",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.two-electron-quantum-walk-commentv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.two-electron-quantum-walk-commentv1.pdf",
+        "publication_date": "2026-12-11"
+      },
+      "website": "https://ernopirinen.com/research/two-electron-quantum-walk-comment/"
     }
   ]
 }

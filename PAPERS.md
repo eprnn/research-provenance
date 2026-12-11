@@ -504,7 +504,7 @@ The analysis examines the public preprint, public journal statements and deposit
 
 [Read the paper](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/quantum-walk-comment.pdf) · [Editable source](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/paper-source.zip) · [Reproduction companion](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/two-electron-quantum-walk-companion-v1.0.0.tar.gz)
 
-[GitHub release](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.0) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25073774) · [Pinned PDF](https://github.com/eprnn/two-electron-quantum-walk-comment/blob/5a9d3a146f838bcf3c5dad1bd5c97480df69f924/quantum-walk-comment.pdf)
+[GitHub release](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.0) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25073774) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.two-electron-quantum-walk-commentv1) · [Research catalogue](https://ernopirinen.com/research/two-electron-quantum-walk-comment/) · [Pinned PDF](https://github.com/eprnn/two-electron-quantum-walk-comment/blob/5a9d3a146f838bcf3c5dad1bd5c97480df69f924/quantum-walk-comment.pdf)
 
 Erno Pirinen (2026). *What the two-electron quantum walk measures: fit-weighting sensitivity, model misfit, and exact-fiber bounds* (v1.0.0). [Zenodo version DOI](https://doi.org/10.5281/zenodo.25073774).
 
