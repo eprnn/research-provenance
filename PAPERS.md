@@ -494,6 +494,29 @@ Erno Pirinen (2026). *Structural Barriers and Counter-Models for Signed Real Rat
 
 ## What the two-electron quantum walk measures: fit-weighting sensitivity, model misfit, and exact-fiber bounds
 
+### v1.0.1 · 2026-12-11
+
+Preprint, not peer reviewed.
+
+AI Use Disclosure and contribution attribution revised to the current disclosure format. Scientific claims, numerical results and reproduction companion are unchanged.
+
+A minimal repair to the deposited fit routine yields a reproducible lower-cost local least-squares solution; a counting-statistics fit with exchange symmetry gives a different model weight. The refitted maps miss the measured histograms by 0.045–0.058 in total variation. For a frozen exact 89-point model reference, the minimum negativity is approximately 0.0632996 and an example reaches 0.5140739. The deposited plotting routine reconstructs a different model matrix from the Schmidt-diagonal mixture described in the preprint. These are model-based results, not experimental entanglement certificates. The reported “less than 7%” is neither an experimental upper nor lower bound from the data; model-independent exclusion of separable states remains open.
+
+The analysis examines the public preprint, public journal statements and deposited code and data; the published journal Methods were unavailable to its authors. No human specialist has verified the analysis, and no global fit minimum or maximum over the modeled measurement fiber is claimed.
+
+[Read the paper](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/quantum-walk-comment.pdf) · [Editable source](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/paper-source.zip) · [Reproduction companion](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/two-electron-quantum-walk-companion-v1.0.0.tar.gz)
+
+[GitHub release](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.1) · [Zenodo version DOI](https://doi.org/10.5281/zenodo.25084520) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.two-electron-quantum-walk-commentv2) · [Research catalogue](https://ernopirinen.com/research/two-electron-quantum-walk-comment/) · [Pinned PDF](https://github.com/eprnn/two-electron-quantum-walk-comment/blob/e0a2f48d82f7a09b364f31ab13438491bd2ae880/quantum-walk-comment.pdf)
+
+[Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.25073773)
+
+Erno Pirinen (2026). *What the two-electron quantum walk measures: fit-weighting sensitivity, model misfit, and exact-fiber bounds* (v1.0.1). [Zenodo version DOI](https://doi.org/10.5281/zenodo.25084520).
+
+[quantum-walk-comment.pdf](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/quantum-walk-comment.pdf) · SHA-256 `b94534b0621bbaf2c0f5f57a0ecffebf89d17ba4605883ec7a7b468a5fc1830a`
+[paper-source.zip](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/paper-source.zip) · SHA-256 `abefb746e8cab75b68ca3311d48276957f4f710f3891afef9b7f13ab47ef4d32`
+[two-electron-quantum-walk-companion-v1.0.0.tar.gz](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/two-electron-quantum-walk-companion-v1.0.0.tar.gz) · SHA-256 `37c6375a091431c02be7af88190a0dbffa2e94ca9ab0710e9a15a36b63ab649f`
+[SHA256SUMS](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.1/SHA256SUMS) · SHA-256 `4ac3ba7a5f38eff018ff8c517d744ca3055542f2a718bfdc37e44ee609694ec8`
+
 ### v1.0.0 · 2026-12-11
 
 Preprint, not peer reviewed.
