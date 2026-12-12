@@ -1601,6 +1601,1144 @@
       "doi": "10.5281/zenodo.25125540",
       "concept_doi": "10.5281/zenodo.25125539",
       "website": "https://ernopirinen.com/research/qudit-pauli-capacity/"
+    },
+    {
+      "title": "Which observable acquires the collective clock-array timescale? Comment on arXiv:2611.08313v1",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v2.0.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/clock-array-ramsey-readout",
+        "commit": "92417851f800671477ea5ad5586d7e83fa1999ea",
+        "pdf_path": "editions/v2.0.2/clock-array-ramsey-readout.pdf",
+        "source_path": "editions/v2.0.2/paper-source.zip",
+        "release_tag": "v2.0.2",
+        "release_url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.2",
+        "tag_object": "1157b0c1632d6095ea9fa1e8c895af3e01747d31",
+        "source_archive_url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/paper-source.zip",
+        "published_at": "2026-12-12T14:31:25Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "b109fa83d90a1362597a885e09b301462883642d1b0382c37c389a3377fe4b9d",
+      "source_archive_sha256": "cdb5c26b5ffc06637d32e5ed2aaac4b2297225472ac9b29997c374abdf88bb53",
+      "release_assets": [
+        {
+          "filename": "clock-array-ramsey-readout.pdf",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/clock-array-ramsey-readout.pdf",
+          "sha256": "b109fa83d90a1362597a885e09b301462883642d1b0382c37c389a3377fe4b9d"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/paper-source.zip",
+          "sha256": "cdb5c26b5ffc06637d32e5ed2aaac4b2297225472ac9b29997c374abdf88bb53"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/EDITION-NOTES.md",
+          "sha256": "ae68231560a4f08593876da24a1c302103c4f30ba31703fef4437fa3ab7671d9"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/SHA256SUMS",
+          "sha256": "4837e987e41038c321c2480d9be560a6c6a292353ace7e89c40040f5c5a00e25"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/clock-array-ramsey-readout/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1",
+        "doi": "10.5281/zenodo.24695930",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3"
+        },
+        "pdf_sha256": "9f71e01207a74fc76aba0843731455818c6bdfdfde60eb4bedbb5ba2c1b5f78b"
+      }
+    },
+    {
+      "title": "Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.13.3",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "c0c218632fd95e8d138b4c64d9892dad8a4d16f0",
+        "pdf_path": "editions/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3.pdf",
+        "source_path": "editions/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-paper-source.zip",
+        "release_tag": "collatz-interpretation-barriers-v1.13.3",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/collatz-interpretation-barriers-v1.13.3",
+        "tag_object": "fdfb65c88a129e2d9782d24960f3bcf2780aacaf",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-paper-source.zip",
+        "published_at": "2026-12-12T14:31:32Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "b6e2c15b22ea72279ea6d7140967eee931d884f6a482b17eafa2f7b468d6d7b3",
+      "source_archive_sha256": "b18323ecd467825827e35e1a9905251e50fe92e9bab799e77520152bf8186833",
+      "release_assets": [
+        {
+          "filename": "collatz-interpretation-barriers-v1.13.3.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3.pdf",
+          "sha256": "b6e2c15b22ea72279ea6d7140967eee931d884f6a482b17eafa2f7b468d6d7b3"
+        },
+        {
+          "filename": "collatz-interpretation-barriers-v1.13.3-paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-paper-source.zip",
+          "sha256": "b18323ecd467825827e35e1a9905251e50fe92e9bab799e77520152bf8186833"
+        },
+        {
+          "filename": "collatz-interpretation-barriers-v1.13.3-edition-notes.md",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-edition-notes.md",
+          "sha256": "6571bc578f0d4d3c3f51f2d7fbbfc9e19d7b2a57b66243c62d12ecde6938bef0"
+        },
+        {
+          "filename": "collatz-interpretation-barriers-v1.13.3-SHA256SUMS.txt",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-SHA256SUMS.txt",
+          "sha256": "d61386e4c67049e00077d231e58f05a0f94247cf5f953fa7c104600cc18b04e9"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/collatz-interpretation-barriers/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.2",
+        "doi": "10.5281/zenodo.24987707",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1"
+        },
+        "pdf_sha256": "1074be4c11bd3948bdede2053da988fbcd60789069f20d72eb16db3cfbb4c626"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv2.pdf",
+        "version": 2
+      }
+    },
+    {
+      "title": "A Complexity Dichotomy for Collatz Left-Boundary Mark Languages",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.14.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "c0c218632fd95e8d138b4c64d9892dad8a4d16f0",
+        "pdf_path": "editions/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2.pdf",
+        "source_path": "editions/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-paper-source.zip",
+        "release_tag": "collatz-mark-language-v1.14.2",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/collatz-mark-language-v1.14.2",
+        "tag_object": "267b6084cd3def83310b1e6ef93520c8c22384d0",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-paper-source.zip",
+        "published_at": "2026-12-12T14:31:37Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "a1f03673f692652b1d78768ff7eb754cb73238a2895102dbe324690c9a96b80b",
+      "source_archive_sha256": "1092785af2e7e78fcba7e5b21859babf3ced5a8e1382892c745a8b2e87047f22",
+      "release_assets": [
+        {
+          "filename": "collatz-mark-language-v1.14.2.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2.pdf",
+          "sha256": "a1f03673f692652b1d78768ff7eb754cb73238a2895102dbe324690c9a96b80b"
+        },
+        {
+          "filename": "collatz-mark-language-v1.14.2-paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-paper-source.zip",
+          "sha256": "1092785af2e7e78fcba7e5b21859babf3ced5a8e1382892c745a8b2e87047f22"
+        },
+        {
+          "filename": "collatz-mark-language-v1.14.2-edition-notes.md",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-edition-notes.md",
+          "sha256": "24bd6cf3d079f99033d803bc8140501f2173b6a7c1f3282aee896df70db0476d"
+        },
+        {
+          "filename": "collatz-mark-language-v1.14.2-SHA256SUMS.txt",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-SHA256SUMS.txt",
+          "sha256": "a1878e412a1eba47b7d2d732d3abf1b421717fb4821aa7b955fe78683ca3f3c1"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/collatz-mark-language/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.1",
+        "doi": "10.5281/zenodo.24987730",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1"
+        },
+        "pdf_sha256": "9136ff43bbcae0f83999e0812a8ac9e7c76cb6cd6d9b16014066b3f720841211"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev2.pdf",
+        "version": 2
+      }
+    },
+    {
+      "title": "Real Matrix Interpretations Remove No Rule of collatz-T",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.16.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "c0c218632fd95e8d138b4c64d9892dad8a4d16f0",
+        "pdf_path": "editions/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1.pdf",
+        "source_path": "editions/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-paper-source.zip",
+        "release_tag": "collatz-real-matrix-barrier-v1.16.1",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/collatz-real-matrix-barrier-v1.16.1",
+        "tag_object": "5dc1d8cdba03a1838a9f0ef7c9bcc58329c5dbd5",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-paper-source.zip",
+        "published_at": "2026-12-12T14:31:42Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "90d7c9fe11702032dc1ace9ba7a19451beab1515d67ead87051bd2a3267fe6b6",
+      "source_archive_sha256": "3287e18dc355208d172e5ec32cec43f6a6bb516b2924a2336b050b06729bdc90",
+      "release_assets": [
+        {
+          "filename": "collatz-real-matrix-barrier-v1.16.1.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1.pdf",
+          "sha256": "90d7c9fe11702032dc1ace9ba7a19451beab1515d67ead87051bd2a3267fe6b6"
+        },
+        {
+          "filename": "collatz-real-matrix-barrier-v1.16.1-paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-paper-source.zip",
+          "sha256": "3287e18dc355208d172e5ec32cec43f6a6bb516b2924a2336b050b06729bdc90"
+        },
+        {
+          "filename": "collatz-real-matrix-barrier-v1.16.1-edition-notes.md",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-edition-notes.md",
+          "sha256": "adb1349dba02585e9f0d42ced46f3f380a6f5911ba816316cae2ad2ea9b9aa8a"
+        },
+        {
+          "filename": "collatz-real-matrix-barrier-v1.16.1-SHA256SUMS.txt",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-SHA256SUMS.txt",
+          "sha256": "8a4cc5099da82f710de7f87d59b28ff0272bcbb0a04d64cec043ab358dacb018"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/collatz-real-matrix-barrier/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.16.0",
+        "doi": "10.5281/zenodo.24990501",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1"
+        },
+        "pdf_sha256": "39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18"
+      }
+    },
+    {
+      "title": "Nonnegative Real Matrix Interpretations Remove No Rule of collatz-T-5or7mod8 or the Ten Used Rules of R_H",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.17.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "c0c218632fd95e8d138b4c64d9892dad8a4d16f0",
+        "pdf_path": "editions/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1.pdf",
+        "source_path": "editions/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-paper-source.zip",
+        "release_tag": "collatz-real-matrix-h-v1.17.1",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/collatz-real-matrix-h-v1.17.1",
+        "tag_object": "f110862c903ecee9a8731976dbc10399780ac5bf",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-paper-source.zip",
+        "published_at": "2026-12-12T14:31:47Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "ff0d808126fdead4129bae6bec3be7fedf5a94999b7e37dce17faa330fc4e5be",
+      "source_archive_sha256": "a412db4d6a91581f77114c5d43f2c1989921b074a1b4e7d03a27daf18b152d8b",
+      "release_assets": [
+        {
+          "filename": "collatz-real-matrix-h-v1.17.1.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1.pdf",
+          "sha256": "ff0d808126fdead4129bae6bec3be7fedf5a94999b7e37dce17faa330fc4e5be"
+        },
+        {
+          "filename": "collatz-real-matrix-h-v1.17.1-paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-paper-source.zip",
+          "sha256": "a412db4d6a91581f77114c5d43f2c1989921b074a1b4e7d03a27daf18b152d8b"
+        },
+        {
+          "filename": "collatz-real-matrix-h-v1.17.1-edition-notes.md",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-edition-notes.md",
+          "sha256": "a1a6b2042bf9e2b0cb431138d3cd96bf9901381dc88896d64b9c06cd169ab5b9"
+        },
+        {
+          "filename": "collatz-real-matrix-h-v1.17.1-SHA256SUMS.txt",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-SHA256SUMS.txt",
+          "sha256": "d5af498a6e3598b468f975883f217a380615653369be7c3406be5d6b5e7d8b82"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/collatz-real-matrix-h/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.17.0",
+        "doi": "10.5281/zenodo.25004617",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1"
+        },
+        "pdf_sha256": "dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c"
+      }
+    },
+    {
+      "title": "Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.15.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/collatz-certificates",
+        "commit": "c0c218632fd95e8d138b4c64d9892dad8a4d16f0",
+        "pdf_path": "editions/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1.pdf",
+        "source_path": "editions/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-paper-source.zip",
+        "release_tag": "collatz-size-gap-graph-v1.15.1",
+        "release_url": "https://github.com/eprnn/collatz-certificates/releases/tag/collatz-size-gap-graph-v1.15.1",
+        "tag_object": "9793d97a22dfd106a82371d1fed696fbee5c99f1",
+        "source_archive_url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-paper-source.zip",
+        "published_at": "2026-12-12T14:31:52Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "1f854044771963d54a877e980358fff98c6faa4ea71473951f9305bb2c5fdcf3",
+      "source_archive_sha256": "280bda67d79bcd37ce129d503400dad5ec3d6bf5adeeac5f3d14d42106854275",
+      "release_assets": [
+        {
+          "filename": "collatz-size-gap-graph-v1.15.1.pdf",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1.pdf",
+          "sha256": "1f854044771963d54a877e980358fff98c6faa4ea71473951f9305bb2c5fdcf3"
+        },
+        {
+          "filename": "collatz-size-gap-graph-v1.15.1-paper-source.zip",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-paper-source.zip",
+          "sha256": "280bda67d79bcd37ce129d503400dad5ec3d6bf5adeeac5f3d14d42106854275"
+        },
+        {
+          "filename": "collatz-size-gap-graph-v1.15.1-edition-notes.md",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-edition-notes.md",
+          "sha256": "2700b6fc539ce98dbd09fd1e9d6b4caa0223778933a531a8542d8dfcc4635505"
+        },
+        {
+          "filename": "collatz-size-gap-graph-v1.15.1-SHA256SUMS.txt",
+          "url": "https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-SHA256SUMS.txt",
+          "sha256": "9d06a44ed1a9aa850575f875ade55652ca0636ace0b7ea30a997ad46532815f1"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/collatz-size-gap-graph/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.15.0",
+        "doi": "10.5281/zenodo.24987742",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1"
+        },
+        "pdf_sha256": "253f18c43c8a5e4f4a41706576fdb34b9846459cf9b5b4a8da68ce1b33a72dac"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv2.pdf",
+        "version": 2
+      }
+    },
+    {
+      "title": "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v3.0.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/dark-energy-braiding-bounds",
+        "commit": "3e20cd6f0aa30449ce2b5990b8e8923047608b9e",
+        "pdf_path": "editions/v3.0.2/paper.pdf",
+        "source_path": "editions/v3.0.2/paper-source.zip",
+        "release_tag": "v3.0.2",
+        "release_url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.2",
+        "tag_object": "60af15c929bc2e9694add89d609c7ff7fe041443",
+        "source_archive_url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/paper-source.zip",
+        "published_at": "2026-12-12T14:31:59Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "cacd17053d4c533862279b3f8b4804981811f6d190eaeffcada267d119733392",
+      "source_archive_sha256": "f6ee890db8bd2494b3fad6e5305798a9af31c2c395baeb6fc644742269dca0d2",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/paper.pdf",
+          "sha256": "cacd17053d4c533862279b3f8b4804981811f6d190eaeffcada267d119733392"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/paper-source.zip",
+          "sha256": "f6ee890db8bd2494b3fad6e5305798a9af31c2c395baeb6fc644742269dca0d2"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/EDITION-NOTES.md",
+          "sha256": "56e4b8b04af6ccde8a5e1adead4b0ac901f81a202b08aef6634635c088605aa1"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/SHA256SUMS",
+          "sha256": "793fa7fe8943c3614da2f0d4cc506a9bcaf9a6321721445cd3ac5b4a04731730"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/dark-energy-braiding-bounds/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1",
+        "doi": "10.5281/zenodo.24695981",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4"
+        },
+        "pdf_sha256": "0a857bf894fb8943535c9eb6d395a5b9667cf36e422eb56a7aa48dfbcb8d166a"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv5",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv5.pdf",
+        "version": 5
+      }
+    },
+    {
+      "title": "Finite mass sheets and distance rescaling in wave-optical gravitational lensing",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/finite-mass-lenses",
+        "commit": "cb535f6a72254557600230886489b95ef595c9b7",
+        "pdf_path": "editions/v1.0.2/finite-mass-lenses.pdf",
+        "source_path": "editions/v1.0.2/paper-source.zip",
+        "release_tag": "v1.0.2",
+        "release_url": "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.2",
+        "tag_object": "7a2369a989d9d968f32a509449c8901306abe3b2",
+        "source_archive_url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/paper-source.zip",
+        "published_at": "2026-12-12T14:32:06Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "7a7846d9c07c4f585a91f294fe2defe28bc08e8dbd198a36e4262603128c0eb8",
+      "source_archive_sha256": "ae096d62e0b3b5a0718d97822d8aabb9ec6a24b742a2e6d9c536b5bb7c7820ba",
+      "release_assets": [
+        {
+          "filename": "finite-mass-lenses.pdf",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/finite-mass-lenses.pdf",
+          "sha256": "7a7846d9c07c4f585a91f294fe2defe28bc08e8dbd198a36e4262603128c0eb8"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/paper-source.zip",
+          "sha256": "ae096d62e0b3b5a0718d97822d8aabb9ec6a24b742a2e6d9c536b5bb7c7820ba"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/EDITION-NOTES.md",
+          "sha256": "7157ea4a8629cace06a77720c7901e7fda5d34b5d27ca37ab3fce0933533a40d"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/SHA256SUMS",
+          "sha256": "7e9604f482bf05f5b9fc9287f1cd962b19786b4143527b524c50e8b890c58270"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/finite-mass-lenses/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1",
+        "doi": "10.5281/zenodo.24696019",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2"
+        },
+        "pdf_sha256": "845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2"
+      }
+    },
+    {
+      "title": "Seven Successes Suffice in Five Dimensions",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/record-selection",
+        "commit": "5b481244d204c8ae91f01a5c2d22e6b44032c62c",
+        "pdf_path": "editions/five-dimensional-horizon-v1.0.1/five-dimensional-horizon.pdf",
+        "source_path": "editions/five-dimensional-horizon-v1.0.1/paper-source.zip",
+        "release_tag": "five-dimensional-horizon-v1.0.1",
+        "release_url": "https://github.com/eprnn/record-selection/releases/tag/five-dimensional-horizon-v1.0.1",
+        "tag_object": "b5254b3850602488a54e5ff482932056db1e8cf8",
+        "source_archive_url": "https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:33:03Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "6528014343c4894ec9d9390bdfd383185f9ecbeb6bafe62ed02d49614df0e821",
+      "source_archive_sha256": "946f4242f945ff07f7d0277d0fa9ae7939cefd095613469f7ecd179225b553d7",
+      "release_assets": [
+        {
+          "filename": "five-dimensional-horizon.pdf",
+          "url": "https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/five-dimensional-horizon.pdf",
+          "sha256": "6528014343c4894ec9d9390bdfd383185f9ecbeb6bafe62ed02d49614df0e821"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/paper-source.zip",
+          "sha256": "946f4242f945ff07f7d0277d0fa9ae7939cefd095613469f7ecd179225b553d7"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/EDITION-NOTES.md",
+          "sha256": "7e83fa289f1ea427fefc66d780112eb9da0536dcbeaab52472e78503f6e90238"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/SHA256SUMS",
+          "sha256": "9ceb4d31ff1350effd24cc9e93178156841315a1ae6896572612ce8ebc883f55"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/five-dimensional-horizon/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/record-selection/releases/tag/v1.0.0",
+        "doi": "10.5281/zenodo.24730807",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1"
+        },
+        "pdf_sha256": "378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466"
+      }
+    },
+    {
+      "title": "Star and Triangle Pairing Readouts for a Four-Spin Decoherence-Free Memory Benchmark",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.2.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/four-spin-memory-benchmark",
+        "commit": "8b83c54c889b925dcb27b8c8f70c023fe56b2033",
+        "pdf_path": "editions/v1.2.2/main.pdf",
+        "source_path": "editions/v1.2.2/paper-source.zip",
+        "release_tag": "v1.2.2",
+        "release_url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.2",
+        "tag_object": "45ea77c3d890d3baf4227eabfb3e3b59340de90f",
+        "source_archive_url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/paper-source.zip",
+        "published_at": "2026-12-12T14:32:12Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "a6e8b038058296fdd542edcb5a9b47e495f7ee854d304b667ea523541aa2ec31",
+      "source_archive_sha256": "17eb8818342a7da9be2f0c5924b920af0a84e8c9baa939d15ed6a108af727a69",
+      "release_assets": [
+        {
+          "filename": "main.pdf",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/main.pdf",
+          "sha256": "a6e8b038058296fdd542edcb5a9b47e495f7ee854d304b667ea523541aa2ec31"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/paper-source.zip",
+          "sha256": "17eb8818342a7da9be2f0c5924b920af0a84e8c9baa939d15ed6a108af727a69"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/EDITION-NOTES.md",
+          "sha256": "3ad1e77f84b327640eb886bb385632c01415bc2c4397c4fca3118ef818d58cf1"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/SHA256SUMS",
+          "sha256": "6ebed4b56eff62843ea7b034bf347bd8c02db5b1820dbc9ebdfcd648b9094b47"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/four-spin-memory-benchmark/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1",
+        "doi": "10.5281/zenodo.24696005",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2"
+        },
+        "pdf_sha256": "ddf3092d5303cfb225f51f7b244ed01f58d1edd7806ecfe36c61ab987e55385a"
+      }
+    },
+    {
+      "title": "Exact one-bit simulation of local projective measurements on known pure two-qubit states",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v2.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "cb621e1ce238dc80cf6b9ef39ae67bc0d651c947",
+        "pdf_path": "editions/pc283-preprint-v2.0.1/paper.pdf",
+        "source_path": "editions/pc283-preprint-v2.0.1/paper-source.zip",
+        "release_tag": "pc283-preprint-v2.0.1",
+        "release_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2.0.1",
+        "tag_object": "03b8500e70ea8ef2e18988362174f8c2d12eea22",
+        "source_archive_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:32:20Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "4fbda75e94e653f03356acfe17fb76dd6500d404a911610bf2fa424d1114544f",
+      "source_archive_sha256": "7d152b06b80743b511be1583e58206679cbcd708d27dc88e85fc333e2d5f4a1c",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/paper.pdf",
+          "sha256": "4fbda75e94e653f03356acfe17fb76dd6500d404a911610bf2fa424d1114544f"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/paper-source.zip",
+          "sha256": "7d152b06b80743b511be1583e58206679cbcd708d27dc88e85fc333e2d5f4a1c"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/EDITION-NOTES.md",
+          "sha256": "4e73c4719425e7bdbe92e4348e3f6fede1478cf58fbb7c8040944e57ce2208da"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/SHA256SUMS",
+          "sha256": "8c2fa15560cfcb01a2f7499a0fdebb1bf3d01267f4389ac5b67f61dcdfa9d823"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/one-bit-qubit-simulation/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2",
+        "doi": "10.5281/zenodo.24780708",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv2"
+        },
+        "pdf_sha256": "9206bb23b2bcd4106fa3c777a5baa6601a43c208d1aeb5568dcdf1397fc5689d"
+      }
+    },
+    {
+      "title": "Parallel phase sensing without noiseless ancillas under amplitude damping",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/parallel-phase-sensing",
+        "commit": "a5bdd894032a48e8fccab3b114bc6a00c79c080a",
+        "pdf_path": "editions/v1.0.1/parallel-phase-sensing.pdf",
+        "source_path": "editions/v1.0.1/paper-source.zip",
+        "release_tag": "v1.0.1",
+        "release_url": "https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.1",
+        "tag_object": "4d7405da92b5c7ff2ea189b95ecf9805052eaca5",
+        "source_archive_url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:32:42Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "5fbaec4e5819f8da6368a9bdc0274860ee6705d9df5a80713291fef8ffde2770",
+      "source_archive_sha256": "7aeef8bbdf717c452ce9b8f6919b0d21949261d3854359d2bae2eb42efd9e532",
+      "release_assets": [
+        {
+          "filename": "parallel-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/parallel-phase-sensing.pdf",
+          "sha256": "5fbaec4e5819f8da6368a9bdc0274860ee6705d9df5a80713291fef8ffde2770"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/paper-source.zip",
+          "sha256": "7aeef8bbdf717c452ce9b8f6919b0d21949261d3854359d2bae2eb42efd9e532"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/EDITION-NOTES.md",
+          "sha256": "7e760529c849b2e24f7b14a9d8c42b2f42025d0ae67478a7851f48b9e951677c"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/SHA256SUMS",
+          "sha256": "3de77572dc91c6706cb9d5d1b11437053d6f9f80654004064b732c8d2bc00cad"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/parallel-phase-sensing/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0",
+        "doi": "10.5281/zenodo.24712729",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1"
+        },
+        "pdf_sha256": "b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb"
+      }
+    },
+    {
+      "title": "An explicit near-Bell obstruction for one-bit protocols with affine responses",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "cb621e1ce238dc80cf6b9ef39ae67bc0d651c947",
+        "pdf_path": "editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf",
+        "source_path": "editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip",
+        "release_tag": "pc283-affine-paper-v1.0.1",
+        "release_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1.0.1",
+        "tag_object": "f4bc298799427dea175de9b63536e609b1093f3d",
+        "source_archive_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip",
+        "published_at": "2026-12-12T14:32:25Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "ade5ab4c1ce8550e7b845ecce30ba5bf7fbd5311f50d6715ae99ba484c2981f9",
+      "source_archive_sha256": "bb90b90ddd8ac1c018a69c661494b6453f1a3576e59c42ad294af5a320c8759a",
+      "release_assets": [
+        {
+          "filename": "pc283-affine-responses-v1.0.1.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf",
+          "sha256": "ade5ab4c1ce8550e7b845ecce30ba5bf7fbd5311f50d6715ae99ba484c2981f9"
+        },
+        {
+          "filename": "pc283-affine-responses-v1.0.1-paper-source.zip",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip",
+          "sha256": "bb90b90ddd8ac1c018a69c661494b6453f1a3576e59c42ad294af5a320c8759a"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/EDITION-NOTES.md",
+          "sha256": "e7a7f059a27c29b3a1daad98ce0b0595ddbf46c5bb9f47094acd5f4cc6998214"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/SHA256SUMS",
+          "sha256": "7e19e35948a46ada9b8a427672198b09d5f4fdc5e1b449e7930d6ef70884b452"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/pc283-affine-responses/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1",
+        "doi": "10.5281/zenodo.24854489",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1"
+        },
+        "pdf_sha256": "0a2cc37367b83e1c4f9be5140cfb71f1a766d3ad73a2641ada76599147baf355"
+      }
+    },
+    {
+      "title": "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v2.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "cb621e1ce238dc80cf6b9ef39ae67bc0d651c947",
+        "pdf_path": "editions/pc283-hemisphere-responses-v2.0.1/paper.pdf",
+        "source_path": "editions/pc283-hemisphere-responses-v2.0.1/paper-source.zip",
+        "release_tag": "pc283-hemisphere-responses-v2.0.1",
+        "release_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2.0.1",
+        "tag_object": "5245a9faa0c172a594f6d3ef06f9ad0c5f04f11c",
+        "source_archive_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:32:30Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "b03df756881265d5d82c61d7b659304d606beed74e3f955341023a7431d2f470",
+      "source_archive_sha256": "d1bad5d43ead079fba6402560020a7354d8f85fe4338511b027b6188adce96f7",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/paper.pdf",
+          "sha256": "b03df756881265d5d82c61d7b659304d606beed74e3f955341023a7431d2f470"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/paper-source.zip",
+          "sha256": "d1bad5d43ead079fba6402560020a7354d8f85fe4338511b027b6188adce96f7"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/EDITION-NOTES.md",
+          "sha256": "acd00e1f93d205cac418c3143431d45276cdfadf4782bd281ee5f021807d8415"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/SHA256SUMS",
+          "sha256": "cd3e9c253f42495241da020c5310662ba15a1f4f94ac44bba069502926c97596"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/pc283-hemisphere-responses/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2",
+        "doi": "10.5281/zenodo.24848171",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2"
+        },
+        "pdf_sha256": "56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05"
+      }
+    },
+    {
+      "title": "What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v0.8.6",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/quantum-switch-record-survival",
+        "commit": "6e9e9c761224ce86110f4b6f45295564b1561e93",
+        "pdf_path": "editions/v0.8.6/main.pdf",
+        "source_path": "editions/v0.8.6/paper-source.zip",
+        "release_tag": "v0.8.6",
+        "release_url": "https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6",
+        "tag_object": "2283277e427c52dd79a9bff5a62ded7b11f92ab0",
+        "source_archive_url": "https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/paper-source.zip",
+        "published_at": "2026-12-12T14:32:49Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "7e2eb9d23d2744a6a0ef779d39255f9f2a85c16bbd991269626fd6ea7a01e347",
+      "source_archive_sha256": "08b95af9eec7e79765208e218a157f3d0e5e308d0d6d467d7dc01830bd0ae770",
+      "release_assets": [
+        {
+          "filename": "main.pdf",
+          "url": "https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/main.pdf",
+          "sha256": "7e2eb9d23d2744a6a0ef779d39255f9f2a85c16bbd991269626fd6ea7a01e347"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/paper-source.zip",
+          "sha256": "08b95af9eec7e79765208e218a157f3d0e5e308d0d6d467d7dc01830bd0ae770"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/EDITION-NOTES.md",
+          "sha256": "a2286a5e68f1219caf899df01a71ab8ca844dbdb93936d08eacdfbfd8bb64fcb"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/SHA256SUMS",
+          "sha256": "43d24862f5e20a8de2ad71fc2d6923a5099ee5dd5be2dcacf69754f2a44d7c19"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/quantum-switch-record-survival/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5",
+        "doi": "10.5281/zenodo.24690446",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1"
+        },
+        "pdf_sha256": "3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e"
+      }
+    },
+    {
+      "title": "Can a single quasar proper-motion map measure gravitational-wave handedness?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v2.0.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/quasar-proper-motion-helicity",
+        "commit": "755fd26f7889809bbae1faf801de663a30b5fd68",
+        "pdf_path": "editions/v2.0.2/quasar-proper-motion-helicity.pdf",
+        "source_path": "editions/v2.0.2/paper-source.zip",
+        "release_tag": "v2.0.2",
+        "release_url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.2",
+        "tag_object": "84190626f0d434c8eb5bf409a353c741d013a0a5",
+        "source_archive_url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/paper-source.zip",
+        "published_at": "2026-12-12T14:32:56Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "f18c12cfc7862efd9c99809c0df11854ac9d5e5a7983f6f2d9d5b4ebc4aaed36",
+      "source_archive_sha256": "d443653ce807d67e069695cf66e2b93d39a7bdc5af62f56b2379ff9ffb4538c2",
+      "release_assets": [
+        {
+          "filename": "quasar-proper-motion-helicity.pdf",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/quasar-proper-motion-helicity.pdf",
+          "sha256": "f18c12cfc7862efd9c99809c0df11854ac9d5e5a7983f6f2d9d5b4ebc4aaed36"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/paper-source.zip",
+          "sha256": "d443653ce807d67e069695cf66e2b93d39a7bdc5af62f56b2379ff9ffb4538c2"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/EDITION-NOTES.md",
+          "sha256": "c0f5cbfcad3db10a309dc348ea8a067e0b915b49234d245eab90f3c943fea591"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/SHA256SUMS",
+          "sha256": "9bc6150cbca7de47889d3de3f12d2a6c4a1c54e4e6f9cc7540ab1a6165265bed"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/quasar-proper-motion-helicity/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1",
+        "doi": "10.5281/zenodo.24695974",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3"
+        },
+        "pdf_sha256": "d837da7e97e40d3b9a2c10369bfdcea19f7ddb7bc67e448a67fafe014b03acd8"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv4",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv4.pdf",
+        "version": 4
+      }
+    },
+    {
+      "title": "When Does Requiring One More Success Change Earlier Records?",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/record-selection",
+        "commit": "5b481244d204c8ae91f01a5c2d22e6b44032c62c",
+        "pdf_path": "editions/record-selection-v1.0.1/record-selection.pdf",
+        "source_path": "editions/record-selection-v1.0.1/paper-source.zip",
+        "release_tag": "record-selection-v1.0.1",
+        "release_url": "https://github.com/eprnn/record-selection/releases/tag/record-selection-v1.0.1",
+        "tag_object": "166cf444e870f5fe172ce9520f2159acba99c39a",
+        "source_archive_url": "https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:33:08Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "a6c4209565c17e26e1a59b1ebbcc87ce8da1f3ea9949e68bd4c0aaf407d9fc64",
+      "source_archive_sha256": "c09be102ae66cd08cd8f4ea851888f67f6263f0b30f7d483b868473615e35e77",
+      "release_assets": [
+        {
+          "filename": "record-selection.pdf",
+          "url": "https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/record-selection.pdf",
+          "sha256": "a6c4209565c17e26e1a59b1ebbcc87ce8da1f3ea9949e68bd4c0aaf407d9fc64"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/paper-source.zip",
+          "sha256": "c09be102ae66cd08cd8f4ea851888f67f6263f0b30f7d483b868473615e35e77"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/EDITION-NOTES.md",
+          "sha256": "b9590d957638d7431b838d87ca12b0dfd4050c01d76f7f1e96b51ab11dbc59e5"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/SHA256SUMS",
+          "sha256": "ec3b5750d31eff4541754e3a4e6e948eaa64ec6fb673a18beb19276d86aea5c4"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/record-selection/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/record-selection/releases/tag/v1.0.0",
+        "doi": "10.5281/zenodo.24730805",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.record-selectionv1"
+        },
+        "pdf_sha256": "7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67"
+      }
+    },
+    {
+      "title": "Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/one-bit-qubit-simulation",
+        "commit": "cb621e1ce238dc80cf6b9ef39ae67bc0d651c947",
+        "pdf_path": "editions/singlet-detection-paper-v1.0.1/singlet-detection.pdf",
+        "source_path": "editions/singlet-detection-paper-v1.0.1/paper-source.zip",
+        "release_tag": "singlet-detection-paper-v1.0.1",
+        "release_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1.0.1",
+        "tag_object": "e52bf237ecca730e1fec5f83e8271abbd9cc1f48",
+        "source_archive_url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:32:35Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "5e8b542e809754e63554164bb3c8cebdb998cababfdbeaa31b179964192ecb64",
+      "source_archive_sha256": "72913224043f714bf26abeb14fca4ad6203b986bbce577b3a2128238ddf96e14",
+      "release_assets": [
+        {
+          "filename": "singlet-detection.pdf",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/singlet-detection.pdf",
+          "sha256": "5e8b542e809754e63554164bb3c8cebdb998cababfdbeaa31b179964192ecb64"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/paper-source.zip",
+          "sha256": "72913224043f714bf26abeb14fca4ad6203b986bbce577b3a2128238ddf96e14"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/EDITION-NOTES.md",
+          "sha256": "4f351f4cacc35b0d2bc0ac4bbcd16bfe7101f82a71807f987ca996eb2b20456f"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/SHA256SUMS",
+          "sha256": "8fe5a07bc1325cd689e4f923abd7c5a4f36cd5870ac1850ad4064123f201abec"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/singlet-detection/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1",
+        "doi": "10.5281/zenodo.24848061",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv1"
+        },
+        "pdf_sha256": "c90ee109bfda7366972164327278ed5da01e3918037f05038f37de25d141762f"
+      }
+    },
+    {
+      "title": "Exact Two-Use Saturation and Strict Three-Use Separation for the Tetrahedral Schur Channel",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v2.0.2",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/tetrahedral-schur-channel",
+        "commit": "fca2cd82f2f51f548811be7491b80036251a95ae",
+        "pdf_path": "editions/v2.0.2/paper.pdf",
+        "source_path": "editions/v2.0.2/paper-source.zip",
+        "release_tag": "v2.0.2",
+        "release_url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.2",
+        "tag_object": "72c9f7992d7f11a130244056043da73592ee3f14",
+        "source_archive_url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/paper-source.zip",
+        "published_at": "2026-12-12T14:33:15Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "39477d8868f7a2ef05b8841ffb297e1a0e7497f9c67cf8673a51a0c8bdbbd518",
+      "source_archive_sha256": "e1271b4e2038abd22e7ed3e89fa1be457a627adb3328bb1051475f9696556a1c",
+      "release_assets": [
+        {
+          "filename": "paper.pdf",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/paper.pdf",
+          "sha256": "39477d8868f7a2ef05b8841ffb297e1a0e7497f9c67cf8673a51a0c8bdbbd518"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/paper-source.zip",
+          "sha256": "e1271b4e2038abd22e7ed3e89fa1be457a627adb3328bb1051475f9696556a1c"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/EDITION-NOTES.md",
+          "sha256": "00fa2336e951347ca82833879491a417e99a52dda48a480fff01269c8bc4779f"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/SHA256SUMS",
+          "sha256": "d59207ee08d8778a83037c35c9bab5df86795e5978b8b5e0b423b9e135e9125d"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/tetrahedral-schur-channel/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1",
+        "doi": "10.5281/zenodo.24695977",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3"
+        },
+        "pdf_sha256": "fa21204a0fbede9f76f538cc5fa38dc1933f3665b93fd5d12b81e1a5657f1663"
+      }
+    },
+    {
+      "title": "Positive one-use private information at zero one-use coherent information in a thermal qubit channel",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/thermal-private-information",
+        "commit": "c6e949ecfa468e0ebb16ff807d7f4c725e82f4ea",
+        "pdf_path": "editions/v1.0.1/thermal-private-information.pdf",
+        "source_path": "editions/v1.0.1/paper-source.zip",
+        "release_tag": "v1.0.1",
+        "release_url": "https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.1",
+        "tag_object": "92e89a643a4ae45e397497c470784e0088bcb142",
+        "source_archive_url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:33:22Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "4d60a126c980bbd8ffbd1af22b5c1a086e1712f49c2fabf63495a89c7929fe66",
+      "source_archive_sha256": "5d0fa06c5998092f5898f6394592b511f69d711db15e0fbbe7fedb243a7cbbc8",
+      "release_assets": [
+        {
+          "filename": "thermal-private-information.pdf",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/thermal-private-information.pdf",
+          "sha256": "4d60a126c980bbd8ffbd1af22b5c1a086e1712f49c2fabf63495a89c7929fe66"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/paper-source.zip",
+          "sha256": "5d0fa06c5998092f5898f6394592b511f69d711db15e0fbbe7fedb243a7cbbc8"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/EDITION-NOTES.md",
+          "sha256": "053b8ba85cb2e30f9c33380155295f97c320acfbd7f89601bbbfc9bd88c748e3"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/SHA256SUMS",
+          "sha256": "0110ef601fd6fc9e3894715438943d2a62746f01a26778a9c63231ee48f1e242"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/thermal-private-information/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0",
+        "doi": "10.5281/zenodo.24739903",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv1"
+        },
+        "pdf_sha256": "5a008eebe32bf09c40219fd2105c141e444ad5fc9059191083d26b1fdcb32620"
+      }
+    },
+    {
+      "title": "Attaining the passive-reference limit in thermal phase sensing with fully exposed probes",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v3.0.1",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/warm-phase-sensing",
+        "commit": "e79270467f6540f57eec3b1b35dc7b9c1c633aea",
+        "pdf_path": "editions/v3.0.1/warm-phase-sensing.pdf",
+        "source_path": "editions/v3.0.1/paper-source.zip",
+        "release_tag": "v3.0.1",
+        "release_url": "https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.1",
+        "tag_object": "10574ded80ab4b45653431ef7f51d056e6b8d005",
+        "source_archive_url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/paper-source.zip",
+        "published_at": "2026-12-12T14:33:29Z",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "7c6df45d08956c25b281a8756b2cab6c042fd908e6b3e9c30ed65c0562d029b8",
+      "source_archive_sha256": "bc4679e265968abcaf4cbf93ac6397f6c5bd2e888e667e49ab9273f11c5aab16",
+      "release_assets": [
+        {
+          "filename": "warm-phase-sensing.pdf",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/warm-phase-sensing.pdf",
+          "sha256": "7c6df45d08956c25b281a8756b2cab6c042fd908e6b3e9c30ed65c0562d029b8"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/paper-source.zip",
+          "sha256": "bc4679e265968abcaf4cbf93ac6397f6c5bd2e888e667e49ab9273f11c5aab16"
+        },
+        {
+          "filename": "EDITION-NOTES.md",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/EDITION-NOTES.md",
+          "sha256": "e4c3564c44b1adc63cb8aa79b113045782843af75b2ea921aabffea8dc31db0f"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/SHA256SUMS",
+          "sha256": "d83e404bd708f7fd1cc68b075d278c62f82955e5ae2803d2399361199d989717"
+        }
+      ],
+      "website": "https://ernopirinen.com/research/warm-phase-sensing/",
+      "previous_edition": {
+        "github_release": "https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0",
+        "doi": "10.5281/zenodo.24739901",
+        "alphaxiv": {
+          "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4"
+        },
+        "pdf_sha256": "3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488"
+      }
     }
   ]
 }

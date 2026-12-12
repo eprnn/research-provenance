@@ -550,3 +550,240 @@ The threshold gap for the depolarizing channel decreases in proportion to the re
 - [paper-source.zip](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/paper-source.zip) · SHA-256 `4f5517e5910c595c257a312869ab5f1e25e9018442781c0d87fd7b591d6e08ed`
 - [numerical-companion.tar.gz](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/numerical-companion.tar.gz) · SHA-256 `d6807a74285f759bbc68837f16bd35a13aabc917841fd729a65e1324ddab07cc`
 - [SHA256SUMS](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/SHA256SUMS) · SHA-256 `63bd48955a266954c8b12ddb7cbfea8f75a2aa7158804b72b37d288ed7916d4e`
+
+## Revised editions dated 11 December 2026
+
+These 21 preprints by Erno Pirinen update the layout, AI Use Disclosure and account of verification and review. The affine-response paper also corrects the exposition of its proof. The PDFs and editable sources below belong to these revisions. The links marked “Previous edition only” identify earlier files and their reproduction materials.
+
+### Which observable acquires the collective clock-array timescale? Comment on arXiv:2611.08313v1 · v2.0.2
+
+[GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.2) · [Pinned PDF](https://github.com/eprnn/clock-array-ramsey-readout/blob/92417851f800671477ea5ad5586d7e83fa1999ea/editions/v2.0.2/clock-array-ramsey-readout.pdf) · [Author’s site](https://ernopirinen.com/research/clock-array-ramsey-readout/)
+
+- [clock-array-ramsey-readout.pdf](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/clock-array-ramsey-readout.pdf) · SHA-256 `b109fa83d90a1362597a885e09b301462883642d1b0382c37c389a3377fe4b9d`
+- [paper-source.zip](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/paper-source.zip) · SHA-256 `cdb5c26b5ffc06637d32e5ed2aaac4b2297225472ac9b29997c374abdf88bb53`
+- [EDITION-NOTES.md](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/EDITION-NOTES.md) · SHA-256 `ae68231560a4f08593876da24a1c302103c4f30ba31703fef4437fa3ab7671d9`
+- [SHA256SUMS](https://github.com/eprnn/clock-array-ramsey-readout/releases/download/v2.0.2/SHA256SUMS) · SHA-256 `4837e987e41038c321c2480d9be560a6c6a292353ace7e89c40040f5c5a00e25`
+
+Previous edition only — [GitHub](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.24695930) · [alphaXiv](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3)
+
+### Interpretation Barriers for Unary and Mixed-Base Collatz String Rewriting Systems · v1.13.3
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/collatz-interpretation-barriers-v1.13.3) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/c0c218632fd95e8d138b4c64d9892dad8a4d16f0/editions/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3.pdf) · [Author’s site](https://ernopirinen.com/research/collatz-interpretation-barriers/) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv2)
+
+- [collatz-interpretation-barriers-v1.13.3.pdf](https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3.pdf) · SHA-256 `b6e2c15b22ea72279ea6d7140967eee931d884f6a482b17eafa2f7b468d6d7b3`
+- [collatz-interpretation-barriers-v1.13.3-paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-paper-source.zip) · SHA-256 `b18323ecd467825827e35e1a9905251e50fe92e9bab799e77520152bf8186833`
+- [collatz-interpretation-barriers-v1.13.3-edition-notes.md](https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-edition-notes.md) · SHA-256 `6571bc578f0d4d3c3f51f2d7fbbfc9e19d7b2a57b66243c62d12ecde6938bef0`
+- [collatz-interpretation-barriers-v1.13.3-SHA256SUMS.txt](https://github.com/eprnn/collatz-certificates/releases/download/collatz-interpretation-barriers-v1.13.3/collatz-interpretation-barriers-v1.13.3-SHA256SUMS.txt) · SHA-256 `d61386e4c67049e00077d231e58f05a0f94247cf5f953fa7c104600cc18b04e9`
+
+Previous edition only — [GitHub](https://github.com/eprnn/collatz-certificates/releases/tag/v1.13.2) · [Zenodo](https://doi.org/10.5281/zenodo.24987707) · [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv1)
+
+### A Complexity Dichotomy for Collatz Left-Boundary Mark Languages · v1.14.2
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/collatz-mark-language-v1.14.2) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/c0c218632fd95e8d138b4c64d9892dad8a4d16f0/editions/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2.pdf) · [Author’s site](https://ernopirinen.com/research/collatz-mark-language/) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.collatz-mark-languagev2)
+
+- [collatz-mark-language-v1.14.2.pdf](https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2.pdf) · SHA-256 `a1f03673f692652b1d78768ff7eb754cb73238a2895102dbe324690c9a96b80b`
+- [collatz-mark-language-v1.14.2-paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-paper-source.zip) · SHA-256 `1092785af2e7e78fcba7e5b21859babf3ced5a8e1382892c745a8b2e87047f22`
+- [collatz-mark-language-v1.14.2-edition-notes.md](https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-edition-notes.md) · SHA-256 `24bd6cf3d079f99033d803bc8140501f2173b6a7c1f3282aee896df70db0476d`
+- [collatz-mark-language-v1.14.2-SHA256SUMS.txt](https://github.com/eprnn/collatz-certificates/releases/download/collatz-mark-language-v1.14.2/collatz-mark-language-v1.14.2-SHA256SUMS.txt) · SHA-256 `a1878e412a1eba47b7d2d732d3abf1b421717fb4821aa7b955fe78683ca3f3c1`
+
+Previous edition only — [GitHub](https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.1) · [Zenodo](https://doi.org/10.5281/zenodo.24987730) · [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-mark-languagev1)
+
+### Real Matrix Interpretations Remove No Rule of collatz-T · v1.16.1
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/collatz-real-matrix-barrier-v1.16.1) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/c0c218632fd95e8d138b4c64d9892dad8a4d16f0/editions/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1.pdf) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-barrier/)
+
+- [collatz-real-matrix-barrier-v1.16.1.pdf](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1.pdf) · SHA-256 `90d7c9fe11702032dc1ace9ba7a19451beab1515d67ead87051bd2a3267fe6b6`
+- [collatz-real-matrix-barrier-v1.16.1-paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-paper-source.zip) · SHA-256 `3287e18dc355208d172e5ec32cec43f6a6bb516b2924a2336b050b06729bdc90`
+- [collatz-real-matrix-barrier-v1.16.1-edition-notes.md](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-edition-notes.md) · SHA-256 `adb1349dba02585e9f0d42ced46f3f380a6f5911ba816316cae2ad2ea9b9aa8a`
+- [collatz-real-matrix-barrier-v1.16.1-SHA256SUMS.txt](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-barrier-v1.16.1/collatz-real-matrix-barrier-v1.16.1-SHA256SUMS.txt) · SHA-256 `8a4cc5099da82f710de7f87d59b28ff0272bcbb0a04d64cec043ab358dacb018`
+
+Previous edition only — [GitHub](https://github.com/eprnn/collatz-certificates/releases/tag/v1.16.0) · [Zenodo](https://doi.org/10.5281/zenodo.24990501) · [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1)
+
+### Nonnegative Real Matrix Interpretations Remove No Rule of collatz-T-5or7mod8 or the Ten Used Rules of R_H · v1.17.1
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/collatz-real-matrix-h-v1.17.1) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/c0c218632fd95e8d138b4c64d9892dad8a4d16f0/editions/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1.pdf) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-h/)
+
+- [collatz-real-matrix-h-v1.17.1.pdf](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1.pdf) · SHA-256 `ff0d808126fdead4129bae6bec3be7fedf5a94999b7e37dce17faa330fc4e5be`
+- [collatz-real-matrix-h-v1.17.1-paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-paper-source.zip) · SHA-256 `a412db4d6a91581f77114c5d43f2c1989921b074a1b4e7d03a27daf18b152d8b`
+- [collatz-real-matrix-h-v1.17.1-edition-notes.md](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-edition-notes.md) · SHA-256 `a1a6b2042bf9e2b0cb431138d3cd96bf9901381dc88896d64b9c06cd169ab5b9`
+- [collatz-real-matrix-h-v1.17.1-SHA256SUMS.txt](https://github.com/eprnn/collatz-certificates/releases/download/collatz-real-matrix-h-v1.17.1/collatz-real-matrix-h-v1.17.1-SHA256SUMS.txt) · SHA-256 `d5af498a6e3598b468f975883f217a380615653369be7c3406be5d6b5e7d8b82`
+
+Previous edition only — [GitHub](https://github.com/eprnn/collatz-certificates/releases/tag/v1.17.0) · [Zenodo](https://doi.org/10.5281/zenodo.25004617) · [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1)
+
+### Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph · v1.15.1
+
+[GitHub release](https://github.com/eprnn/collatz-certificates/releases/tag/collatz-size-gap-graph-v1.15.1) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/c0c218632fd95e8d138b4c64d9892dad8a4d16f0/editions/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1.pdf) · [Author’s site](https://ernopirinen.com/research/collatz-size-gap-graph/) · [alphaXiv v2](https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv2)
+
+- [collatz-size-gap-graph-v1.15.1.pdf](https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1.pdf) · SHA-256 `1f854044771963d54a877e980358fff98c6faa4ea71473951f9305bb2c5fdcf3`
+- [collatz-size-gap-graph-v1.15.1-paper-source.zip](https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-paper-source.zip) · SHA-256 `280bda67d79bcd37ce129d503400dad5ec3d6bf5adeeac5f3d14d42106854275`
+- [collatz-size-gap-graph-v1.15.1-edition-notes.md](https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-edition-notes.md) · SHA-256 `2700b6fc539ce98dbd09fd1e9d6b4caa0223778933a531a8542d8dfcc4635505`
+- [collatz-size-gap-graph-v1.15.1-SHA256SUMS.txt](https://github.com/eprnn/collatz-certificates/releases/download/collatz-size-gap-graph-v1.15.1/collatz-size-gap-graph-v1.15.1-SHA256SUMS.txt) · SHA-256 `9d06a44ed1a9aa850575f875ade55652ca0636ace0b7ea30a997ad46532815f1`
+
+Previous edition only — [GitHub](https://github.com/eprnn/collatz-certificates/releases/tag/v1.15.0) · [Zenodo](https://doi.org/10.5281/zenodo.24987742) · [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv1)
+
+### How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories · v3.0.2
+
+[GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.2) · [Pinned PDF](https://github.com/eprnn/dark-energy-braiding-bounds/blob/3e20cd6f0aa30449ce2b5990b8e8923047608b9e/editions/v3.0.2/paper.pdf) · [Author’s site](https://ernopirinen.com/research/dark-energy-braiding-bounds/) · [alphaXiv v5](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv5)
+
+- [paper.pdf](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/paper.pdf) · SHA-256 `cacd17053d4c533862279b3f8b4804981811f6d190eaeffcada267d119733392`
+- [paper-source.zip](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/paper-source.zip) · SHA-256 `f6ee890db8bd2494b3fad6e5305798a9af31c2c395baeb6fc644742269dca0d2`
+- [EDITION-NOTES.md](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/EDITION-NOTES.md) · SHA-256 `56e4b8b04af6ccde8a5e1adead4b0ac901f81a202b08aef6634635c088605aa1`
+- [SHA256SUMS](https://github.com/eprnn/dark-energy-braiding-bounds/releases/download/v3.0.2/SHA256SUMS) · SHA-256 `793fa7fe8943c3614da2f0d4cc506a9bcaf9a6321721445cd3ac5b4a04731730`
+
+Previous edition only — [GitHub](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.24695981) · [alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4)
+
+### Finite mass sheets and distance rescaling in wave-optical gravitational lensing · v1.0.2
+
+[GitHub release](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.2) · [Pinned PDF](https://github.com/eprnn/finite-mass-lenses/blob/cb535f6a72254557600230886489b95ef595c9b7/editions/v1.0.2/finite-mass-lenses.pdf) · [Author’s site](https://ernopirinen.com/research/finite-mass-lenses/)
+
+- [finite-mass-lenses.pdf](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/finite-mass-lenses.pdf) · SHA-256 `7a7846d9c07c4f585a91f294fe2defe28bc08e8dbd198a36e4262603128c0eb8`
+- [paper-source.zip](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/paper-source.zip) · SHA-256 `ae096d62e0b3b5a0718d97822d8aabb9ec6a24b742a2e6d9c536b5bb7c7820ba`
+- [EDITION-NOTES.md](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/EDITION-NOTES.md) · SHA-256 `7157ea4a8629cace06a77720c7901e7fda5d34b5d27ca37ab3fce0933533a40d`
+- [SHA256SUMS](https://github.com/eprnn/finite-mass-lenses/releases/download/v1.0.2/SHA256SUMS) · SHA-256 `7e9604f482bf05f5b9fc9287f1cd962b19786b4143527b524c50e8b890c58270`
+
+Previous edition only — [GitHub](https://github.com/eprnn/finite-mass-lenses/releases/tag/v1.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.24696019) · [alphaXiv](https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2)
+
+### Seven Successes Suffice in Five Dimensions · v1.0.1
+
+[GitHub release](https://github.com/eprnn/record-selection/releases/tag/five-dimensional-horizon-v1.0.1) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/5b481244d204c8ae91f01a5c2d22e6b44032c62c/editions/five-dimensional-horizon-v1.0.1/five-dimensional-horizon.pdf) · [Author’s site](https://ernopirinen.com/research/five-dimensional-horizon/)
+
+- [five-dimensional-horizon.pdf](https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/five-dimensional-horizon.pdf) · SHA-256 `6528014343c4894ec9d9390bdfd383185f9ecbeb6bafe62ed02d49614df0e821`
+- [paper-source.zip](https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/paper-source.zip) · SHA-256 `946f4242f945ff07f7d0277d0fa9ae7939cefd095613469f7ecd179225b553d7`
+- [EDITION-NOTES.md](https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/EDITION-NOTES.md) · SHA-256 `7e83fa289f1ea427fefc66d780112eb9da0536dcbeaab52472e78503f6e90238`
+- [SHA256SUMS](https://github.com/eprnn/record-selection/releases/download/five-dimensional-horizon-v1.0.1/SHA256SUMS) · SHA-256 `9ceb4d31ff1350effd24cc9e93178156841315a1ae6896572612ce8ebc883f55`
+
+Previous edition only — [GitHub](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24730807) · [alphaXiv](https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1)
+
+### Star and Triangle Pairing Readouts for a Four-Spin Decoherence-Free Memory Benchmark · v1.2.2
+
+[GitHub release](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.2) · [Pinned PDF](https://github.com/eprnn/four-spin-memory-benchmark/blob/8b83c54c889b925dcb27b8c8f70c023fe56b2033/editions/v1.2.2/main.pdf) · [Author’s site](https://ernopirinen.com/research/four-spin-memory-benchmark/)
+
+- [main.pdf](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/main.pdf) · SHA-256 `a6e8b038058296fdd542edcb5a9b47e495f7ee854d304b667ea523541aa2ec31`
+- [paper-source.zip](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/paper-source.zip) · SHA-256 `17eb8818342a7da9be2f0c5924b920af0a84e8c9baa939d15ed6a108af727a69`
+- [EDITION-NOTES.md](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/EDITION-NOTES.md) · SHA-256 `3ad1e77f84b327640eb886bb385632c01415bc2c4397c4fca3118ef818d58cf1`
+- [SHA256SUMS](https://github.com/eprnn/four-spin-memory-benchmark/releases/download/v1.2.2/SHA256SUMS) · SHA-256 `6ebed4b56eff62843ea7b034bf347bd8c02db5b1820dbc9ebdfcd648b9094b47`
+
+Previous edition only — [GitHub](https://github.com/eprnn/four-spin-memory-benchmark/releases/tag/v1.2.1) · [Zenodo](https://doi.org/10.5281/zenodo.24696005) · [alphaXiv](https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2)
+
+### Exact one-bit simulation of local projective measurements on known pure two-qubit states · v2.0.1
+
+[GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2.0.1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/cb621e1ce238dc80cf6b9ef39ae67bc0d651c947/editions/pc283-preprint-v2.0.1/paper.pdf) · [Author’s site](https://ernopirinen.com/research/one-bit-qubit-simulation/)
+
+- [paper.pdf](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/paper.pdf) · SHA-256 `4fbda75e94e653f03356acfe17fb76dd6500d404a911610bf2fa424d1114544f`
+- [paper-source.zip](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/paper-source.zip) · SHA-256 `7d152b06b80743b511be1583e58206679cbcd708d27dc88e85fc333e2d5f4a1c`
+- [EDITION-NOTES.md](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/EDITION-NOTES.md) · SHA-256 `4e73c4719425e7bdbe92e4348e3f6fede1478cf58fbb7c8040944e57ce2208da`
+- [SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-preprint-v2.0.1/SHA256SUMS) · SHA-256 `8c2fa15560cfcb01a2f7499a0fdebb1bf3d01267f4389ac5b67f61dcdfa9d823`
+
+Previous edition only — [GitHub](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2) · [Zenodo](https://doi.org/10.5281/zenodo.24780708) · [alphaXiv](https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv2)
+
+### Parallel phase sensing without noiseless ancillas under amplitude damping · v1.0.1
+
+[GitHub release](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.1) · [Pinned PDF](https://github.com/eprnn/parallel-phase-sensing/blob/a5bdd894032a48e8fccab3b114bc6a00c79c080a/editions/v1.0.1/parallel-phase-sensing.pdf) · [Author’s site](https://ernopirinen.com/research/parallel-phase-sensing/)
+
+- [parallel-phase-sensing.pdf](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/parallel-phase-sensing.pdf) · SHA-256 `5fbaec4e5819f8da6368a9bdc0274860ee6705d9df5a80713291fef8ffde2770`
+- [paper-source.zip](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/paper-source.zip) · SHA-256 `7aeef8bbdf717c452ce9b8f6919b0d21949261d3854359d2bae2eb42efd9e532`
+- [EDITION-NOTES.md](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/EDITION-NOTES.md) · SHA-256 `7e760529c849b2e24f7b14a9d8c42b2f42025d0ae67478a7851f48b9e951677c`
+- [SHA256SUMS](https://github.com/eprnn/parallel-phase-sensing/releases/download/v1.0.1/SHA256SUMS) · SHA-256 `3de77572dc91c6706cb9d5d1b11437053d6f9f80654004064b732c8d2bc00cad`
+
+Previous edition only — [GitHub](https://github.com/eprnn/parallel-phase-sensing/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24712729) · [alphaXiv](https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1)
+
+### An explicit near-Bell obstruction for one-bit protocols with affine responses · v1.0.1
+
+The correction clarifies the near-Bell exclusion and revises the proof in Section 3. The affine-response class and sufficient exclusion interval are unchanged. The formal checks belong to the previous edition.
+
+[GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1.0.1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/cb621e1ce238dc80cf6b9ef39ae67bc0d651c947/editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf) · [Author’s site](https://ernopirinen.com/research/pc283-affine-responses/)
+
+- [pc283-affine-responses-v1.0.1.pdf](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf) · SHA-256 `ade5ab4c1ce8550e7b845ecce30ba5bf7fbd5311f50d6715ae99ba484c2981f9`
+- [pc283-affine-responses-v1.0.1-paper-source.zip](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip) · SHA-256 `bb90b90ddd8ac1c018a69c661494b6453f1a3576e59c42ad294af5a320c8759a`
+- [EDITION-NOTES.md](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/EDITION-NOTES.md) · SHA-256 `e7a7f059a27c29b3a1daad98ce0b0595ddbf46c5bb9f47094acd5f4cc6998214`
+- [SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-affine-paper-v1.0.1/SHA256SUMS) · SHA-256 `7e19e35948a46ada9b8a427672198b09d5f4fdc5e1b449e7930d6ef70884b452`
+
+Previous edition only — [GitHub](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1) · [Zenodo](https://doi.org/10.5281/zenodo.24854489) · [alphaXiv](https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1)
+
+### Limits of hemisphere responses in one-bit simulation of entangled qubit pairs · v2.0.1
+
+[GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2.0.1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/cb621e1ce238dc80cf6b9ef39ae67bc0d651c947/editions/pc283-hemisphere-responses-v2.0.1/paper.pdf) · [Author’s site](https://ernopirinen.com/research/pc283-hemisphere-responses/)
+
+- [paper.pdf](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/paper.pdf) · SHA-256 `b03df756881265d5d82c61d7b659304d606beed74e3f955341023a7431d2f470`
+- [paper-source.zip](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/paper-source.zip) · SHA-256 `d1bad5d43ead079fba6402560020a7354d8f85fe4338511b027b6188adce96f7`
+- [EDITION-NOTES.md](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/EDITION-NOTES.md) · SHA-256 `acd00e1f93d205cac418c3143431d45276cdfadf4782bd281ee5f021807d8415`
+- [SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/pc283-hemisphere-responses-v2.0.1/SHA256SUMS) · SHA-256 `cd3e9c253f42495241da020c5310662ba15a1f4f94ac44bba069502926c97596`
+
+Previous edition only — [GitHub](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2) · [Zenodo](https://doi.org/10.5281/zenodo.24848171) · [alphaXiv](https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2)
+
+### What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting · v0.8.6
+
+[GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6) · [Pinned PDF](https://github.com/eprnn/quantum-switch-record-survival/blob/6e9e9c761224ce86110f4b6f45295564b1561e93/editions/v0.8.6/main.pdf) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/)
+
+- [main.pdf](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/main.pdf) · SHA-256 `7e2eb9d23d2744a6a0ef779d39255f9f2a85c16bbd991269626fd6ea7a01e347`
+- [paper-source.zip](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/paper-source.zip) · SHA-256 `08b95af9eec7e79765208e218a157f3d0e5e308d0d6d467d7dc01830bd0ae770`
+- [EDITION-NOTES.md](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/EDITION-NOTES.md) · SHA-256 `a2286a5e68f1219caf899df01a71ab8ca844dbdb93936d08eacdfbfd8bb64fcb`
+- [SHA256SUMS](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/SHA256SUMS) · SHA-256 `43d24862f5e20a8de2ad71fc2d6923a5099ee5dd5be2dcacf69754f2a44d7c19`
+
+Previous edition only — [GitHub](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5) · [Zenodo](https://doi.org/10.5281/zenodo.24690446) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1)
+
+### Can a single quasar proper-motion map measure gravitational-wave handedness? · v2.0.2
+
+[GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.2) · [Pinned PDF](https://github.com/eprnn/quasar-proper-motion-helicity/blob/755fd26f7889809bbae1faf801de663a30b5fd68/editions/v2.0.2/quasar-proper-motion-helicity.pdf) · [Author’s site](https://ernopirinen.com/research/quasar-proper-motion-helicity/) · [alphaXiv v4](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv4)
+
+- [quasar-proper-motion-helicity.pdf](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/quasar-proper-motion-helicity.pdf) · SHA-256 `f18c12cfc7862efd9c99809c0df11854ac9d5e5a7983f6f2d9d5b4ebc4aaed36`
+- [paper-source.zip](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/paper-source.zip) · SHA-256 `d443653ce807d67e069695cf66e2b93d39a7bdc5af62f56b2379ff9ffb4538c2`
+- [EDITION-NOTES.md](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/EDITION-NOTES.md) · SHA-256 `c0f5cbfcad3db10a309dc348ea8a067e0b915b49234d245eab90f3c943fea591`
+- [SHA256SUMS](https://github.com/eprnn/quasar-proper-motion-helicity/releases/download/v2.0.2/SHA256SUMS) · SHA-256 `9bc6150cbca7de47889d3de3f12d2a6c4a1c54e4e6f9cc7540ab1a6165265bed`
+
+Previous edition only — [GitHub](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.24695974) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3)
+
+### When Does Requiring One More Success Change Earlier Records? · v1.0.1
+
+[GitHub release](https://github.com/eprnn/record-selection/releases/tag/record-selection-v1.0.1) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/5b481244d204c8ae91f01a5c2d22e6b44032c62c/editions/record-selection-v1.0.1/record-selection.pdf) · [Author’s site](https://ernopirinen.com/research/record-selection/)
+
+- [record-selection.pdf](https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/record-selection.pdf) · SHA-256 `a6c4209565c17e26e1a59b1ebbcc87ce8da1f3ea9949e68bd4c0aaf407d9fc64`
+- [paper-source.zip](https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/paper-source.zip) · SHA-256 `c09be102ae66cd08cd8f4ea851888f67f6263f0b30f7d483b868473615e35e77`
+- [EDITION-NOTES.md](https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/EDITION-NOTES.md) · SHA-256 `b9590d957638d7431b838d87ca12b0dfd4050c01d76f7f1e96b51ab11dbc59e5`
+- [SHA256SUMS](https://github.com/eprnn/record-selection/releases/download/record-selection-v1.0.1/SHA256SUMS) · SHA-256 `ec3b5750d31eff4541754e3a4e6e948eaa64ec6fb673a18beb19276d86aea5c4`
+
+Previous edition only — [GitHub](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24730805) · [alphaXiv](https://www.alphaxiv.org/abs/2612.record-selectionv1)
+
+### Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057 · v1.0.1
+
+[GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1.0.1) · [Pinned PDF](https://github.com/eprnn/one-bit-qubit-simulation/blob/cb621e1ce238dc80cf6b9ef39ae67bc0d651c947/editions/singlet-detection-paper-v1.0.1/singlet-detection.pdf) · [Author’s site](https://ernopirinen.com/research/singlet-detection/)
+
+- [singlet-detection.pdf](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/singlet-detection.pdf) · SHA-256 `5e8b542e809754e63554164bb3c8cebdb998cababfdbeaa31b179964192ecb64`
+- [paper-source.zip](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/paper-source.zip) · SHA-256 `72913224043f714bf26abeb14fca4ad6203b986bbce577b3a2128238ddf96e14`
+- [EDITION-NOTES.md](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/EDITION-NOTES.md) · SHA-256 `4f351f4cacc35b0d2bc0ac4bbcd16bfe7101f82a71807f987ca996eb2b20456f`
+- [SHA256SUMS](https://github.com/eprnn/one-bit-qubit-simulation/releases/download/singlet-detection-paper-v1.0.1/SHA256SUMS) · SHA-256 `8fe5a07bc1325cd689e4f923abd7c5a4f36cd5870ac1850ad4064123f201abec`
+
+Previous edition only — [GitHub](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1) · [Zenodo](https://doi.org/10.5281/zenodo.24848061) · [alphaXiv](https://www.alphaxiv.org/abs/2612.singlet-detectionv1)
+
+### Exact Two-Use Saturation and Strict Three-Use Separation for the Tetrahedral Schur Channel · v2.0.2
+
+[GitHub release](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.2) · [Pinned PDF](https://github.com/eprnn/tetrahedral-schur-channel/blob/fca2cd82f2f51f548811be7491b80036251a95ae/editions/v2.0.2/paper.pdf) · [Author’s site](https://ernopirinen.com/research/tetrahedral-schur-channel/)
+
+- [paper.pdf](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/paper.pdf) · SHA-256 `39477d8868f7a2ef05b8841ffb297e1a0e7497f9c67cf8673a51a0c8bdbbd518`
+- [paper-source.zip](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/paper-source.zip) · SHA-256 `e1271b4e2038abd22e7ed3e89fa1be457a627adb3328bb1051475f9696556a1c`
+- [EDITION-NOTES.md](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/EDITION-NOTES.md) · SHA-256 `00fa2336e951347ca82833879491a417e99a52dda48a480fff01269c8bc4779f`
+- [SHA256SUMS](https://github.com/eprnn/tetrahedral-schur-channel/releases/download/v2.0.2/SHA256SUMS) · SHA-256 `d59207ee08d8778a83037c35c9bab5df86795e5978b8b5e0b423b9e135e9125d`
+
+Previous edition only — [GitHub](https://github.com/eprnn/tetrahedral-schur-channel/releases/tag/v2.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.24695977) · [alphaXiv](https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3)
+
+### Positive one-use private information at zero one-use coherent information in a thermal qubit channel · v1.0.1
+
+[GitHub release](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.1) · [Pinned PDF](https://github.com/eprnn/thermal-private-information/blob/c6e949ecfa468e0ebb16ff807d7f4c725e82f4ea/editions/v1.0.1/thermal-private-information.pdf) · [Author’s site](https://ernopirinen.com/research/thermal-private-information/)
+
+- [thermal-private-information.pdf](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/thermal-private-information.pdf) · SHA-256 `4d60a126c980bbd8ffbd1af22b5c1a086e1712f49c2fabf63495a89c7929fe66`
+- [paper-source.zip](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/paper-source.zip) · SHA-256 `5d0fa06c5998092f5898f6394592b511f69d711db15e0fbbe7fedb243a7cbbc8`
+- [EDITION-NOTES.md](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/EDITION-NOTES.md) · SHA-256 `053b8ba85cb2e30f9c33380155295f97c320acfbd7f89601bbbfc9bd88c748e3`
+- [SHA256SUMS](https://github.com/eprnn/thermal-private-information/releases/download/v1.0.1/SHA256SUMS) · SHA-256 `0110ef601fd6fc9e3894715438943d2a62746f01a26778a9c63231ee48f1e242`
+
+Previous edition only — [GitHub](https://github.com/eprnn/thermal-private-information/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24739903) · [alphaXiv](https://www.alphaxiv.org/abs/2612.thermal-private-informationv1)
+
+### Attaining the passive-reference limit in thermal phase sensing with fully exposed probes · v3.0.1
+
+[GitHub release](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.1) · [Pinned PDF](https://github.com/eprnn/warm-phase-sensing/blob/e79270467f6540f57eec3b1b35dc7b9c1c633aea/editions/v3.0.1/warm-phase-sensing.pdf) · [Author’s site](https://ernopirinen.com/research/warm-phase-sensing/)
+
+- [warm-phase-sensing.pdf](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/warm-phase-sensing.pdf) · SHA-256 `7c6df45d08956c25b281a8756b2cab6c042fd908e6b3e9c30ed65c0562d029b8`
+- [paper-source.zip](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/paper-source.zip) · SHA-256 `bc4679e265968abcaf4cbf93ac6397f6c5bd2e888e667e49ab9273f11c5aab16`
+- [EDITION-NOTES.md](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/EDITION-NOTES.md) · SHA-256 `e4c3564c44b1adc63cb8aa79b113045782843af75b2ea921aabffea8dc31db0f`
+- [SHA256SUMS](https://github.com/eprnn/warm-phase-sensing/releases/download/v3.0.1/SHA256SUMS) · SHA-256 `d83e404bd708f7fd1cc68b075d278c62f82955e5ae2803d2399361199d989717`
+
+Previous edition only — [GitHub](https://github.com/eprnn/warm-phase-sensing/releases/tag/v3.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24739901) · [alphaXiv](https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4)
