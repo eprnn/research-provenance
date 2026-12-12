@@ -2480,7 +2480,12 @@
         },
         "pdf_sha256": "3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e"
       },
-      "doi": "10.5281/zenodo.25127643"
+      "doi": "10.5281/zenodo.25127643",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv2.pdf",
+        "version": 2
+      }
     },
     {
       "title": "Can a single quasar proper-motion map measure gravitational-wave handedness?",

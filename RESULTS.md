@@ -89,7 +89,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
 ### quantum-switch-record-survival
 
-- [v0.8.6](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6) (2026-12-12) · What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting · [Zenodo edition](https://doi.org/10.5281/zenodo.25127643)
+- [v0.8.6](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6) (2026-12-12) · What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting · [Zenodo edition](https://doi.org/10.5281/zenodo.25127643) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv2)
 - [v0.8.5](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5) (2026-11-30) · [Zenodo edition](https://doi.org/10.5281/zenodo.24690446)
 
 ### clock-array-ramsey-readout

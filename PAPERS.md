@@ -713,7 +713,7 @@ Previous edition only — [GitHub](https://github.com/eprnn/one-bit-qubit-simula
 
 ### What Can a Missed Quantum-Switch Trial Tell Us? Record Survival, Sharp Detection Boundaries, and Exact Loss Accounting · v0.8.6
 
-[GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6) · [Pinned PDF](https://github.com/eprnn/quantum-switch-record-survival/blob/6e9e9c761224ce86110f4b6f45295564b1561e93/editions/v0.8.6/main.pdf) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/) · [Zenodo edition](https://doi.org/10.5281/zenodo.25127643)
+[GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.6) · [Pinned PDF](https://github.com/eprnn/quantum-switch-record-survival/blob/6e9e9c761224ce86110f4b6f45295564b1561e93/editions/v0.8.6/main.pdf) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/) · [Zenodo edition](https://doi.org/10.5281/zenodo.25127643) · [alphaXiv v2](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv2)
 
 - [main.pdf](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/main.pdf) · SHA-256 `7e2eb9d23d2744a6a0ef779d39255f9f2a85c16bbd991269626fd6ea7a01e347`
 - [paper-source.zip](https://github.com/eprnn/quantum-switch-record-survival/releases/download/v0.8.6/paper-source.zip) · SHA-256 `08b95af9eec7e79765208e218a157f3d0e5e308d0d6d467d7dc01830bd0ae770`
