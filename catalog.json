@@ -1598,6 +1598,8 @@
         "pdf_url": "https://www.alphaxiv.org/abs/2612.qudit-pauli-capacityv1.pdf",
         "publication_date": "2026-12-12"
       },
+      "doi": "10.5281/zenodo.25125540",
+      "concept_doi": "10.5281/zenodo.25125539",
       "website": "https://ernopirinen.com/research/qudit-pauli-capacity/"
     }
   ]

@@ -26,7 +26,7 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 | [collatz-certificates](https://github.com/eprnn/collatz-certificates) | Lean certificates for Collatz rewriting, real-matrix rule-removal barriers, proper-subsystem termination for H, and structural barriers for signed real rational series. | [v1.18.0](https://github.com/eprnn/collatz-certificates/releases/tag/v1.18.0) (2026-12-09) · [Zenodo edition](https://doi.org/10.5281/zenodo.25023483) |  |
 | [two-electron-quantum-walk-comment](https://github.com/eprnn/two-electron-quantum-walk-comment) | The deposited fitting routine for a two-electron quantum walk raises an error before evaluating the model. A minimal repair gives a reproducible lower-cost local least-squares solution on the 88-point grid at an entangled-component weight of 0.2134, compared with the deposited parameter value of 0.18. | [v1.0.1](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.1) (2026-12-11) · [Zenodo edition](https://doi.org/10.5281/zenodo.25084520) |  |
 | [research-provenance](https://github.com/eprnn/research-provenance) | Preprints, signed research records, and independently verifiable timestamps | no release yet |  |
-| [qudit-pauli-capacity](https://github.com/eprnn/qudit-pauli-capacity) | The quantum capacity threshold gap scales as 1/d for qudit depolarizing channels. Preprint, source and numerical certificates. | [v1.0.0](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) (2026-12-12) |  |
+| [qudit-pauli-capacity](https://github.com/eprnn/qudit-pauli-capacity) | The quantum capacity threshold gap scales as 1/d for qudit depolarizing channels. Preprint, source and numerical certificates. | [v1.0.0](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) (2026-12-12) · [Zenodo](https://doi.org/10.5281/zenodo.25125540) |  |
 
 ## All releases
 
@@ -153,4 +153,4 @@ The [paper catalogue](PAPERS.md) describes the papers and links their PDFs.
 
 ### qudit-pauli-capacity
 
-- [v1.0.0](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) (2026-12-12) · Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels
+- [v1.0.0](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) (2026-12-12) · [Zenodo](https://doi.org/10.5281/zenodo.25125540) · Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels
