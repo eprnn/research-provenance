@@ -1653,6 +1653,12 @@
           "url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3"
         },
         "pdf_sha256": "9f71e01207a74fc76aba0843731455818c6bdfdfde60eb4bedbb5ba2c1b5f78b"
+      },
+      "doi": "10.5281/zenodo.25127644",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv4",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv4.pdf",
+        "version": 4
       }
     },
     {
@@ -1707,6 +1713,7 @@
         },
         "pdf_sha256": "1074be4c11bd3948bdede2053da988fbcd60789069f20d72eb16db3cfbb4c626"
       },
+      "doi": "10.5281/zenodo.25127597",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv2",
         "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-interpretation-barriersv2.pdf",
@@ -1765,6 +1772,7 @@
         },
         "pdf_sha256": "9136ff43bbcae0f83999e0812a8ac9e7c76cb6cd6d9b16014066b3f720841211"
       },
+      "doi": "10.5281/zenodo.25127654",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev2",
         "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-mark-languagev2.pdf",
@@ -1822,6 +1830,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1"
         },
         "pdf_sha256": "39503fa8e9697568d65a4aa229845e0b0b1e02890ad4f347c5d3afe5994aca18"
+      },
+      "doi": "10.5281/zenodo.25127656",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv2.pdf",
+        "version": 2
       }
     },
     {
@@ -1875,6 +1889,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv1"
         },
         "pdf_sha256": "dfec4e33ee150ccb2875c051103cad9ce8e757e9b66d82711907ed263757177c"
+      },
+      "doi": "10.5281/zenodo.25127658",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-hv2.pdf",
+        "version": 2
       }
     },
     {
@@ -1929,6 +1949,7 @@
         },
         "pdf_sha256": "253f18c43c8a5e4f4a41706576fdb34b9846459cf9b5b4a8da68ce1b33a72dac"
       },
+      "doi": "10.5281/zenodo.25127670",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv2",
         "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-size-gap-graphv2.pdf",
@@ -1987,6 +2008,7 @@
         },
         "pdf_sha256": "0a857bf894fb8943535c9eb6d395a5b9667cf36e422eb56a7aa48dfbcb8d166a"
       },
+      "doi": "10.5281/zenodo.25127667",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv5",
         "pdf_url": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv5.pdf",
@@ -2044,6 +2066,12 @@
           "url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv2"
         },
         "pdf_sha256": "845440073cc5d7d2f1002a69a042810e0b3bd2372fe481693d1420e0e28afef2"
+      },
+      "doi": "10.5281/zenodo.25127677",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.finite-mass-lensesv3.pdf",
+        "version": 3
       }
     },
     {
@@ -2097,6 +2125,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1"
         },
         "pdf_sha256": "378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466"
+      },
+      "doi": "10.5281/zenodo.25127632",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2150,6 +2184,12 @@
           "url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv2"
         },
         "pdf_sha256": "ddf3092d5303cfb225f51f7b244ed01f58d1edd7806ecfe36c61ab987e55385a"
+      },
+      "doi": "10.5281/zenodo.25127633",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.four-spin-memory-benchmarkv3.pdf",
+        "version": 3
       }
     },
     {
@@ -2203,6 +2243,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv2"
         },
         "pdf_sha256": "9206bb23b2bcd4106fa3c777a5baa6601a43c208d1aeb5568dcdf1397fc5689d"
+      },
+      "doi": "10.5281/zenodo.25127682",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.one-bit-qubit-simulationv3.pdf",
+        "version": 3
       }
     },
     {
@@ -2256,6 +2302,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv1"
         },
         "pdf_sha256": "b7ecee044178d90e495c86386715ee385e0ddc76ddc35068f4686ae1e69ea4cb"
+      },
+      "doi": "10.5281/zenodo.25127617",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.parallel-phase-sensingv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2309,6 +2361,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv1"
         },
         "pdf_sha256": "0a2cc37367b83e1c4f9be5140cfb71f1a766d3ad73a2641ada76599147baf355"
+      },
+      "doi": "10.5281/zenodo.25127630",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.pc283-affine-responsesv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2362,6 +2420,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv2"
         },
         "pdf_sha256": "56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05"
+      },
+      "doi": "10.5281/zenodo.25127685",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv3",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.pc283-hemisphere-responsesv3.pdf",
+        "version": 3
       }
     },
     {
@@ -2415,7 +2479,8 @@
           "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1"
         },
         "pdf_sha256": "3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e"
-      }
+      },
+      "doi": "10.5281/zenodo.25127643"
     },
     {
       "title": "Can a single quasar proper-motion map measure gravitational-wave handedness?",
@@ -2469,6 +2534,7 @@
         },
         "pdf_sha256": "d837da7e97e40d3b9a2c10369bfdcea19f7ddb7bc67e448a67fafe014b03acd8"
       },
+      "doi": "10.5281/zenodo.25127686",
       "alphaxiv": {
         "url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv4",
         "pdf_url": "https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv4.pdf",
@@ -2526,6 +2592,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.record-selectionv1"
         },
         "pdf_sha256": "7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67"
+      },
+      "doi": "10.5281/zenodo.25127629",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.record-selectionv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.record-selectionv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2579,6 +2651,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv1"
         },
         "pdf_sha256": "c90ee109bfda7366972164327278ed5da01e3918037f05038f37de25d141762f"
+      },
+      "doi": "10.5281/zenodo.25127700",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.singlet-detectionv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2632,6 +2710,12 @@
           "url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv3"
         },
         "pdf_sha256": "fa21204a0fbede9f76f538cc5fa38dc1933f3665b93fd5d12b81e1a5657f1663"
+      },
+      "doi": "10.5281/zenodo.25127701",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv4",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.tetrahedral-schur-channelv4.pdf",
+        "version": 4
       }
     },
     {
@@ -2685,6 +2769,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv1"
         },
         "pdf_sha256": "5a008eebe32bf09c40219fd2105c141e444ad5fc9059191083d26b1fdcb32620"
+      },
+      "doi": "10.5281/zenodo.25127708",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv2",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.thermal-private-informationv2.pdf",
+        "version": 2
       }
     },
     {
@@ -2738,6 +2828,12 @@
           "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv4"
         },
         "pdf_sha256": "3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488"
+      },
+      "doi": "10.5281/zenodo.25127709",
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv5",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.warm-phase-sensingv5.pdf",
+        "version": 5
       }
     }
   ]
