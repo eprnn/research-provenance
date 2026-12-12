@@ -1,6 +1,6 @@
 # Public papers
 
-These are preprints by Erno Pirinen. External peer review is unverified. The four PC-283 editions added on 5 December are dated by the date printed on each edition; the catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier alphaXiv entries use those publication dates. The checksums identify the PDFs at the pinned GitHub commits.
+These are preprints by Erno Pirinen. None has been peer reviewed. The four PC-283 editions added on 5 December are dated by the date printed on each edition. The catalogue separately records GitHub release dates in UTC and alphaXiv publication dates where confirmed. Earlier alphaXiv entries use those publication dates. The checksums identify the PDFs at the pinned GitHub commits.
 
 ## Power-Saving Sparsity, Cofinite Components, and Finite-Window Limits in the Collatz Size-Gap Graph
 
@@ -18,7 +18,7 @@ This preprint proves a power-saving bound on finite-depth returns above exponent
 
 ### v1.14.1 · 2026-12-08
 
-Preprint by Erno Pirinen. External peer review has not been reported.
+Preprint by Erno Pirinen, not peer reviewed.
 
 This edition updates the authorship and verification statement, clarifies the attribution of editorial review, identifies the separate unpublished notes discussed in Section 7, and corrects the journal reference for mixed-base rewriting. The theorem statements and reproduction archive are unchanged.
 
@@ -42,7 +42,7 @@ PDF SHA-256 `6ea470de7ebb9b55c0db50121c2ede8464c48c51e0dcfca3700bc3275345f69b`.
 
 ### v1.13.2 · 2026-12-08
 
-Preprint by Erno Pirinen. External peer review has not been reported.
+Preprint by Erno Pirinen, not peer reviewed.
 
 This edition corrects the replay commands in Appendix A.3, the rule-removal theorem citation, and the forward-time indexing in the cut-cell argument. The mathematical statements and formal artifacts are unchanged.
 
