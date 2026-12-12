@@ -172,7 +172,7 @@ PDF SHA-256: `9206bb23b2bcd4106fa3c777a5baa6601a43c208d1aeb5568dcdf1397fc5689d`
 
 Version 1.0.0 · 1 December 2026. The classification identifies when a label share is independent of total success for real and complex spherical quadratic forms. The paper proves sharp horizons of 3, 4 and 6 in dimensions two, three and four and a growing lower bound across dimensions.
 
-[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730805) · [alphaXiv](https://www.alphaxiv.org/abs/2612.record-selection) · [Author’s site](https://ernopirinen.com/research/record-selection/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730805) · [alphaXiv](https://www.alphaxiv.org/abs/2612.record-selectionv1) · [Author’s site](https://ernopirinen.com/research/record-selection/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/record-selection.tex)
 
 PDF SHA-256: 7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67
 
@@ -182,7 +182,7 @@ PDF SHA-256: 7de671926ae30696ef4c05d012dc8c032318c9e96ef0f8e8ed56847689b6ba67
 
 Version 1.0.0 · 1 December 2026. The companion proves the sharp horizon of seven successes for real and complex spherical record selection in dimension five. The proof combines spectral reductions with exact algebraic certificates.
 
-[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730807) · [alphaXiv](https://www.alphaxiv.org/abs/2612.five-dimensional-horizon) · [Author’s site](https://ernopirinen.com/research/five-dimensional-horizon/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.tex)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24730807) · [alphaXiv](https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1) · [Author’s site](https://ernopirinen.com/research/five-dimensional-horizon/) · [GitHub release](https://github.com/eprnn/record-selection/releases/tag/v1.0.0) · [Pinned PDF](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.pdf) · [Pinned source](https://github.com/eprnn/record-selection/blob/715acb3d0b605053f55138ead015e191dd8a6daf/five-dimensional-horizon.tex)
 
 PDF SHA-256: 378e3bd1ebe1015a4cc5a814dd4e36dd5e8d54ce31084daf4a51cf6344465466
 
@@ -229,7 +229,7 @@ PDF SHA-256: `3663d221ed4a956be7f992d0d0ec3a8b2b7a182249da2cf68f37f08412117488`
 
 Published 30 November 2026. Version 0.8.5 gives sharp terminal-readout bounds and compares two reporting policies on the same switch design. Its apparatus assumptions and human and AI roles are stated in the paper.
 
-[Zenodo DOI](https://doi.org/10.5281/zenodo.24690446) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/) · [Signed GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5)
+[Zenodo DOI](https://doi.org/10.5281/zenodo.24690446) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1) · [Author’s site](https://ernopirinen.com/research/quantum-switch-record-survival/) · [Signed GitHub release](https://github.com/eprnn/quantum-switch-record-survival/releases/tag/v0.8.5)
 
 PDF SHA-256: `3ba9b7831a4d02fbb81127ea44d30ac3631b52e3361ad93fe7c4023baee79c8e`
 
@@ -438,7 +438,7 @@ The framed blended-mean matrix product stays entrywise bounded under the stated 
 
 [Read the paper](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper.pdf) · [Editable source](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/paper-source.zip) · [Supplementary reproduction archive](https://github.com/eprnn/collatz-certificates/releases/download/v1.16.0/reproduction.zip)
 
-[Zenodo version DOI](https://doi.org/10.5281/zenodo.24990501) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-barrier/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/3e437d53ce5e0f1b806ab067905833a6c2896875/real-matrix/paper.pdf)
+[Zenodo version DOI](https://doi.org/10.5281/zenodo.24990501) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1) · [Author’s site](https://ernopirinen.com/research/collatz-real-matrix-barrier/) · [Pinned PDF](https://github.com/eprnn/collatz-certificates/blob/3e437d53ce5e0f1b806ab067905833a6c2896875/real-matrix/paper.pdf)
 
 [Zenodo concept DOI, all versions](https://doi.org/10.5281/zenodo.24990500)
 

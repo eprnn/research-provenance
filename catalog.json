@@ -62,8 +62,8 @@
       "doi": "10.5281/zenodo.24690446",
       "website": "https://ernopirinen.com/research/quantum-switch-record-survival/",
       "alphaxiv": {
-        "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival",
-        "pdf_url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survival.pdf",
+        "url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2611.quantum-switch-record-survivalv1.pdf",
         "publication_date": "2026-11-30"
       },
       "github": {
@@ -685,7 +685,7 @@
       "release_date": "2026-12-01",
       "doi": "10.5281/zenodo.24730805",
       "alphaxiv": {
-        "url": "https://www.alphaxiv.org/abs/2612.record-selection",
+        "url": "https://www.alphaxiv.org/abs/2612.record-selectionv1",
         "pdf_url": "https://www.alphaxiv.org/abs/2612.record-selectionv1.pdf",
         "publication_date": "2026-12-01",
         "version": 1
@@ -721,7 +721,7 @@
       "release_date": "2026-12-01",
       "doi": "10.5281/zenodo.24730807",
       "alphaxiv": {
-        "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizon",
+        "url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1",
         "pdf_url": "https://www.alphaxiv.org/abs/2612.five-dimensional-horizonv1.pdf",
         "publication_date": "2026-12-01",
         "version": 1
@@ -1359,8 +1359,8 @@
       ],
       "doi": "10.5281/zenodo.24990501",
       "alphaxiv": {
-        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier",
-        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrier.pdf",
+        "url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.collatz-real-matrix-barrierv1.pdf",
         "version": 1
       },
       "website": "https://ernopirinen.com/research/collatz-real-matrix-barrier/"
