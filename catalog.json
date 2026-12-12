@@ -1551,6 +1551,54 @@
           "website": "https://ernopirinen.com/research/two-electron-quantum-walk-comment/"
         }
       ]
+    },
+    {
+      "title": "Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels",
+      "author": "Erno Pirinen",
+      "type": "preprint",
+      "external_peer_review": "not peer reviewed",
+      "version": "v1.0.0",
+      "edition_date": "2026-12-11",
+      "github": {
+        "repository": "eprnn/qudit-pauli-capacity",
+        "commit": "44ac8c1f39f01f6c8265c91c1475e02b0e027fcf",
+        "pdf_path": "qudit-pauli-capacity.pdf",
+        "source_path": "paper-source.zip",
+        "release_tag": "v1.0.0",
+        "release_url": "https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0",
+        "source_archive_url": "https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/paper-source.zip",
+        "release_date": "2026-12-12"
+      },
+      "pdf_sha256": "f99cc14b14cc01e4cdd575d9a14e0e1098d7ab2d598dc9a0b468b37a3070f540",
+      "source_archive_sha256": "4f5517e5910c595c257a312869ab5f1e25e9018442781c0d87fd7b591d6e08ed",
+      "release_assets": [
+        {
+          "filename": "qudit-pauli-capacity.pdf",
+          "url": "https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/qudit-pauli-capacity.pdf",
+          "sha256": "f99cc14b14cc01e4cdd575d9a14e0e1098d7ab2d598dc9a0b468b37a3070f540"
+        },
+        {
+          "filename": "paper-source.zip",
+          "url": "https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/paper-source.zip",
+          "sha256": "4f5517e5910c595c257a312869ab5f1e25e9018442781c0d87fd7b591d6e08ed"
+        },
+        {
+          "filename": "numerical-companion.tar.gz",
+          "url": "https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/numerical-companion.tar.gz",
+          "sha256": "d6807a74285f759bbc68837f16bd35a13aabc917841fd729a65e1324ddab07cc"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "url": "https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/SHA256SUMS",
+          "sha256": "63bd48955a266954c8b12ddb7cbfea8f75a2aa7158804b72b37d288ed7916d4e"
+        }
+      ],
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.qudit-pauli-capacityv1",
+        "pdf_url": "https://www.alphaxiv.org/abs/2612.qudit-pauli-capacityv1.pdf",
+        "publication_date": "2026-12-12"
+      },
+      "website": "https://ernopirinen.com/research/qudit-pauli-capacity/"
     }
   ]
 }

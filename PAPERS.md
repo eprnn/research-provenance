@@ -535,3 +535,18 @@ Erno Pirinen (2026). *What the two-electron quantum walk measures: fit-weighting
 [paper-source.zip](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/paper-source.zip) · SHA-256 `6cce99d11b7dfe73745f6e0acd15a484f51fd12cd9334c7a249af98295d8f5cf`
 [two-electron-quantum-walk-companion-v1.0.0.tar.gz](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/two-electron-quantum-walk-companion-v1.0.0.tar.gz) · SHA-256 `37c6375a091431c02be7af88190a0dbffa2e94ca9ab0710e9a15a36b63ab649f`
 [SHA256SUMS](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/download/v1.0.0/SHA256SUMS) · SHA-256 `298a3666d4393c6449036e69a0eefa6533293fec8d06fc37229f8e67f949a43a`
+
+## Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels
+
+### v1.0.0 · 2026-12-11
+
+Preprint by Erno Pirinen, not peer reviewed.
+
+The threshold gap for the depolarizing channel decreases in proportion to the reciprocal of the dimension. The results connect symmetric encodings to a bosonic channel under an energy constraint. The paper describes the roles of the AI systems and the limited scope of the Lean checks.
+
+[GitHub release](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.qudit-pauli-capacityv1) · [Author’s site](https://ernopirinen.com/research/qudit-pauli-capacity/) · [Pinned PDF](https://github.com/eprnn/qudit-pauli-capacity/blob/44ac8c1f39f01f6c8265c91c1475e02b0e027fcf/qudit-pauli-capacity.pdf)
+
+- [qudit-pauli-capacity.pdf](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/qudit-pauli-capacity.pdf) · SHA-256 `f99cc14b14cc01e4cdd575d9a14e0e1098d7ab2d598dc9a0b468b37a3070f540`
+- [paper-source.zip](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/paper-source.zip) · SHA-256 `4f5517e5910c595c257a312869ab5f1e25e9018442781c0d87fd7b591d6e08ed`
+- [numerical-companion.tar.gz](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/numerical-companion.tar.gz) · SHA-256 `d6807a74285f759bbc68837f16bd35a13aabc917841fd729a65e1324ddab07cc`
+- [SHA256SUMS](https://github.com/eprnn/qudit-pauli-capacity/releases/download/v1.0.0/SHA256SUMS) · SHA-256 `63bd48955a266954c8b12ddb7cbfea8f75a2aa7158804b72b37d288ed7916d4e`
