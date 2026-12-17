@@ -584,6 +584,12 @@
       "public_url": "https://github.com/eprnn/collatz-certificates/releases/tag/v1.14.1",
       "manifest": "records/openings/000085/manifest.md",
       "nonce": "records/openings/000085/nonce.bin"
+    },
+    {
+      "id": "000086",
+      "kind": "checkpoint",
+      "state": "documented",
+      "commitment": "0bd0db3436aafbda5ebf0f4e1cf6c84bdb41e891b6b7bd57d92bd7a3d8afc343"
     }
   ]
 }
