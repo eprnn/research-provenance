@@ -668,6 +668,12 @@
       "kind": "checkpoint",
       "state": "documented",
       "commitment": "85c6adeaa1b18aa190d97613818681ad9f6114fc317d135139566502e5fe0afb"
+    },
+    {
+      "id": "000100",
+      "kind": "checkpoint",
+      "state": "documented",
+      "commitment": "e183d6a87cf04ad19f96c7cac62760e2bcf5812c5967ed0390362b5e752010fa"
     }
   ]
 }
