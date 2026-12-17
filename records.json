@@ -596,6 +596,12 @@
       "kind": "finding",
       "state": "documented",
       "commitment": "6a3e243ffcec485b5d7ca72c927ee8a1526eaa130c2fe7be7f8ea9be47332d20"
+    },
+    {
+      "id": "000088",
+      "kind": "finding",
+      "state": "documented",
+      "commitment": "c7b222ad1c8541734aa515a6b62ac1b621bad7be51675408278c75b5a5a1ee39"
     }
   ]
 }
