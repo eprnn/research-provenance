@@ -1,0 +1,3 @@
+records/*.bin binary
+records/*.bin.ots binary
+records/*.tsr binary
