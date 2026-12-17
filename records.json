@@ -608,6 +608,12 @@
       "kind": "finding",
       "state": "documented",
       "commitment": "0360ae303aabc1a0b2ea45f1f7a0b380b1003a2635a9a21f22c11ccde493f67f"
+    },
+    {
+      "id": "000090",
+      "kind": "checkpoint",
+      "state": "documented",
+      "commitment": "f8a8142aea2bb48507b77aeba9681b3a85fb308c0933a55f9b3ae09262d11ffb"
     }
   ]
 }
